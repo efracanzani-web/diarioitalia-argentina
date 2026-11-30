@@ -1,0 +1,122 @@
+{
+ "edition": "2026-11-30",
+ "updated": "2026-11-30T07:00:00-03:00",
+ "sources_monitored": 121,
+ "items": [
+  {
+   "id": "comites-mar-del-plata-duplicados-ultima-semana",
+   "topic": "politica",
+   "lead": true,
+   "source": "Punto Noticias",
+   "place": "Mar del Plata",
+   "country": "AR",
+   "area": "bonaerense",
+   "kind": "comunita",
+   "date": "2026-11-29",
+   "url": "https://puntonoticias.com/recta-final-de-las-elecciones-com-it-es-2026-invitan-a-retirar-el-sobre-electoral-en-el-consulado-mar-del-plata/",
+   "title": {
+    "es": "Comites: última semana para votar; en Mar del Plata se retiran duplicados del sobre hasta el viernes 4",
+    "it": "Comites: ultima settimana per votare; a Mar del Plata si ritirano i duplicati della busta fino a venerdì 4"
+   },
+   "summary": {
+    "es": "Los italianos inscriptos de la circunscripción de Mar del Plata que no recibieron el sobre electoral pueden retirar un duplicado con DNI en el consulado (Falucho 1416), de lunes 30 de noviembre a viernes 4 de diciembre, de 9 a 15. El voto debe llegar al consulado a más tardar el 4 de diciembre para ser computado.",
+    "it": "Gli italiani iscritti della circoscrizione di Mar del Plata che non hanno ricevuto la busta elettorale possono ritirare un duplicato con il DNI al consolato (Falucho 1416), da lunedì 30 novembre a venerdì 4 dicembre, dalle 9 alle 15. Il voto deve arrivare al consolato entro il 4 dicembre per essere conteggiato."
+   }
+  },
+  {
+   "id": "eni-argentina-lng-firma-decision-final",
+   "topic": "economia",
+   "source": "Infobae",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "nacional",
+   "kind": "comunita",
+   "date": "2026-11-29",
+   "url": "https://www.infobae.com/economia/2026/11/29/argentina-lng-manana-arranca-el-camino-de-vaca-muerta-al-mercado-global-de-gas/",
+   "title": {
+    "es": "Argentina LNG: la cúpula de Eni llega a Buenos Aires para firmar la decisión final de inversión",
+    "it": "Argentina LNG: i vertici di Eni a Buenos Aires per firmare la decisione finale d'investimento"
+   },
+   "summary": {
+    "es": "YPF, la italiana Eni y XRG firman este lunes 30 de noviembre, en el Palacio Libertad, la decisión final de inversión del proyecto Argentina LNG, estimado en 50.750 millones de dólares. Eni, con el 32% de los bloques de producción, estará representada por su presidenta Giuseppina Di Foggia, su CEO Claudio Descalzi y su COO Guido Brusco. Además será compradora de parte del gas licuado.",
+    "it": "YPF, l'italiana Eni e XRG firmano lunedì 30 novembre, al Palacio Libertad, la decisione finale d'investimento del progetto Argentina LNG, stimato in 50.750 milioni di dollari. Eni, con il 32% dei blocchi di produzione, sarà rappresentata dalla presidente Giuseppina Di Foggia, dall'amministratore delegato Claudio Descalzi e dal direttore operativo Guido Brusco. Sarà anche acquirente di parte del gas liquefatto."
+   }
+  },
+  {
+   "id": "angelici-la-russa-colectividad-comites",
+   "topic": "politica",
+   "source": "Noticias Argentinas",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "comunita",
+   "date": "2026-11-26",
+   "url": "https://noticiasargentinas.com/politica/daniel-angelici-se-reunio-con-el-presidente-del-senado-italiano-en-la-previa-de-las-elecciones-del-comites_a6b08a1be272556b8ed816896",
+   "title": {
+    "es": "Daniel Angelici se reunió con el presidente del Senado italiano, Ignazio La Russa",
+    "it": "Daniel Angelici ha incontrato il presidente del Senato italiano, Ignazio La Russa"
+   },
+   "summary": {
+    "es": "Según la agencia Noticias Argentinas, el dirigente y expresidente de Boca Juniors Daniel Angelici se reunió con Ignazio La Russa para analizar la situación de la colectividad italiana en la Argentina. El encuentro se dio a pocos días de la renovación de los Comites del 4 de diciembre; ambos, según la nota, destacaron la participación institucional de cara también a las elecciones parlamentarias italianas de 2027.",
+    "it": "Secondo l'agenzia Noticias Argentinas, il dirigente ed ex presidente del Boca Juniors Daniel Angelici ha incontrato Ignazio La Russa per analizzare la situazione della collettività italiana in Argentina. L'incontro è avvenuto a pochi giorni dal rinnovo dei Comites del 4 dicembre; entrambi, secondo la nota, hanno sottolineato la partecipazione istituzionale anche in vista delle elezioni politiche italiane del 2027."
+   }
+  },
+  {
+   "id": "comites-cuyo-62000-habilitados",
+   "topic": "politica",
+   "source": "Diario Mendoza Sur",
+   "place": "Mendoza",
+   "country": "AR",
+   "area": "cuyo",
+   "kind": "comunita",
+   "date": "2026-11-24",
+   "url": "https://diariomendozasur.com/sociales/no-dejen-de-votar-renovacion-del-com-it-es",
+   "title": {
+    "es": "Comites de Mendoza: unos 62.000 italianos de Cuyo pueden votar y el escrutinio será el 5 de diciembre",
+    "it": "Comites di Mendoza: circa 62.000 italiani del Cuyo possono votare e lo scrutinio sarà il 5 dicembre"
+   },
+   "summary": {
+    "es": "En la circunscripción consular de Mendoza, que abarca Mendoza, San Juan y San Luis, hay unos 62.000 ciudadanos italianos habilitados y compiten dos listas por 12 cargos. El voto es por correspondencia solo para quienes se inscribieron; los sobres deben llegar al consulado antes del 4 de diciembre y el escrutinio está previsto para el 5. Quien no recibió el sobre puede pedir un duplicado en el consulado.",
+    "it": "Nella circoscrizione consolare di Mendoza, che comprende Mendoza, San Juan e San Luis, ci sono circa 62.000 cittadini italiani aventi diritto e due liste si contendono 12 seggi. Il voto è per corrispondenza solo per chi si è iscritto; le buste devono arrivare al consolato entro il 4 dicembre e lo scrutinio è previsto per il 5. Chi non ha ricevuto la busta può chiedere un duplicato al consolato."
+   }
+  },
+  {
+   "id": "iic-catalogo-pinocchio-200-afiches",
+   "topic": "cultura",
+   "source": "Istituto Italiano di Cultura de Buenos Aires",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "istituzionale",
+   "date": "2026-11-24",
+   "url": "https://iicbuenosaires.esteri.it/es/news/dall_istituto/2026/11/publicado-el-catalogo-pinocchio-una-metafora-contemporanea/",
+   "title": {
+    "es": "Pinocchio: el Instituto Italiano de Cultura publica el catálogo de 200 afiches por el bicentenario de Collodi",
+    "it": "Pinocchio: l'Istituto Italiano di Cultura pubblica il catalogo di 200 manifesti per il bicentenario di Collodi"
+   },
+   "summary": {
+    "es": "El Instituto Italiano de Cultura de Buenos Aires publicó el catálogo de la muestra «Pinocchio: una metafora contemporanea», que reúne 200 afiches de artistas. La iniciativa forma parte del bicentenario del nacimiento de Carlo Collodi (1826-2026) y de la XXVI Semana de la Lengua Italiana.",
+    "it": "L'Istituto Italiano di Cultura di Buenos Aires ha pubblicato il catalogo della mostra «Pinocchio: una metafora contemporanea», che raccoglie 200 manifesti d'artista. L'iniziativa fa parte del bicentenario della nascita di Carlo Collodi (1826-2026) e della XXVI Settimana della Lingua Italiana."
+   }
+  },
+  {
+   "id": "necochea-colectividades-enero-italianas",
+   "topic": "comunita",
+   "source": "Ahora Info",
+   "place": "Necochea",
+   "country": "AR",
+   "area": "bonaerense",
+   "kind": "comunita",
+   "date": "2026-11-24",
+   "url": "https://ahorainfo.com.ar/2026/11/24/necochea-fiesta-de-las-colectividades-en-enero/",
+   "title": {
+    "es": "Necochea: lucanos, calabreses y marchigianos ya preparan la Fiesta de las Colectividades de enero",
+    "it": "Necochea: lucani, calabresi e marchigiani preparano già la Festa delle Collettività di gennaio"
+   },
+   "summary": {
+    "es": "La 23.ª Fiesta de las Colectividades de Necochea se hará el 15, 16 y 17 de enero en el Parque Miguel Lillo, con diez instituciones extranjeras. Entre ellas están las colectividades italianas de Basilicata, Calabria y Marche. Los cuerpos de baile ya ensayan y la grilla de invitados de otras localidades aún debe confirmarse. La fiesta nació en 1989.",
+    "it": "La 23ª Festa delle Collettività di Necochea si terrà il 15, 16 e 17 gennaio al Parco Miguel Lillo, con dieci istituzioni straniere. Tra queste ci sono le collettività italiane di Basilicata, Calabria e Marche. I corpi di ballo stanno già provando e il programma degli ospiti di altre località deve ancora essere confermato. La festa è nata nel 1989."
+   }
+  }
+ ]
+}

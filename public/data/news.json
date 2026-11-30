@@ -1,140 +1,121 @@
 {
- "edition": "2026-11-29",
- "updated": "2026-11-29T07:00:00-03:00",
+ "edition": "2026-11-30",
+ "updated": "2026-11-30T07:00:00-03:00",
  "sources_monitored": 121,
  "items": [
   {
-   "id": "comites-voto-cierra-4-diciembre",
+   "id": "comites-mar-del-plata-duplicados-ultima-semana",
    "topic": "politica",
    "lead": true,
+   "source": "Punto Noticias",
+   "place": "Mar del Plata",
+   "country": "AR",
+   "area": "bonaerense",
+   "kind": "comunita",
+   "date": "2026-11-29",
+   "url": "https://puntonoticias.com/recta-final-de-las-elecciones-com-it-es-2026-invitan-a-retirar-el-sobre-electoral-en-el-consulado-mar-del-plata/",
+   "title": {
+    "es": "Comites: última semana para votar; en Mar del Plata se retiran duplicados del sobre hasta el viernes 4",
+    "it": "Comites: ultima settimana per votare; a Mar del Plata si ritirano i duplicati della busta fino a venerdì 4"
+   },
+   "summary": {
+    "es": "Los italianos inscriptos de la circunscripción de Mar del Plata que no recibieron el sobre electoral pueden retirar un duplicado con DNI en el consulado (Falucho 1416), de lunes 30 de noviembre a viernes 4 de diciembre, de 9 a 15. El voto debe llegar al consulado a más tardar el 4 de diciembre para ser computado.",
+    "it": "Gli italiani iscritti della circoscrizione di Mar del Plata che non hanno ricevuto la busta elettorale possono ritirare un duplicato con il DNI al consolato (Falucho 1416), da lunedì 30 novembre a venerdì 4 dicembre, dalle 9 alle 15. Il voto deve arrivare al consolato entro il 4 dicembre per essere conteggiato."
+   }
+  },
+  {
+   "id": "eni-argentina-lng-firma-decision-final",
+   "topic": "economia",
    "source": "Infobae",
    "place": "Buenos Aires",
    "country": "AR",
    "area": "nacional",
    "kind": "comunita",
-   "date": "2026-11-25",
-   "url": "https://www.infobae.com/politica/2026/11/25/la-comunidad-italiana-en-la-argentina-se-prepara-para-elegir-a-sus-representantes-en-el-comites/",
+   "date": "2026-11-29",
+   "url": "https://www.infobae.com/economia/2026/11/29/argentina-lng-manana-arranca-el-camino-de-vaca-muerta-al-mercado-global-de-gas/",
    "title": {
-    "es": "Comites: el voto por correo de los italianos en la Argentina cierra el jueves 4 de diciembre",
-    "it": "Comites: il voto per corrispondenza degli italiani in Argentina si chiude giovedì 4 dicembre"
+    "es": "Argentina LNG: la cúpula de Eni llega a Buenos Aires para firmar la decisión final de inversión",
+    "it": "Argentina LNG: i vertici di Eni a Buenos Aires per firmare la decisione finale d'investimento"
    },
    "summary": {
-    "es": "Los ciudadanos italianos que pidieron votar recibieron la boleta en su domicilio y deben devolverla al consulado según las instrucciones del sobre, a más tardar el 4 de diciembre. Pueden votar quienes residen hace al menos seis meses en la circunscripción y se inscribieron a tiempo. Cada Comites tiene 12 o 18 miembros, según la cantidad de italianos, y dura cinco años.",
-    "it": "I cittadini italiani che hanno chiesto di votare hanno ricevuto la scheda a casa e devono restituirla al consolato secondo le istruzioni della busta, entro il 4 dicembre. Possono votare i residenti da almeno sei mesi nella circoscrizione che si sono iscritti in tempo. Ogni Comites ha 12 o 18 membri, a seconda del numero di italiani, e dura cinque anni."
+    "es": "YPF, la italiana Eni y XRG firman este lunes 30 de noviembre, en el Palacio Libertad, la decisión final de inversión del proyecto Argentina LNG, estimado en 50.750 millones de dólares. Eni, con el 32% de los bloques de producción, estará representada por su presidenta Giuseppina Di Foggia, su CEO Claudio Descalzi y su COO Guido Brusco. Además será compradora de parte del gas licuado.",
+    "it": "YPF, l'italiana Eni e XRG firmano lunedì 30 novembre, al Palacio Libertad, la decisione finale d'investimento del progetto Argentina LNG, stimato in 50.750 milioni di dollari. Eni, con il 32% dei blocchi di produzione, sarà rappresentata dalla presidente Giuseppina Di Foggia, dall'amministratore delegato Claudio Descalzi e dal direttore operativo Guido Brusco. Sarà anche acquirente di parte del gas liquefatto."
    }
   },
   {
-   "id": "mendoza-semana-cocina-italiana-22-restaurantes",
-   "topic": "cultura",
-   "source": "Municipalidad de Mendoza",
+   "id": "angelici-la-russa-colectividad-comites",
+   "topic": "politica",
+   "source": "Noticias Argentinas",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "comunita",
+   "date": "2026-11-26",
+   "url": "https://noticiasargentinas.com/politica/daniel-angelici-se-reunio-con-el-presidente-del-senado-italiano-en-la-previa-de-las-elecciones-del-comites_a6b08a1be272556b8ed816896",
+   "title": {
+    "es": "Daniel Angelici se reunió con el presidente del Senado italiano, Ignazio La Russa",
+    "it": "Daniel Angelici ha incontrato il presidente del Senato italiano, Ignazio La Russa"
+   },
+   "summary": {
+    "es": "Según la agencia Noticias Argentinas, el dirigente y expresidente de Boca Juniors Daniel Angelici se reunió con Ignazio La Russa para analizar la situación de la colectividad italiana en la Argentina. El encuentro se dio a pocos días de la renovación de los Comites del 4 de diciembre; ambos, según la nota, destacaron la participación institucional de cara también a las elecciones parlamentarias italianas de 2027.",
+    "it": "Secondo l'agenzia Noticias Argentinas, il dirigente ed ex presidente del Boca Juniors Daniel Angelici ha incontrato Ignazio La Russa per analizzare la situazione della collettività italiana in Argentina. L'incontro è avvenuto a pochi giorni dal rinnovo dei Comites del 4 dicembre; entrambi, secondo la nota, hanno sottolineato la partecipazione istituzionale anche in vista delle elezioni politiche italiane del 2027."
+   }
+  },
+  {
+   "id": "comites-cuyo-62000-habilitados",
+   "topic": "politica",
+   "source": "Diario Mendoza Sur",
    "place": "Mendoza",
    "country": "AR",
    "area": "cuyo",
    "kind": "comunita",
-   "date": "2026-11-27",
-   "url": "https://prensa.ciudaddemendoza.gob.ar/2026/11/27/los-sabores-de-italia-llegan-a-la-ciudad-de-mendoza-con-22-propuestas-gastronomicas/",
+   "date": "2026-11-24",
+   "url": "https://diariomendozasur.com/sociales/no-dejen-de-votar-renovacion-del-com-it-es",
    "title": {
-    "es": "Mendoza: 22 restaurantes participan de la Semana de la Cocina Italiana del 30 de noviembre al 6 de diciembre",
-    "it": "Mendoza: 22 ristoranti partecipano alla Settimana della Cucina Italiana dal 30 novembre al 6 dicembre"
+    "es": "Comites de Mendoza: unos 62.000 italianos de Cuyo pueden votar y el escrutinio será el 5 de diciembre",
+    "it": "Comites di Mendoza: circa 62.000 italiani del Cuyo possono votare e lo scrutinio sarà il 5 dicembre"
    },
    "summary": {
-    "es": "La XI Semana de la Cocina Italiana en el Mundo llega a la capital mendocina con 22 restaurantes que ofrecerán platos y menús especiales. La organizan la Municipalidad y el Consulado General de Italia en Mendoza. Los precios van de 5.000 a 49.000 pesos.",
-    "it": "L'XI Settimana della Cucina Italiana nel Mondo arriva nel capoluogo mendocino con 22 ristoranti che proporranno piatti e menù speciali. La organizzano il Comune e il Consolato Generale d'Italia a Mendoza. I prezzi vanno da 5.000 a 49.000 pesos."
+    "es": "En la circunscripción consular de Mendoza, que abarca Mendoza, San Juan y San Luis, hay unos 62.000 ciudadanos italianos habilitados y compiten dos listas por 12 cargos. El voto es por correspondencia solo para quienes se inscribieron; los sobres deben llegar al consulado antes del 4 de diciembre y el escrutinio está previsto para el 5. Quien no recibió el sobre puede pedir un duplicado en el consulado.",
+    "it": "Nella circoscrizione consolare di Mendoza, che comprende Mendoza, San Juan e San Luis, ci sono circa 62.000 cittadini italiani aventi diritto e due liste si contendono 12 seggi. Il voto è per corrispondenza solo per chi si è iscritto; le buste devono arrivare al consolato entro il 4 dicembre e lo scrutinio è previsto per il 5. Chi non ha ricevuto la busta può chiedere un duplicato al consolato."
    }
   },
   {
-   "id": "villa-maria-fiesta-colectividades-stands-italianos",
-   "topic": "comunita",
-   "source": "Villa María Vivo",
-   "place": "Villa María",
-   "country": "AR",
-   "area": "centro",
-   "kind": "comunita",
-   "date": "2026-11-28",
-   "url": "https://villamariavivo.com/fiesta-colectividades-2026-multitud-calle-entre-rios/",
-   "title": {
-    "es": "Villa María: cuatro entidades italianas en la Fiesta de las Colectividades, que convocó a una multitud",
-    "it": "Villa María: quattro enti italiani alla Festa delle Collettività, che ha richiamato una folla"
-   },
-   "summary": {
-    "es": "La fiesta se realizó el sábado 28 en calle Entre Ríos, con diez colectividades y 120 emprendedores. La Dante Alighieri, el Círculo Italiano, la Sociedad Italiana y la Familia Piamontesa ofrecieron focaccia, supplì, cannoli, pastas, calzoni, bagna cauda y tiramisú. Días antes, la Familia Piamontesa fue nombrada primera «Colectividad Destacada» de la ciudad.",
-    "it": "La festa si è svolta sabato 28 in calle Entre Ríos, con dieci collettività e 120 imprenditori. La Dante Alighieri, il Círculo Italiano, la Società Italiana e la Famiglia Piemontese hanno proposto focaccia, supplì, cannoli, pasta, calzoni, bagna cauda e tiramisù. Pochi giorni prima la Famiglia Piemontese era stata nominata prima «Collettività in evidenza» della città."
-   }
-  },
-  {
-   "id": "mar-del-plata-masterclass-consulado-cocina-italiana",
+   "id": "iic-catalogo-pinocchio-200-afiches",
    "topic": "cultura",
-   "source": "Infobrisas",
-   "place": "Mar del Plata",
+   "source": "Istituto Italiano di Cultura de Buenos Aires",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "istituzionale",
+   "date": "2026-11-24",
+   "url": "https://iicbuenosaires.esteri.it/es/news/dall_istituto/2026/11/publicado-el-catalogo-pinocchio-una-metafora-contemporanea/",
+   "title": {
+    "es": "Pinocchio: el Instituto Italiano de Cultura publica el catálogo de 200 afiches por el bicentenario de Collodi",
+    "it": "Pinocchio: l'Istituto Italiano di Cultura pubblica il catalogo di 200 manifesti per il bicentenario di Collodi"
+   },
+   "summary": {
+    "es": "El Instituto Italiano de Cultura de Buenos Aires publicó el catálogo de la muestra «Pinocchio: una metafora contemporanea», que reúne 200 afiches de artistas. La iniciativa forma parte del bicentenario del nacimiento de Carlo Collodi (1826-2026) y de la XXVI Semana de la Lengua Italiana.",
+    "it": "L'Istituto Italiano di Cultura di Buenos Aires ha pubblicato il catalogo della mostra «Pinocchio: una metafora contemporanea», che raccoglie 200 manifesti d'artista. L'iniziativa fa parte del bicentenario della nascita di Carlo Collodi (1826-2026) e della XXVI Settimana della Lingua Italiana."
+   }
+  },
+  {
+   "id": "necochea-colectividades-enero-italianas",
+   "topic": "comunita",
+   "source": "Ahora Info",
+   "place": "Necochea",
    "country": "AR",
    "area": "bonaerense",
    "kind": "comunita",
-   "date": "2026-11-27",
-   "url": "https://www.infobrisas.com/noticias/2026/11/27/116307-mar-del-plata-celebro-la-semana-de-la-cocina-italiana-en-el-mundo",
+   "date": "2026-11-24",
+   "url": "https://ahorainfo.com.ar/2026/11/24/necochea-fiesta-de-las-colectividades-en-enero/",
    "title": {
-    "es": "Mar del Plata cerró la Semana de la Cocina Italiana con una masterclass en el consulado",
-    "it": "Mar del Plata ha chiuso la Settimana della Cucina Italiana con una masterclass al consolato"
+    "es": "Necochea: lucanos, calabreses y marchigianos ya preparan la Fiesta de las Colectividades de enero",
+    "it": "Necochea: lucani, calabresi e marchigiani preparano già la Festa delle Collettività di gennaio"
    },
    "summary": {
-    "es": "La chef Katia Bastonno dio una clase magistral en el Consulado de Italia en Mar del Plata, en el marco de la XI Semana de la Cocina Italiana en el Mundo, que incluyó también clases en el Instituto 2 y en Lo Molizzano. El cónsul Andrea Varischetti destacó los lazos con las comunidades de Molise y Abruzos y el trabajo conjunto con el Comites, la Federación y la Dante.",
-    "it": "La chef Katia Bastonno ha tenuto una masterclass al Consolato d'Italia a Mar del Plata, nell'ambito dell'XI Settimana della Cucina Italiana nel Mondo, che ha previsto anche lezioni all'Instituto 2 e da Lo Molizzano. Il console Andrea Varischetti ha sottolineato i legami con le comunità molisana e abruzzese e il lavoro comune con il Comites, la Federazione e la Dante."
-   }
-  },
-  {
-   "id": "rosario-familia-veneta-teatro-italiano-cine-scola",
-   "topic": "cultura",
-   "source": "Asociación Familia Veneta de Rosario",
-   "place": "Rosario",
-   "country": "AR",
-   "area": "centro",
-   "kind": "comunita",
-   "date": "2026-11-28",
-   "url": "https://asociacionvenetarosario.ar/eventos/",
-   "title": {
-    "es": "Rosario: la Familia Veneta cierra el año con teatro en italiano y una película de Ettore Scola",
-    "it": "Rosario: la Famiglia Veneta chiude l'anno con teatro in italiano e un film di Ettore Scola"
-   },
-   "summary": {
-    "es": "El miércoles 2 de diciembre a las 20 se presenta la muestra de cierre del taller de teatro en italiano, coordinado por Nadia Grisetti. El domingo 6 a las 19, la última función del ciclo de cine italiano proyecta «Ballando ballando» (1983), de Ettore Scola. Ambas actividades son gratuitas, en la sede de Cafferata 254.",
-    "it": "Mercoledì 2 dicembre alle 20 va in scena il saggio finale del laboratorio di teatro in italiano, coordinato da Nadia Grisetti. Domenica 6 alle 19 l'ultima proiezione della rassegna di cinema italiano presenta «Ballando ballando» (1983) di Ettore Scola. Entrambe le attività sono gratuite, nella sede di Cafferata 254."
-   }
-  },
-  {
-   "id": "iic-buenos-aires-concierto-fin-de-ano",
-   "topic": "cultura",
-   "source": "Istituto Italiano di Cultura de Buenos Aires",
-   "place": "Buenos Aires",
-   "country": "AR",
-   "area": "amba",
-   "kind": "istituzionale",
-   "date": "2026-11-28",
-   "url": "https://iicbuenosaires.esteri.it/es/gli_eventi/calendario/concerto-di-fine-anno-e-brindisi/",
-   "title": {
-    "es": "El Instituto Italiano de Cultura despide el año con un concierto y un brindis el 3 de diciembre",
-    "it": "L'Istituto Italiano di Cultura saluta l'anno con un concerto e un brindisi il 3 dicembre"
-   },
-   "summary": {
-    "es": "La soprano Paola Francesca Natale y el pianista Keith Goodman se presentan el jueves 3 de diciembre a las 18.30 en la Sala Benedetto Croce, Marcelo T. de Alvear 1119. El programa une autores italianos y argentinos, de Scarlatti y Mascagni a Piazzolla y Guastavino. La entrada es gratuita con inscripción previa, sujeta a la capacidad.",
-    "it": "Il soprano Paola Francesca Natale e il pianista Keith Goodman si esibiscono giovedì 3 dicembre alle 18.30 nella Sala Benedetto Croce, Marcelo T. de Alvear 1119. Il programma unisce autori italiani e argentini, da Scarlatti e Mascagni a Piazzolla e Guastavino. L'ingresso è gratuito con iscrizione obbligatoria, fino a esaurimento posti."
-   }
-  },
-  {
-   "id": "iic-buenos-aires-lectura-dantis-infierno",
-   "topic": "cultura",
-   "source": "Istituto Italiano di Cultura de Buenos Aires",
-   "place": "Buenos Aires",
-   "country": "AR",
-   "area": "amba",
-   "kind": "istituzionale",
-   "date": "2026-11-28",
-   "url": "https://iicbuenosaires.esteri.it/es/gli_eventi/calendario/lectura-dantis-infierno-27/",
-   "title": {
-    "es": "Lectura Dantis: el Infierno de Dante, en italiano, el 3 de diciembre en el Instituto Italiano de Cultura",
-    "it": "Lectura Dantis: l'Inferno di Dante, in italiano, il 3 dicembre all'Istituto Italiano di Cultura"
-   },
-   "summary": {
-    "es": "La profesora Claudia Fernández guía una lectura comentada en italiano de un canto del Infierno el jueves 3 de diciembre a las 14, en la Sala Benedetto Croce. La actividad es gratuita y reservada a los socios del Instituto, que pueden asociarse en la biblioteca o a distancia.",
-    "it": "La professoressa Claudia Fernández guida una lettura commentata in italiano di un canto dell'Inferno giovedì 3 dicembre alle 14, nella Sala Benedetto Croce. L'attività è gratuita e riservata ai soci dell'Istituto, che possono iscriversi in biblioteca o a distanza."
+    "es": "La 23.ª Fiesta de las Colectividades de Necochea se hará el 15, 16 y 17 de enero en el Parque Miguel Lillo, con diez instituciones extranjeras. Entre ellas están las colectividades italianas de Basilicata, Calabria y Marche. Los cuerpos de baile ya ensayan y la grilla de invitados de otras localidades aún debe confirmarse. La fiesta nació en 1989.",
+    "it": "La 23ª Festa delle Collettività di Necochea si terrà il 15, 16 e 17 gennaio al Parco Miguel Lillo, con dieci istituzioni straniere. Tra queste ci sono le collettività italiane di Basilicata, Calabria e Marche. I corpi di ballo stanno già provando e il programma degli ospiti di altre località deve ancora essere confermato. La festa è nata nel 1989."
    }
   }
  ]
