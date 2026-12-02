@@ -1,121 +1,121 @@
 {
- "edition": "2026-11-30",
- "updated": "2026-11-30T07:00:00-03:00",
+ "edition": "2026-12-02",
+ "updated": "2026-12-02T07:00:00-03:00",
  "sources_monitored": 121,
  "items": [
   {
-   "id": "comites-mar-del-plata-duplicados-ultima-semana",
+   "id": "comites-plazo-viernes-4-escrutinio-sabado-5",
    "topic": "politica",
    "lead": true,
-   "source": "Punto Noticias",
-   "place": "Mar del Plata",
+   "source": "AISE – Agenzia Internazionale Stampa Estero",
+   "place": "Roma",
    "country": "AR",
-   "area": "bonaerense",
-   "kind": "comunita",
-   "date": "2026-11-29",
-   "url": "https://puntonoticias.com/recta-final-de-las-elecciones-com-it-es-2026-invitan-a-retirar-el-sobre-electoral-en-el-consulado-mar-del-plata/",
+   "area": "nacional",
+   "kind": "agenzia",
+   "date": "2026-11-30",
+   "url": "https://www.aise.it/primo-piano/elezioni-comites-plichi-in-consolato-entro-il-4-dicembre/240125/160",
    "title": {
-    "es": "Comites: última semana para votar; en Mar del Plata se retiran duplicados del sobre hasta el viernes 4",
-    "it": "Comites: ultima settimana per votare; a Mar del Plata si ritirano i duplicati della busta fino a venerdì 4"
+    "es": "Comites: los sobres deben llegar al consulado antes de la medianoche del viernes 4; el escrutinio empieza el sábado 5",
+    "it": "Comites: i plichi devono arrivare in consolato entro la mezzanotte di venerdì 4; lo scrutinio inizia sabato 5"
    },
    "summary": {
-    "es": "Los italianos inscriptos de la circunscripción de Mar del Plata que no recibieron el sobre electoral pueden retirar un duplicado con DNI en el consulado (Falucho 1416), de lunes 30 de noviembre a viernes 4 de diciembre, de 9 a 15. El voto debe llegar al consulado a más tardar el 4 de diciembre para ser computado.",
-    "it": "Gli italiani iscritti della circoscrizione di Mar del Plata che non hanno ricevuto la busta elettorale possono ritirare un duplicato con il DNI al consolato (Falucho 1416), da lunedì 30 novembre a venerdì 4 dicembre, dalle 9 alle 15. Il voto deve arrivare al consolato entro il 4 dicembre per essere conteggiato."
+    "es": "Los votos para renovar los Comites deben llegar al consulado antes de las 23.59 (hora local) del viernes 4 de diciembre. Se pueden dejar en los buzones consulares o enviar con el sobre prepago, solo si llegan a tiempo. El escrutinio comienza el sábado 5 en las mesas que arman los consulados. Se enviaron unos 200.000 sobres electorales a quienes pidieron votar.",
+    "it": "I voti per il rinnovo dei Comites devono arrivare in consolato entro le 23.59 (ora locale) di venerdì 4 dicembre. Si possono lasciare nelle cassette consolari o spedire con la busta preaffrancata, solo se arrivano in tempo. Lo scrutinio inizia sabato 5 nei seggi allestiti dai consolati. Sono stati inviati circa 200.000 plichi elettorali a chi ha chiesto di votare."
    }
   },
   {
-   "id": "eni-argentina-lng-firma-decision-final",
+   "id": "argentina-lng-eni-firma-fid",
    "topic": "economia",
    "source": "Infobae",
    "place": "Buenos Aires",
    "country": "AR",
    "area": "nacional",
    "kind": "comunita",
-   "date": "2026-11-29",
-   "url": "https://www.infobae.com/economia/2026/11/29/argentina-lng-manana-arranca-el-camino-de-vaca-muerta-al-mercado-global-de-gas/",
+   "date": "2026-11-30",
+   "url": "https://www.infobae.com/economia/2026/11/30/argentina-lng-se-firmo-el-historico-acuerdo-que-permitira-concretar-la-mayor-inversion-privada-de-la-historia-del-pais/",
    "title": {
-    "es": "Argentina LNG: la cúpula de Eni llega a Buenos Aires para firmar la decisión final de inversión",
-    "it": "Argentina LNG: i vertici di Eni a Buenos Aires per firmare la decisione finale d'investimento"
+    "es": "La italiana Eni, YPF y XRG firmaron la decisión final de inversión de Argentina LNG por USD 50.750 millones",
+    "it": "L'italiana Eni, YPF e XRG hanno firmato la decisione finale d'investimento di Argentina LNG da 50,75 miliardi di dollari"
    },
    "summary": {
-    "es": "YPF, la italiana Eni y XRG firman este lunes 30 de noviembre, en el Palacio Libertad, la decisión final de inversión del proyecto Argentina LNG, estimado en 50.750 millones de dólares. Eni, con el 32% de los bloques de producción, estará representada por su presidenta Giuseppina Di Foggia, su CEO Claudio Descalzi y su COO Guido Brusco. Además será compradora de parte del gas licuado.",
-    "it": "YPF, l'italiana Eni e XRG firmano lunedì 30 novembre, al Palacio Libertad, la decisione finale d'investimento del progetto Argentina LNG, stimato in 50.750 milioni di dollari. Eni, con il 32% dei blocchi di produzione, sarà rappresentata dalla presidente Giuseppina Di Foggia, dall'amministratore delegato Claudio Descalzi e dal direttore operativo Guido Brusco. Sarà anche acquirente di parte del gas liquefatto."
+    "es": "YPF, Eni y XRG firmaron el lunes 30 en el Palacio Libertad la decisión final de inversión del proyecto de gas natural licuado, con la presencia del presidente Javier Milei. La italiana Eni tendrá el 32% del proyecto. Prevé dos plantas flotantes de licuefacción, la primera a mediados de 2030, y dos gasoductos de 525 km hasta Punta Colorada, en Río Negro.",
+    "it": "YPF, Eni e XRG hanno firmato lunedì 30 al Palacio Libertad la decisione finale d'investimento del progetto di gas naturale liquefatto, alla presenza del presidente Javier Milei. L'italiana Eni avrà il 32% del progetto. Sono previsti due impianti galleggianti di liquefazione, il primo a metà 2030, e due gasdotti di 525 km fino a Punta Colorada, in Río Negro."
    }
   },
   {
-   "id": "angelici-la-russa-colectividad-comites",
+   "id": "comites-buenos-aires-duplicados-hasta-viernes",
    "topic": "politica",
-   "source": "Noticias Argentinas",
+   "source": "Examedia (TN)",
    "place": "Buenos Aires",
    "country": "AR",
    "area": "amba",
    "kind": "comunita",
-   "date": "2026-11-26",
-   "url": "https://noticiasargentinas.com/politica/daniel-angelici-se-reunio-con-el-presidente-del-senado-italiano-en-la-previa-de-las-elecciones-del-comites_a6b08a1be272556b8ed816896",
+   "date": "2026-11-30",
+   "url": "https://www.examedia.com.ar/portada/post/88335505",
    "title": {
-    "es": "Daniel Angelici se reunió con el presidente del Senado italiano, Ignazio La Russa",
-    "it": "Daniel Angelici ha incontrato il presidente del Senato italiano, Ignazio La Russa"
+    "es": "Comites: en Buenos Aires, los duplicados del sobre se piden en el Consulado General hasta el viernes",
+    "it": "Comites: a Buenos Aires i duplicati della busta si chiedono al Consolato Generale fino a venerdì"
    },
    "summary": {
-    "es": "Según la agencia Noticias Argentinas, el dirigente y expresidente de Boca Juniors Daniel Angelici se reunió con Ignazio La Russa para analizar la situación de la colectividad italiana en la Argentina. El encuentro se dio a pocos días de la renovación de los Comites del 4 de diciembre; ambos, según la nota, destacaron la participación institucional de cara también a las elecciones parlamentarias italianas de 2027.",
-    "it": "Secondo l'agenzia Noticias Argentinas, il dirigente ed ex presidente del Boca Juniors Daniel Angelici ha incontrato Ignazio La Russa per analizzare la situazione della collettività italiana in Argentina. L'incontro è avvenuto a pochi giorni dal rinnovo dei Comites del 4 dicembre; entrambi, secondo la nota, hanno sottolineato la partecipazione istituzionale anche in vista delle elezioni politiche italiane del 2027."
+    "es": "Quienes se inscribieron para votar y no recibieron el sobre pueden pedir un duplicado en el Consulado General de Italia en Buenos Aires hasta el viernes 4 de diciembre, de 9 a 13 y de 14 a 16. Los Comites, creados en 1985, duran cinco años y tienen 12 o 18 miembros según el número de inscriptos en el AIRE.",
+    "it": "Chi si è iscritto per votare e non ha ricevuto la busta può chiedere un duplicato al Consolato Generale d'Italia a Buenos Aires fino a venerdì 4 dicembre, dalle 9 alle 13 e dalle 14 alle 16. I Comites, istituiti nel 1985, durano cinque anni e hanno 12 o 18 membri secondo il numero di iscritti all'AIRE."
    }
   },
   {
-   "id": "comites-cuyo-62000-habilitados",
-   "topic": "politica",
-   "source": "Diario Mendoza Sur",
-   "place": "Mendoza",
-   "country": "AR",
-   "area": "cuyo",
-   "kind": "comunita",
-   "date": "2026-11-24",
-   "url": "https://diariomendozasur.com/sociales/no-dejen-de-votar-renovacion-del-com-it-es",
-   "title": {
-    "es": "Comites de Mendoza: unos 62.000 italianos de Cuyo pueden votar y el escrutinio será el 5 de diciembre",
-    "it": "Comites di Mendoza: circa 62.000 italiani del Cuyo possono votare e lo scrutinio sarà il 5 dicembre"
-   },
-   "summary": {
-    "es": "En la circunscripción consular de Mendoza, que abarca Mendoza, San Juan y San Luis, hay unos 62.000 ciudadanos italianos habilitados y compiten dos listas por 12 cargos. El voto es por correspondencia solo para quienes se inscribieron; los sobres deben llegar al consulado antes del 4 de diciembre y el escrutinio está previsto para el 5. Quien no recibió el sobre puede pedir un duplicado en el consulado.",
-    "it": "Nella circoscrizione consolare di Mendoza, che comprende Mendoza, San Juan e San Luis, ci sono circa 62.000 cittadini italiani aventi diritto e due liste si contendono 12 seggi. Il voto è per corrispondenza solo per chi si è iscritto; le buste devono arrivare al consolato entro il 4 dicembre e lo scrutinio è previsto per il 5. Chi non ha ricevuto la busta può chiedere un duplicato al consolato."
-   }
-  },
-  {
-   "id": "iic-catalogo-pinocchio-200-afiches",
-   "topic": "cultura",
-   "source": "Istituto Italiano di Cultura de Buenos Aires",
-   "place": "Buenos Aires",
-   "country": "AR",
-   "area": "amba",
-   "kind": "istituzionale",
-   "date": "2026-11-24",
-   "url": "https://iicbuenosaires.esteri.it/es/news/dall_istituto/2026/11/publicado-el-catalogo-pinocchio-una-metafora-contemporanea/",
-   "title": {
-    "es": "Pinocchio: el Instituto Italiano de Cultura publica el catálogo de 200 afiches por el bicentenario de Collodi",
-    "it": "Pinocchio: l'Istituto Italiano di Cultura pubblica il catalogo di 200 manifesti per il bicentenario di Collodi"
-   },
-   "summary": {
-    "es": "El Instituto Italiano de Cultura de Buenos Aires publicó el catálogo de la muestra «Pinocchio: una metafora contemporanea», que reúne 200 afiches de artistas. La iniciativa forma parte del bicentenario del nacimiento de Carlo Collodi (1826-2026) y de la XXVI Semana de la Lengua Italiana.",
-    "it": "L'Istituto Italiano di Cultura di Buenos Aires ha pubblicato il catalogo della mostra «Pinocchio: una metafora contemporanea», che raccoglie 200 manifesti d'artista. L'iniziativa fa parte del bicentenario della nascita di Carlo Collodi (1826-2026) e della XXVI Settimana della Lingua Italiana."
-   }
-  },
-  {
-   "id": "necochea-colectividades-enero-italianas",
+   "id": "salta-sociedad-italiana-sabores-de-italia",
    "topic": "comunita",
-   "source": "Ahora Info",
-   "place": "Necochea",
+   "source": "El Tribuno",
+   "place": "Salta",
    "country": "AR",
-   "area": "bonaerense",
+   "area": "noa",
    "kind": "comunita",
-   "date": "2026-11-24",
-   "url": "https://ahorainfo.com.ar/2026/11/24/necochea-fiesta-de-las-colectividades-en-enero/",
+   "date": "2026-12-01",
+   "url": "https://www.eltribuno.com/vida-y-tendencia/2026-12-1-9-52-0-los-italianos-despiden-el-ano-con-el-ciclo-sabores-de-italia",
    "title": {
-    "es": "Necochea: lucanos, calabreses y marchigianos ya preparan la Fiesta de las Colectividades de enero",
-    "it": "Necochea: lucani, calabresi e marchigiani preparano già la Festa delle Collettività di gennaio"
+    "es": "Salta: la Sociedad Italiana despide el año con «Sabores de Italia» el sábado 5",
+    "it": "Salta: la Società Italiana saluta l'anno con «Sapori d'Italia» sabato 5"
    },
    "summary": {
-    "es": "La 23.ª Fiesta de las Colectividades de Necochea se hará el 15, 16 y 17 de enero en el Parque Miguel Lillo, con diez instituciones extranjeras. Entre ellas están las colectividades italianas de Basilicata, Calabria y Marche. Los cuerpos de baile ya ensayan y la grilla de invitados de otras localidades aún debe confirmarse. La fiesta nació en 1989.",
-    "it": "La 23ª Festa delle Collettività di Necochea si terrà il 15, 16 e 17 gennaio al Parco Miguel Lillo, con dieci istituzioni straniere. Tra queste ci sono le collettività italiane di Basilicata, Calabria e Marche. I corpi di ballo stanno già provando e il programma degli ospiti di altre località deve ancora essere confermato. La festa è nata nel 1989."
+    "es": "La Sociedad Italiana de Salta (Zuviría 380) organiza el sábado 5 de diciembre a las 21 la velada «Sabores de Italia», con platos regionales del norte y del sur de Italia hechos con recetas de los inmigrantes llegados en los años 50. Cantarán el tenor Oscar Otero y la soprano Lucero Solís. Lo recaudado irá a reparar el edificio de 1888, patrimonio histórico de Salta.",
+    "it": "La Società Italiana di Salta (Zuviría 380) organizza sabato 5 dicembre alle 21 la serata «Sapori d'Italia», con piatti regionali del nord e del sud Italia preparati con le ricette degli immigrati arrivati negli anni Cinquanta. Canteranno il tenore Oscar Otero e il soprano Lucero Solís. Il ricavato andrà al restauro dell'edificio del 1888, patrimonio storico di Salta."
+   }
+  },
+  {
+   "id": "ushuaia-sociedad-italiana-conversatorio-dos-orillas",
+   "topic": "comunita",
+   "source": "Sur54",
+   "place": "Ushuaia",
+   "country": "AR",
+   "area": "patagonia",
+   "kind": "comunita",
+   "date": "2026-12-01",
+   "url": "https://www.sur54.com/noticias/2026/12/01/133752-la-municipalidad-de-ushuaia-realizara-el-conversatorio-dos-orillas-un-mismo-territorio",
+   "title": {
+    "es": "Ushuaia: la Sociedad Italiana recibe el conversatorio de antiguos pobladores «Dos orillas, un mismo territorio»",
+    "it": "Ushuaia: la Società Italiana ospita l'incontro tra antichi abitanti «Due sponde, uno stesso territorio»"
+   },
+   "summary": {
+    "es": "La Sociedad Italiana de Ushuaia (Marcos Zar 403) será sede el viernes 4 de diciembre a las 17 del conversatorio «Dos orillas, un mismo territorio», organizado por la Municipalidad y el Consulado de Chile. Forma parte del XIII Encuentro Binacional de Antiguos Pobladores, del 2 al 5 de diciembre en Ushuaia y Puerto Williams. La entrada es libre.",
+    "it": "La Società Italiana di Ushuaia (Marcos Zar 403) ospiterà venerdì 4 dicembre alle 17 l'incontro «Due sponde, uno stesso territorio», organizzato dal Comune e dal Consolato del Cile. Fa parte del XIII Incontro Binazionale degli Antichi Abitanti, dal 2 al 5 dicembre a Ushuaia e Puerto Williams. L'ingresso è libero."
+   }
+  },
+  {
+   "id": "maria-juana-cine-club-sociedad-italiana",
+   "topic": "cultura",
+   "source": "Radio María Juana",
+   "place": "María Juana",
+   "country": "AR",
+   "area": "centro",
+   "kind": "comunita",
+   "date": "2026-12-01",
+   "url": "https://radiomariajuana.com/cine-club-sociedad-italiana-presenta-el-corazon-de-la-bestia-con-brad-pitt/",
+   "title": {
+    "es": "María Juana: el Cine Club de la Sociedad Italiana tiene función el viernes 4",
+    "it": "María Juana: il Cineclub della Società Italiana ha una proiezione venerdì 4"
+   },
+   "summary": {
+    "es": "El Cine Club de la Sociedad Italiana de María Juana, en Santa Fe, proyecta el viernes 4 de diciembre a las 21.30 la película «El corazón de la bestia», de David Ayer. La entrada general cuesta 5.000 pesos y 4.000 para los socios.",
+    "it": "Il Cineclub della Società Italiana di María Juana, in provincia di Santa Fe, proietta venerdì 4 dicembre alle 21.30 il film «El corazón de la bestia», di David Ayer. L'ingresso costa 5.000 pesos, 4.000 per i soci."
    }
   }
  ]
