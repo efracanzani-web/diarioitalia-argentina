@@ -1,0 +1,122 @@
+{
+ "edition": "2026-12-03",
+ "updated": "2026-12-03T07:00:00-03:00",
+ "sources_monitored": 121,
+ "items": [
+  {
+   "id": "comites-voto-vence-viernes-4-mar-del-plata",
+   "topic": "politica",
+   "lead": true,
+   "source": "Infobrisas",
+   "place": "Mar del Plata",
+   "country": "AR",
+   "area": "bonaerense",
+   "kind": "comunita",
+   "date": "2026-12-02",
+   "url": "https://www.infobrisas.com/noticias/2026/12/02/116756-voto-italiano-en-mar-del-plata-el-plazo-vence-este-viernes-4",
+   "title": {
+    "es": "Comites: el voto vence este viernes 4; en Mar del Plata aún se retiran duplicados del sobre",
+    "it": "Comites: il voto scade venerdì 4; a Mar del Plata si ritirano ancora i duplicati del plico"
+   },
+   "summary": {
+    "es": "El sobre con el voto para renovar el Comites debe llegar al consulado antes del viernes 4 de diciembre. En la circunscripción de Mar del Plata, los inscriptos que no recibieron el paquete electoral pueden retirar un duplicado en el Consulado de Italia (Falucho 1416), de 9 a 15, presentando el DNI.",
+    "it": "Il plico con il voto per il rinnovo del Comites deve arrivare in consolato entro venerdì 4 dicembre. Nella circoscrizione di Mar del Plata, gli iscritti che non hanno ricevuto il plico elettorale possono ritirare un duplicato al Consolato d'Italia (Falucho 1416), dalle 9 alle 15, presentando il DNI."
+   }
+  },
+  {
+   "id": "tucuman-relatos-de-humba-sociedad-italiana",
+   "topic": "cultura",
+   "source": "Diario Cuarto Poder",
+   "place": "San Miguel de Tucumán",
+   "country": "AR",
+   "area": "noa",
+   "kind": "comunita",
+   "date": "2026-12-02",
+   "url": "https://www.diariocuartopoder.com/relatos-de-humba-multiplicaran-la-magia-ancestral-en-la-sociedad-italiana-de-tucuman/",
+   "title": {
+    "es": "Tucumán: Bruno Cinellu presenta «Relatos de Humba» el viernes 4 en la Sociedad Italiana",
+    "it": "Tucumán: Bruno Cinellu presenta «Relatos de Humba» venerdì 4 alla Sociedad Italiana"
+   },
+   "summary": {
+    "es": "La Asociación Italiana de Tucumán organiza la presentación de la novela «Relatos de Humba. En busca del eco ancestral», de Bruno Cinellu, el viernes 4 de diciembre a las 20 en la Sociedad Italiana (24 de Setiembre 1021), con entrada libre. Acompañan el Viceconsulado de Italia y adhieren el Círculo Sardo del NOA y las asociaciones siciliana y piemontesa.",
+    "it": "L'Associazione Italiana di Tucumán organizza la presentazione del romanzo «Relatos de Humba. En busca del eco ancestral» di Bruno Cinellu, venerdì 4 dicembre alle 20 alla Sociedad Italiana (24 de Setiembre 1021), a ingresso libero. Collabora il Viceconsolato d'Italia e aderiscono il Circolo Sardo del NOA e le associazioni siciliana e piemontese."
+   }
+  },
+  {
+   "id": "rosario-camara-italiana-argentina-lng-pymes",
+   "topic": "economia",
+   "source": "On24",
+   "place": "Rosario",
+   "country": "AR",
+   "area": "centro",
+   "kind": "comunita",
+   "date": "2026-11-30",
+   "url": "https://www.on24.com.ar/negocios/la-inversion-de-us-51-000-millones-que-abre-oportunidades-de-negocios-para-empresas-de-rosario/",
+   "title": {
+    "es": "Rosario: la Cámara de Comercio Italiana ve oportunidades para pymes proveedoras de Argentina LNG",
+    "it": "Rosario: la Camera di Commercio Italiana vede opportunità per le pmi fornitrici di Argentina LNG"
+   },
+   "summary": {
+    "es": "Tras la firma de la decisión final de inversión de Argentina LNG, en la que la italiana Eni tiene el 32%, la Cámara de Comercio Italiana de Rosario destacó el efecto multiplicador del proyecto para las pymes de la región que puedan convertirse en proveedoras. La inversión total proyectada es de unos 51.000 millones de dólares.",
+    "it": "Dopo la firma della decisione finale di investimento di Argentina LNG, in cui l'italiana Eni detiene il 32%, la Camera di Commercio Italiana di Rosario ha sottolineato l'effetto moltiplicatore del progetto per le pmi della regione che possono diventare fornitrici. L'investimento totale previsto è di circa 51 miliardi di dollari."
+   }
+  },
+  {
+   "id": "nicoletti-reunion-senadora-bullrich",
+   "topic": "economia",
+   "source": "Embajada de Italia en Argentina",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "nacional",
+   "kind": "istituzionale",
+   "date": "2026-12-02",
+   "url": "https://ambbuenosaires.esteri.it/es/news/dall_ambasciata/2026/12/el-embajador-nicoletti-se-reune-con-la-senadora-patricia-bullrich/",
+   "title": {
+    "es": "El embajador Nicoletti se reunió con la senadora Patricia Bullrich",
+    "it": "L'ambasciatore Nicoletti ha incontrato la senatrice Patricia Bullrich"
+   },
+   "summary": {
+    "es": "El embajador de Italia, Fabrizio Nicoletti, se reunió el miércoles 2 en el Senado con la senadora Patricia Bullrich, jefa del bloque de La Libertad Avanza. Según la Embajada, repasaron la relación bilateral y mencionaron la decisión final de inversión de Argentina LNG, firmada el 30 de noviembre con Eni.",
+    "it": "L'ambasciatore d'Italia Fabrizio Nicoletti ha incontrato mercoledì 2 al Senato la senatrice Patricia Bullrich, capogruppo di La Libertad Avanza. Secondo l'Ambasciata, hanno passato in rassegna le relazioni bilaterali e citato la decisione finale di investimento di Argentina LNG, firmata il 30 novembre con Eni."
+   }
+  },
+  {
+   "id": "cgie-plenaria-roma-comites-cittadinanza",
+   "topic": "politica",
+   "source": "CGIL",
+   "place": "Roma",
+   "country": "IT",
+   "area": "italia",
+   "kind": "agenzia",
+   "date": "2026-12-01",
+   "url": "https://www.cgil.it/ci-occupiamo-di/politiche-internazionali/cgie-conclusa-la-plenaria-di-roma-al-centro-comites-cittadinanza-e-riforma-della-rappresentanza-haawb210",
+   "title": {
+    "es": "El CGIE cerró su plenaria en Roma: Comites, ciudadanía y reforma de la representación",
+    "it": "Il CGIE ha chiuso la plenaria a Roma: Comites, cittadinanza e riforma della rappresentanza"
+   },
+   "summary": {
+    "es": "La asamblea plenaria del CGIE se realizó en Roma del 23 al 27 de noviembre. Según el resumen publicado, pidió simplificar los procedimientos de voto de los Comites, planteó revisar las restricciones a la ciudadanía introducidas en 2025 y debatió una reforma del propio Consejo para reforzar su representatividad.",
+    "it": "L'assemblea plenaria del CGIE si è svolta a Roma dal 23 al 27 novembre. Secondo il resoconto pubblicato, ha chiesto di semplificare le procedure di voto dei Comites, ha proposto di rivedere le restrizioni alla cittadinanza introdotte nel 2025 e ha discusso una riforma del Consiglio per rafforzarne la rappresentatività."
+   }
+  },
+  {
+   "id": "iic-pinocchio-visitas-escuelas-ultimos-dias",
+   "topic": "cultura",
+   "source": "Istituto Italiano di Cultura de Buenos Aires",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "istituzionale",
+   "date": "2026-12-03",
+   "url": "https://iicbuenosaires.esteri.it/es/gli_eventi/calendario/listituto-italiano-di-cultura-invita-a-scoprire-la-magia-di-pinocchio/",
+   "title": {
+    "es": "Pinocchio para escuelas: últimas visitas guiadas en el Instituto Italiano de Cultura",
+    "it": "Pinocchio per le scuole: ultime visite guidate all'Istituto Italiano di Cultura"
+   },
+   "summary": {
+    "es": "El Instituto Italiano de Cultura de Buenos Aires ofrece hasta el viernes 4 de diciembre, por la mañana, visitas gratuitas para grupos escolares en torno al Pinocchio de Collodi, en Alvear 1119. La muestra de 200 afiches por el bicentenario del autor sigue abierta en la Sala Roma hasta el 28 de enero.",
+    "it": "L'Istituto Italiano di Cultura di Buenos Aires offre fino a venerdì 4 dicembre, al mattino, visite gratuite per gruppi scolastici dedicate al Pinocchio di Collodi, in Alvear 1119. La mostra di 200 manifesti per il bicentenario dell'autore resta aperta nella Sala Roma fino al 28 gennaio."
+   }
+  }
+ ]
+}
