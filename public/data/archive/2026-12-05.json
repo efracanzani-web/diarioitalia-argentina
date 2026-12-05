@@ -1,0 +1,141 @@
+{
+ "edition": "2026-12-05",
+ "updated": "2026-12-05T07:00:00-03:00",
+ "sources_monitored": 121,
+ "items": [
+  {
+   "id": "comites-escrutinio-comienza-sabado-5",
+   "topic": "politica",
+   "lead": true,
+   "source": "Italia Chiama Italia",
+   "place": "Argentina",
+   "country": "AR",
+   "area": "nacional",
+   "kind": "agenzia",
+   "date": "2026-12-04",
+   "url": "https://www.italiachiamaitalia.it/elezioni-comites-2026-oggi-ultimo-giorno-per-votare-domani-lo-scrutinio/",
+   "title": {
+    "es": "Comites: cerrada la votación, hoy empieza el escrutinio en los consulados",
+    "it": "Comites: chiuso il voto, oggi inizia lo scrutinio nei consolati"
+   },
+   "summary": {
+    "es": "El plazo para que los votos de las elecciones de los Comites llegaran a los consulados venció el viernes 4 de diciembre a las 23:59, hora local. Este sábado 5 comienza el escrutinio en las mesas instaladas en las sedes consulares. Según la publicación, en todo el mundo hay unas 200.000 personas inscriptas para votar y 187 listas admitidas.",
+    "it": "Il termine perché i voti per le elezioni dei Comites arrivassero nei consolati è scaduto venerdì 4 dicembre alle 23:59, ora locale. Sabato 5 inizia lo scrutinio nei seggi allestiti presso le sedi consolari. Secondo la testata, nel mondo sono circa 200.000 gli iscritti al voto e 187 le liste ammesse."
+   }
+  },
+  {
+   "id": "italy-meets-argentina-minerales-criticos",
+   "topic": "economia",
+   "source": "Embajada de Italia en Argentina",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "nacional",
+   "kind": "istituzionale",
+   "date": "2026-12-04",
+   "url": "https://ambbuenosaires.esteri.it/es/news/dall_ambasciata/2026/12/el-embajador-nicoletti-participa-en-el-evento-italy-meets-argentina-critical-and-industrial-minerals/",
+   "title": {
+    "es": "Minerales críticos: empresas e instituciones italianas y argentinas se reunieron en el Círculo Italiano",
+    "it": "Minerali critici: imprese e istituzioni italiane e argentine riunite al Circolo Italiano"
+   },
+   "summary": {
+    "es": "El embajador Fabrizio Nicoletti participó el jueves 3 en «Italy meets Argentina | Critical and Industrial Minerals», en el Círculo Italiano de Buenos Aires, junto a la CDP, la Cámara de Comercio Italiana y la UIA. El encuentro da seguimiento a la declaración conjunta sobre minerales críticos firmada por los cancilleres en septiembre.",
+    "it": "L'ambasciatore Fabrizio Nicoletti ha partecipato giovedì 3 a «Italy meets Argentina | Critical and Industrial Minerals», al Circolo Italiano di Buenos Aires, insieme a CDP, Camera di Commercio Italiana e UIA. L'incontro dà seguito alla dichiarazione congiunta sui minerali critici firmata dai ministri degli Esteri a settembre."
+   }
+  },
+  {
+   "id": "iic-residencia-escritores-malba-2027",
+   "topic": "cultura",
+   "source": "Istituto Italiano di Cultura de Buenos Aires",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "istituzionale",
+   "date": "2026-12-03",
+   "url": "https://iicbuenosaires.esteri.it/es/news/dall_istituto/2026/12/residencia-de-escritores-malba-rem-2027-nueva-fecha-de-cierre/",
+   "title": {
+    "es": "Residencia de Escritores Malba 2027: la convocatoria, con una beca para autores italianos, cierra el 10 de diciembre",
+    "it": "Residenza Scrittori Malba 2027: il bando, con una borsa per autori italiani, chiude il 10 dicembre"
+   },
+   "summary": {
+    "es": "El Instituto Italiano de Cultura y el Malba prorrogaron hasta el 10 de diciembre la convocatoria de la Residencia de Escritores 2027, que ofrece cinco semanas en Buenos Aires entre abril y diciembre. El Instituto financia una beca exclusiva para un autor italiano. Se requieren al menos tres libros publicados y los seleccionados se conocerán en febrero.",
+    "it": "L'Istituto Italiano di Cultura e il Malba hanno prorogato al 10 dicembre il bando della Residenza Scrittori 2027, che offre cinque settimane a Buenos Aires tra aprile e dicembre. L'Istituto finanzia una borsa riservata a un autore italiano. Servono almeno tre libri pubblicati; i selezionati saranno resi noti a febbraio."
+   }
+  },
+  {
+   "id": "tigre-sociedad-italiana-cena-fin-de-ano",
+   "topic": "comunita",
+   "source": "Sociedad Italiana de Tigre",
+   "place": "Tigre",
+   "country": "AR",
+   "area": "amba",
+   "kind": "comunita",
+   "date": "2026-11-26",
+   "url": "https://www.socitalianadetigre.com.ar/novedad.php?id=318",
+   "title": {
+    "es": "Tigre: la Sociedad Italiana despide el año con una cena el sábado 12 de diciembre",
+    "it": "Tigre: la Società Italiana saluta l'anno con una cena sabato 12 dicembre"
+   },
+   "summary": {
+    "es": "La Sociedad Italiana de Tigre, fundada en 1878, organiza su cena de fin de año el sábado 12 de diciembre a las 21 en su sede de Av. Daniel M. Cazón 1336. Las consultas y reservas se hacen por WhatsApp, según informó la entidad.",
+    "it": "La Società Italiana di Tigre, fondata nel 1878, organizza la cena di fine anno sabato 12 dicembre alle 21 nella sede di Av. Daniel M. Cazón 1336. Informazioni e prenotazioni via WhatsApp, come comunicato dall'associazione."
+   }
+  },
+  {
+   "id": "el-socorro-fiesta-colectividades-italia",
+   "topic": "comunita",
+   "source": "Código Baires",
+   "place": "El Socorro (Pergamino)",
+   "country": "AR",
+   "area": "bonaerense",
+   "kind": "comunita",
+   "date": "2026-12-02",
+   "url": "https://www.codigobaires.com.ar/2026-12-02/vuelve-la-fiesta-de-las-colectividades-a-pergamino-252203/",
+   "title": {
+    "es": "Pergamino: Italia participa hoy de la Fiesta de las Colectividades de El Socorro",
+    "it": "Pergamino: l'Italia partecipa oggi alla Festa delle Collettività di El Socorro"
+   },
+   "summary": {
+    "es": "La localidad de El Socorro, en el partido de Pergamino, celebra este sábado 5 de diciembre la séptima Fiesta de las Colectividades en la Plaza del Reencuentro, con entrada libre. Italia figura entre las delegaciones, junto a España, Croacia, Siria, Líbano, el País Vasco y Francia, con gastronomía típica, música, danzas y feria de artesanos.",
+    "it": "El Socorro, nel partido di Pergamino, celebra sabato 5 dicembre la settima Festa delle Collettività nella Plaza del Reencuentro, a ingresso libero. L'Italia è tra le delegazioni, con Spagna, Croazia, Siria, Libano, Paesi Baschi e Francia, tra gastronomia tipica, musica, danze e fiera artigianale."
+   }
+  },
+  {
+   "id": "sunchales-tejiendo-historias-sociedad-italiana",
+   "topic": "cultura",
+   "source": "Diario Castellanos",
+   "place": "Sunchales",
+   "country": "AR",
+   "area": "centro",
+   "kind": "comunita",
+   "date": "2026-12-04",
+   "url": "https://diariocastellanos.com.ar/region/2026/12/04/charla-abierta-del-proyecto-tejiendo-historias.htm",
+   "title": {
+    "es": "Sunchales: la Sociedad Italiana «Alfredo Cappellini» recibe la charla «Tejiendo Historias» el 16 de diciembre",
+    "it": "Sunchales: la Società Italiana «Alfredo Cappellini» ospita l'incontro «Tejiendo Historias» il 16 dicembre"
+   },
+   "summary": {
+    "es": "En el marco de los 140 años de Sunchales, la Municipalidad presentará el proyecto «Tejiendo Historias» el miércoles 16 de diciembre a las 19 en la Sociedad Italiana «Alfredo Cappellini». Habrá exposiciones breves, la presentación de la investigación de la antropóloga María Laura Ochoa y un conversatorio, con entrada libre.",
+    "it": "Per i 140 anni di Sunchales, il Comune presenterà il progetto «Tejiendo Historias» mercoledì 16 dicembre alle 19 nella Società Italiana «Alfredo Cappellini». Sono previsti brevi interventi, la presentazione della ricerca dell'antropologa María Laura Ochoa e un dibattito, a ingresso libero."
+   }
+  },
+  {
+   "id": "santa-fe-circulo-siciliano-nueva-comision",
+   "topic": "comunita",
+   "source": "El Litoral",
+   "place": "Santa Fe",
+   "country": "AR",
+   "area": "centro",
+   "kind": "comunita",
+   "date": "2026-11-30",
+   "url": "https://www.ellitoral.com/regionales/circulosicilianodesantafe-colectividaditaliana-comisiondirectiva-giulianoovandosalemi-centrocomercialdesantafe-susanadorato-marcelocornut_0_sGIDztCHSB.html",
+   "title": {
+    "es": "Santa Fe: el Círculo Siciliano cerró el año y presentó su nueva comisión directiva",
+    "it": "Santa Fe: il Circolo Siciliano chiude l'anno e presenta il nuovo direttivo"
+   },
+   "summary": {
+    "es": "El Círculo Siciliano de Santa Fe cerró su ciclo 2026 con una merienda en el Centro Comercial de la ciudad y presentó la comisión directiva para 2027-2028, con la despedida del presidente Giuliano Ovando Salemi. Participaron representantes del Comites, alumnos del curso de italiano de Susana Dorato y el grupo de baile de la Asociación Calabresa.",
+    "it": "Il Circolo Siciliano di Santa Fe ha chiuso il 2026 con una merenda al Centro Comercial della città e ha presentato il direttivo 2027-2028, con il saluto del presidente uscente Giuliano Ovando Salemi. Presenti rappresentanti del Comites, gli allievi del corso di italiano di Susana Dorato e il gruppo di ballo dell'Associazione Calabrese."
+   }
+  }
+ ]
+}

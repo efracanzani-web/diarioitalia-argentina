@@ -1,159 +1,140 @@
 {
- "edition": "2026-12-04",
- "updated": "2026-12-04T07:00:00-03:00",
+ "edition": "2026-12-05",
+ "updated": "2026-12-05T07:00:00-03:00",
  "sources_monitored": 121,
  "items": [
   {
-   "id": "comites-cordoba-consulado-abierto-hasta-medianoche",
+   "id": "comites-escrutinio-comienza-sabado-5",
    "topic": "politica",
    "lead": true,
-   "source": "Consulado General de Italia en Córdoba",
-   "place": "Córdoba",
+   "source": "Italia Chiama Italia",
+   "place": "Argentina",
    "country": "AR",
-   "area": "centro",
-   "kind": "istituzionale",
-   "date": "2026-12-03",
-   "url": "https://conscordoba.esteri.it/es/news/dal_consolato/2026/12/aviso-importante-apertura-extraordinaria-para-la-entrega-de-duplicados-de-los-sobres-electorales-de-com-it-es/",
+   "area": "nacional",
+   "kind": "agenzia",
+   "date": "2026-12-04",
+   "url": "https://www.italiachiamaitalia.it/elezioni-comites-2026-oggi-ultimo-giorno-per-votare-domani-lo-scrutinio/",
    "title": {
-    "es": "Comites: hoy cierra la votación y el Consulado de Córdoba abre hasta las 23:59 para entregar duplicados",
-    "it": "Comites: oggi si chiude il voto e il Consolato di Córdoba resta aperto fino alle 23:59 per i duplicati"
+    "es": "Comites: cerrada la votación, hoy empieza el escrutinio en los consulados",
+    "it": "Comites: chiuso il voto, oggi inizia lo scrutinio nei consolati"
    },
    "summary": {
-    "es": "Este viernes 4 de diciembre vence el plazo para que el voto de las elecciones del Comites llegue al consulado. En Córdoba, la sede de Av. Vélez Sársfield 360 abrirá de forma excepcional hasta las 23:59 para entregar duplicados del sobre electoral, solo a quienes pidieron votar a tiempo y no recibieron el paquete.",
-    "it": "Venerdì 4 dicembre scade il termine perché il voto per le elezioni del Comites arrivi in consolato. A Córdoba la sede di Av. Vélez Sársfield 360 resterà aperta in via eccezionale fino alle 23:59 per consegnare i duplicati del plico elettorale, solo a chi ha esercitato l'opzione in tempo e non ha ricevuto il plico."
+    "es": "El plazo para que los votos de las elecciones de los Comites llegaran a los consulados venció el viernes 4 de diciembre a las 23:59, hora local. Este sábado 5 comienza el escrutinio en las mesas instaladas en las sedes consulares. Según la publicación, en todo el mundo hay unas 200.000 personas inscriptas para votar y 187 listas admitidas.",
+    "it": "Il termine perché i voti per le elezioni dei Comites arrivassero nei consolati è scaduto venerdì 4 dicembre alle 23:59, ora locale. Sabato 5 inizia lo scrutinio nei seggi allestiti presso le sedi consolari. Secondo la testata, nel mondo sono circa 200.000 gli iscritti al voto e 187 le liste ammesse."
    }
   },
   {
-   "id": "comites-mendoza-plazo-final-23-59",
-   "topic": "politica",
-   "source": "Consulado General de Italia en Mendoza",
-   "place": "Mendoza",
-   "country": "AR",
-   "area": "cuyo",
-   "kind": "istituzionale",
-   "date": "2026-12-03",
-   "url": "https://consmendoza.esteri.it/es/news/dal_consolato/2026/12/elecciones-comites-plazo-final/",
-   "title": {
-    "es": "Mendoza: el plazo para pedir duplicados y entregar el voto del Comites vence hoy a las 23:59",
-    "it": "Mendoza: il termine per chiedere i duplicati e consegnare il voto del Comites scade oggi alle 23:59"
-   },
-   "summary": {
-    "es": "El Consulado General de Italia en Mendoza recordó que el plazo final para solicitar duplicados y entregar el sobre con el voto para el Comites de Cuyo vence este viernes 4 de diciembre a las 23:59, inclusive.",
-    "it": "Il Consolato Generale d'Italia a Mendoza ha ricordato che il termine ultimo per chiedere i duplicati e consegnare il plico con il voto per il Comites di Cuyo scade venerdì 4 dicembre alle 23:59 incluse."
-   }
-  },
-  {
-   "id": "festival-cocina-italiana-hipodromo-palermo",
-   "topic": "cultura",
-   "source": "iProfesional",
+   "id": "italy-meets-argentina-minerales-criticos",
+   "topic": "economia",
+   "source": "Embajada de Italia en Argentina",
    "place": "Buenos Aires",
    "country": "AR",
-   "area": "amba",
-   "kind": "comunita",
-   "date": "2026-12-02",
-   "url": "https://www.iprofesional.com/actualidad/470734-llega-festival-comida-italiana-gratis-en-ciudad-de-buenos-aires-donde-y-cuando-sera",
+   "area": "nacional",
+   "kind": "istituzionale",
+   "date": "2026-12-04",
+   "url": "https://ambbuenosaires.esteri.it/es/news/dall_ambasciata/2026/12/el-embajador-nicoletti-participa-en-el-evento-italy-meets-argentina-critical-and-industrial-minerals/",
    "title": {
-    "es": "Festival de Cocina Italiana gratuito este fin de semana en el Hipódromo de Palermo",
-    "it": "Festival della Cucina Italiana gratuito questo fine settimana all'Ippodromo di Palermo"
+    "es": "Minerales críticos: empresas e instituciones italianas y argentinas se reunieron en el Círculo Italiano",
+    "it": "Minerali critici: imprese e istituzioni italiane e argentine riunite al Circolo Italiano"
    },
    "summary": {
-    "es": "El sábado 5 y el domingo 6 de diciembre, de 12 a 23, el Hipódromo de Palermo (Libertador y Dorrego) recibe la primera edición del Festival de Cocina Italiana, con entrada libre. Habrá platos regionales, pastas, pizzas y postres, un mercado de productos, música italiana y una exhibición de Vespas y Fiat 600 clásicos.",
-    "it": "Sabato 5 e domenica 6 dicembre, dalle 12 alle 23, l'Ippodromo di Palermo (Libertador e Dorrego) ospita la prima edizione del Festival della Cucina Italiana, a ingresso libero. Ci saranno piatti regionali, pasta, pizza e dolci, un mercato di prodotti, musica italiana e un'esposizione di Vespa e Fiat 600 d'epoca."
+    "es": "El embajador Fabrizio Nicoletti participó el jueves 3 en «Italy meets Argentina | Critical and Industrial Minerals», en el Círculo Italiano de Buenos Aires, junto a la CDP, la Cámara de Comercio Italiana y la UIA. El encuentro da seguimiento a la declaración conjunta sobre minerales críticos firmada por los cancilleres en septiembre.",
+    "it": "L'ambasciatore Fabrizio Nicoletti ha partecipato giovedì 3 a «Italy meets Argentina | Critical and Industrial Minerals», al Circolo Italiano di Buenos Aires, insieme a CDP, Camera di Commercio Italiana e UIA. L'incontro dà seguito alla dichiarazione congiunta sui minerali critici firmata dai ministri degli Esteri a settembre."
    }
   },
   {
-   "id": "iic-muestra-en-la-mente-del-lobo-c3",
+   "id": "iic-residencia-escritores-malba-2027",
    "topic": "cultura",
    "source": "Istituto Italiano di Cultura de Buenos Aires",
    "place": "Buenos Aires",
    "country": "AR",
    "area": "amba",
    "kind": "istituzionale",
-   "date": "2026-12-02",
-   "url": "https://iicbuenosaires.esteri.it/es/gli_eventi/calendario/nella-mente-del-lupo-unesperienza-per-comprendere-le-sfide-della-coesistenza/",
+   "date": "2026-12-03",
+   "url": "https://iicbuenosaires.esteri.it/es/news/dall_istituto/2026/12/residencia-de-escritores-malba-rem-2027-nueva-fecha-de-cierre/",
    "title": {
-    "es": "«En la mente del lobo»: llega al C3 la muestra inmersiva del museo MUSE de Trento",
-    "it": "«Nella mente del lupo»: arriva al C3 la mostra immersiva del MUSE di Trento"
+    "es": "Residencia de Escritores Malba 2027: la convocatoria, con una beca para autores italianos, cierra el 10 de diciembre",
+    "it": "Residenza Scrittori Malba 2027: il bando, con una borsa per autori italiani, chiude il 10 dicembre"
    },
    "summary": {
-    "es": "El Instituto Italiano de Cultura, el MUSE (Museo de las Ciencias de Trento) y el Centro Cultural de la Ciencia presentan por primera vez en Argentina una experiencia inmersiva que recrea un día en la vida de un lobo joven. Se visita gratis en Godoy Cruz 2270 los viernes y sábados de 12 a 18, hasta el 28 de febrero.",
-    "it": "L'Istituto Italiano di Cultura, il MUSE (Museo delle Scienze di Trento) e il Centro Cultural de la Ciencia presentano per la prima volta in Argentina un'esperienza immersiva che ricostruisce una giornata nella vita di un giovane lupo. Si visita gratis in Godoy Cruz 2270 il venerdì e il sabato dalle 12 alle 18, fino al 28 febbraio."
+    "es": "El Instituto Italiano de Cultura y el Malba prorrogaron hasta el 10 de diciembre la convocatoria de la Residencia de Escritores 2027, que ofrece cinco semanas en Buenos Aires entre abril y diciembre. El Instituto financia una beca exclusiva para un autor italiano. Se requieren al menos tres libros publicados y los seleccionados se conocerán en febrero.",
+    "it": "L'Istituto Italiano di Cultura e il Malba hanno prorogato al 10 dicembre il bando della Residenza Scrittori 2027, che offre cinque settimane a Buenos Aires tra aprile e dicembre. L'Istituto finanzia una borsa riservata a un autore italiano. Servono almeno tre libri pubblicati; i selezionati saranno resi noti a febbraio."
    }
   },
   {
-   "id": "iic-concierto-fin-de-ano-natale-goodman",
-   "topic": "cultura",
-   "source": "ANSA Latina",
-   "place": "Buenos Aires",
+   "id": "tigre-sociedad-italiana-cena-fin-de-ano",
+   "topic": "comunita",
+   "source": "Sociedad Italiana de Tigre",
+   "place": "Tigre",
    "country": "AR",
    "area": "amba",
-   "kind": "agenzia",
-   "date": "2026-12-03",
-   "url": "https://www.ansalatina.com/americalatina/noticia/cultura_y_moda/2026/12/03/concierto-de-fin-de-ano-del-instituto-italiano-de-cultura-de-buenos-aires_a9c40c45-27f1-45d2-a3e8-5a07db23e919.html",
+   "kind": "comunita",
+   "date": "2026-11-26",
+   "url": "https://www.socitalianadetigre.com.ar/novedad.php?id=318",
    "title": {
-    "es": "El Instituto Italiano de Cultura cerró el año con un concierto de Scarlatti a Piazzolla",
-    "it": "L'Istituto Italiano di Cultura ha chiuso l'anno con un concerto da Scarlatti a Piazzolla"
+    "es": "Tigre: la Sociedad Italiana despide el año con una cena el sábado 12 de diciembre",
+    "it": "Tigre: la Società Italiana saluta l'anno con una cena sabato 12 dicembre"
    },
    "summary": {
-    "es": "La soprano Paola Francesca Natale y el pianista napolitano Keith Goodman ofrecieron el jueves 3 el concierto de fin de año del Instituto Italiano de Cultura de Buenos Aires, con un programa que unió a Italia y Argentina: Scarlatti, Cimarosa, Mascagni, canción napolitana y Piazzolla, seguido de un brindis.",
-    "it": "Il soprano Paola Francesca Natale e il pianista napoletano Keith Goodman hanno tenuto giovedì 3 il concerto di fine anno dell'Istituto Italiano di Cultura di Buenos Aires, con un programma che ha unito Italia e Argentina: Scarlatti, Cimarosa, Mascagni, canzone napoletana e Piazzolla, seguito da un brindisi."
+    "es": "La Sociedad Italiana de Tigre, fundada en 1878, organiza su cena de fin de año el sábado 12 de diciembre a las 21 en su sede de Av. Daniel M. Cazón 1336. Las consultas y reservas se hacen por WhatsApp, según informó la entidad.",
+    "it": "La Società Italiana di Tigre, fondata nel 1878, organizza la cena di fine anno sabato 12 dicembre alle 21 nella sede di Av. Daniel M. Cazón 1336. Informazioni e prenotazioni via WhatsApp, come comunicato dall'associazione."
    }
   },
   {
-   "id": "neuquen-patronato-acli-atencion-circulo-sardo",
-   "topic": "cittadinanza",
-   "source": "Gobierno de la Provincia del Neuquén",
-   "place": "Neuquén",
-   "country": "AR",
-   "area": "patagonia",
-   "kind": "istituzionale",
-   "date": "2026-12-01",
-   "url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/01/268224-el-gobierno-provincial-abre-consultas-para-la-comunidad-italiana-y-espanola",
-   "title": {
-    "es": "Neuquén: el Patronato ACLI atenderá consultas de ciudadanía y previsión desde enero",
-    "it": "Neuquén: il Patronato ACLI riceverà per cittadinanza e previdenza da gennaio"
-   },
-   "summary": {
-    "es": "El gobierno neuquino, en convenio con el Círculo Sardo, habilitó la atención del Patronato ACLI Argentina en la capital provincial. Ofrecerá asesoramiento previsional, trámites consulares y documentación para la ciudadanía italiana y española. Los turnos se piden por WhatsApp desde el 1 de diciembre; la primera atención será el 7 y 8 de enero en Valdivia 737.",
-    "it": "Il governo di Neuquén, in convenzione con il Circolo Sardo, ha attivato lo sportello del Patronato ACLI Argentina nel capoluogo. Offrirà consulenza previdenziale, pratiche consolari e documenti per la cittadinanza italiana e spagnola. I turni si chiedono via WhatsApp dal 1° dicembre; il primo ricevimento sarà il 7 e 8 gennaio in Valdivia 737."
-   }
-  },
-  {
-   "id": "san-lorenzo-mercatino-di-natale-plaza-san-martin",
+   "id": "el-socorro-fiesta-colectividades-italia",
    "topic": "comunita",
-   "source": "Municipalidad de San Lorenzo",
-   "place": "San Lorenzo",
+   "source": "Código Baires",
+   "place": "El Socorro (Pergamino)",
+   "country": "AR",
+   "area": "bonaerense",
+   "kind": "comunita",
+   "date": "2026-12-02",
+   "url": "https://www.codigobaires.com.ar/2026-12-02/vuelve-la-fiesta-de-las-colectividades-a-pergamino-252203/",
+   "title": {
+    "es": "Pergamino: Italia participa hoy de la Fiesta de las Colectividades de El Socorro",
+    "it": "Pergamino: l'Italia partecipa oggi alla Festa delle Collettività di El Socorro"
+   },
+   "summary": {
+    "es": "La localidad de El Socorro, en el partido de Pergamino, celebra este sábado 5 de diciembre la séptima Fiesta de las Colectividades en la Plaza del Reencuentro, con entrada libre. Italia figura entre las delegaciones, junto a España, Croacia, Siria, Líbano, el País Vasco y Francia, con gastronomía típica, música, danzas y feria de artesanos.",
+    "it": "El Socorro, nel partido di Pergamino, celebra sabato 5 dicembre la settima Festa delle Collettività nella Plaza del Reencuentro, a ingresso libero. L'Italia è tra le delegazioni, con Spagna, Croazia, Siria, Libano, Paesi Baschi e Francia, tra gastronomia tipica, musica, danze e fiera artigianale."
+   }
+  },
+  {
+   "id": "sunchales-tejiendo-historias-sociedad-italiana",
+   "topic": "cultura",
+   "source": "Diario Castellanos",
+   "place": "Sunchales",
    "country": "AR",
    "area": "centro",
-   "kind": "istituzionale",
-   "date": "2026-12-03",
-   "url": "https://prensa.sanlorenzo.gob.ar/mercatino26/",
+   "kind": "comunita",
+   "date": "2026-12-04",
+   "url": "https://diariocastellanos.com.ar/region/2026/12/04/charla-abierta-del-proyecto-tejiendo-historias.htm",
    "title": {
-    "es": "San Lorenzo: la Sociedad Italiana organiza el Mercatino di Natale el sábado 5",
-    "it": "San Lorenzo: la Società Italiana organizza il Mercatino di Natale sabato 5"
+    "es": "Sunchales: la Sociedad Italiana «Alfredo Cappellini» recibe la charla «Tejiendo Historias» el 16 de diciembre",
+    "it": "Sunchales: la Società Italiana «Alfredo Cappellini» ospita l'incontro «Tejiendo Historias» il 16 dicembre"
    },
    "summary": {
-    "es": "La Sociedad Italiana Unione e Benevolenza y la Municipalidad de San Lorenzo (Santa Fe) realizan el sábado 5 de diciembre, desde las 19, el Mercatino di Natale en la plaza San Martín. Habrá gastronomía y bebidas típicas, danzas y música italiana y una feria de emprendedores.",
-    "it": "La Società Italiana Unione e Benevolenza e il Comune di San Lorenzo (Santa Fe) organizzano sabato 5 dicembre, dalle 19, il Mercatino di Natale in piazza San Martín. Ci saranno gastronomia e bevande tipiche, danze e musica italiana e una fiera di piccoli produttori."
+    "es": "En el marco de los 140 años de Sunchales, la Municipalidad presentará el proyecto «Tejiendo Historias» el miércoles 16 de diciembre a las 19 en la Sociedad Italiana «Alfredo Cappellini». Habrá exposiciones breves, la presentación de la investigación de la antropóloga María Laura Ochoa y un conversatorio, con entrada libre.",
+    "it": "Per i 140 anni di Sunchales, il Comune presenterà il progetto «Tejiendo Historias» mercoledì 16 dicembre alle 19 nella Società Italiana «Alfredo Cappellini». Sono previsti brevi interventi, la presentazione della ricerca dell'antropologa María Laura Ochoa e un dibattito, a ingresso libero."
    }
   },
   {
-   "id": "resistencia-centro-cultural-italo-argentino-cierre",
-   "topic": "cultura",
-   "source": "Chaco Día por Día",
-   "place": "Resistencia",
+   "id": "santa-fe-circulo-siciliano-nueva-comision",
+   "topic": "comunita",
+   "source": "El Litoral",
+   "place": "Santa Fe",
    "country": "AR",
-   "area": "nea",
+   "area": "centro",
    "kind": "comunita",
-   "date": "2026-12-03",
-   "url": "https://chacodiapordia.com/el-centro-cultural-del-italo-argentino-cierra-el-ano-con-muestras-y-show-de-sus-talleres-de-danzas-y-musicas/",
+   "date": "2026-11-30",
+   "url": "https://www.ellitoral.com/regionales/circulosicilianodesantafe-colectividaditaliana-comisiondirectiva-giulianoovandosalemi-centrocomercialdesantafe-susanadorato-marcelocornut_0_sGIDztCHSB.html",
    "title": {
-    "es": "Resistencia: el Centro Cultural Ítalo Argentino cierra el año con música y danza",
-    "it": "Resistencia: il Centro Culturale Italo Argentino chiude l'anno con musica e danza"
+    "es": "Santa Fe: el Círculo Siciliano cerró el año y presentó su nueva comisión directiva",
+    "it": "Santa Fe: il Circolo Siciliano chiude l'anno e presenta il nuovo direttivo"
    },
    "summary": {
-    "es": "El Centro Cultural Ítalo Argentino (Av. Chaco 1701) presenta el sábado 5 de diciembre, desde las 19:30, el show de sus talleres de música con más de 20 artistas, y el domingo 6, desde las 20, la muestra anual de los talleres de danza. La entrada general cuesta $5000.",
-    "it": "Il Centro Culturale Italo Argentino (Av. Chaco 1701) presenta sabato 5 dicembre, dalle 19:30, lo spettacolo dei suoi laboratori di musica con oltre 20 artisti, e domenica 6, dalle 20, la mostra annuale dei laboratori di danza. L'ingresso costa 5000 pesos."
+    "es": "El Círculo Siciliano de Santa Fe cerró su ciclo 2026 con una merienda en el Centro Comercial de la ciudad y presentó la comisión directiva para 2027-2028, con la despedida del presidente Giuliano Ovando Salemi. Participaron representantes del Comites, alumnos del curso de italiano de Susana Dorato y el grupo de baile de la Asociación Calabresa.",
+    "it": "Il Circolo Siciliano di Santa Fe ha chiuso il 2026 con una merenda al Centro Comercial della città e ha presentato il direttivo 2027-2028, con il saluto del presidente uscente Giuliano Ovando Salemi. Presenti rappresentanti del Comites, gli allievi del corso di italiano di Susana Dorato e il gruppo di ballo dell'Associazione Calabrese."
    }
   }
  ]
