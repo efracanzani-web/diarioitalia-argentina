@@ -405,10 +405,10 @@
     "area": "nacional",
     "sito": "https://ccibaires.com.ar",
     "facebook": "https://www.facebook.com/ccibaires",
-    "instagram": null,
+    "instagram": "https://www.instagram.com/camaraitalianaenargentina",
     "stato": "Verificata",
     "gruppo": "2 – Istituzionali",
-    "note": "Non letta da Apify: account inattivo (ultimo post: indirizzo errato, pagina non disponibile; verifica del 7/12/2026)."
+    "note": "Facebook non letta da Apify (pagina non disponibile; verifica del 7/12/2026); Instagram letto da Apify."
   },
   {
     "testata": "Cámara de Comercio Italiana de Rosario",
@@ -1373,5 +1373,60 @@
     "instagram": "https://www.instagram.com/italyinneuquen",
     "stato": "Account confermato",
     "gruppo": "2 – Istituzionali"
+  },
+  {
+    "testata": "Patronato ACLI Argentina",
+    "tipo": "Patronato",
+    "citta": "Buenos Aires",
+    "area": "nacional",
+    "sito": null,
+    "facebook": null,
+    "instagram": "https://www.instagram.com/patronatoacliargentina",
+    "stato": "Account confermato",
+    "gruppo": "1 – Media e associazioni"
+  },
+  {
+    "testata": "Patronato INCA-CGIL Argentina",
+    "tipo": "Patronato",
+    "citta": "Buenos Aires",
+    "area": "nacional",
+    "sito": null,
+    "facebook": null,
+    "instagram": "https://www.instagram.com/patronatoincaargentina",
+    "stato": "Account confermato",
+    "gruppo": "1 – Media e associazioni"
+  },
+  {
+    "testata": "Asociación Italiana Corrado Alvaro",
+    "tipo": "Cultura",
+    "citta": "Buenos Aires",
+    "area": "amba",
+    "sito": null,
+    "facebook": null,
+    "instagram": "https://www.instagram.com/asociacioncorradoalvaro",
+    "stato": "Account confermato",
+    "gruppo": "1 – Media e associazioni"
+  },
+  {
+    "testata": "Escuela Italiana de Mendoza",
+    "tipo": "Scuola",
+    "citta": "Mendoza",
+    "area": "cuyo",
+    "sito": null,
+    "facebook": null,
+    "instagram": "https://www.instagram.com/escuelaitaliana.mendoza",
+    "stato": "Account confermato",
+    "gruppo": "1 – Media e associazioni"
+  },
+  {
+    "testata": "Gruppo Folkloristico Italiano de Buenos Aires",
+    "tipo": "Cultura",
+    "citta": "Buenos Aires",
+    "area": "amba",
+    "sito": null,
+    "facebook": null,
+    "instagram": "https://www.instagram.com/folkitaliano",
+    "stato": "Account confermato",
+    "gruppo": "1 – Media e associazioni"
   }
 ]
