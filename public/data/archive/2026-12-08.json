@@ -1,0 +1,141 @@
+{
+ "edition": "2026-12-08",
+ "updated": "2026-12-08T07:00:00-03:00",
+ "sources_monitored": 126,
+ "items": [
+  {
+   "id": "comites-buenos-aires-resultados-2026",
+   "topic": "politica",
+   "lead": true,
+   "source": "Diario Popular",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "comunita",
+   "date": "2026-12-07",
+   "url": "https://www.diariopopular.com.ar/sociedad/en-su-primera-eleccion-uniti-se-convirtio-la-segunda-fuerza-la-colectividad-italiana-n932953",
+   "title": {
+    "es": "Comites de Buenos Aires: MAIE obtiene 7 de los 18 consejeros y UNITI, en su debut, 5",
+    "it": "Comites di Buenos Aires: il MAIE ottiene 7 dei 18 consiglieri e UNITI, al debutto, 5"
+   },
+   "summary": {
+    "es": "Según el escrutinio publicado por Diario Popular, en el Comites de Buenos Aires el MAIE sumó 4.137 votos (41,8%) y 7 bancas; UNITI, que se presentaba por primera vez, 2.736 votos (27,6%) y 5 bancas. Integrazione (15,5%) y USEI (15%) lograron 3 consejeros cada una. Votaron por correo los inscriptos en el registro especial.",
+    "it": "Secondo lo scrutinio pubblicato da Diario Popular, nel Comites di Buenos Aires il MAIE ha ottenuto 4.137 voti (41,8%) e 7 seggi; UNITI, alla prima partecipazione, 2.736 voti (27,6%) e 5 seggi. Integrazione (15,5%) e USEI (15%) hanno ottenuto 3 consiglieri ciascuna. Hanno votato per corrispondenza gli iscritti all'elenco speciale."
+   }
+  },
+  {
+   "id": "comites-resultados-provisorios-la-plata-cordoba",
+   "topic": "politica",
+   "source": "La Rosca Electoral",
+   "place": "La Plata / Córdoba",
+   "country": "AR",
+   "area": "nacional",
+   "kind": "comunita",
+   "date": "2026-12-07",
+   "url": "https://laroscaelectoral.com.ar/noticias/com-it-es-de-cuyo-el-recuento-extraoficial-da-996-votos-al-maie-y-672-a-la-otra-lista",
+   "title": {
+    "es": "Comites: primeros datos provisorios de La Plata y Córdoba, a la espera de las actas oficiales",
+    "it": "Comites: primi dati provvisori da La Plata e Córdoba, in attesa dei verbali ufficiali"
+   },
+   "summary": {
+    "es": "La Rosca Electoral recopiló cifras provisorias difundidas por Ricardo Merlo (MAIE): en La Plata, 62% para el MAIE y 38% para USEI; en Córdoba y NOA, 80% para la lista del MAIE y 20% para ADIA. El medio aclara que son datos de parte, no oficiales, y que los resultados definitivos los comunicarán los Comités Electorales de cada circunscripción.",
+    "it": "La Rosca Electoral ha raccolto dati provvisori diffusi da Ricardo Merlo (MAIE): a La Plata, 62% al MAIE e 38% a USEI; a Córdoba e nel NOA, 80% alla lista del MAIE e 20% ad ADIA. La testata precisa che si tratta di dati di parte, non ufficiali, e che i risultati definitivi saranno comunicati dai Comitati elettorali circoscrizionali."
+   }
+  },
+  {
+   "id": "comites-lomas-de-zamora-reparto-provisorio",
+   "topic": "politica",
+   "source": "La Rosca Electoral",
+   "place": "Lomas de Zamora",
+   "country": "AR",
+   "area": "amba",
+   "kind": "comunita",
+   "date": "2026-12-07",
+   "url": "https://laroscaelectoral.com.ar/archivo/comites-argentina",
+   "title": {
+    "es": "Comites de Lomas de Zamora: 1.899 votos y un reparto provisorio de los 12 consejeros",
+    "it": "Comites di Lomas de Zamora: 1.899 voti e una ripartizione provvisoria dei 12 consiglieri"
+   },
+   "summary": {
+    "es": "En la circunscripción de Lomas de Zamora se contaron 1.899 votos, según datos provisorios recogidos por La Rosca Electoral. El reparto estimado de los 12 consejeros es: MAIE 6 (898 votos), A Futuro e Radici 3 (418), Integrazione 2 (338) y Jóvenes Italoargentinos 1 (245). Las cifras deben confirmarse con el acta oficial.",
+    "it": "Nella circoscrizione di Lomas de Zamora sono stati contati 1.899 voti, secondo dati provvisori raccolti da La Rosca Electoral. La ripartizione stimata dei 12 consiglieri è: MAIE 6 (898 voti), A Futuro e Radici 3 (418), Integrazione 2 (338) e Jóvenes Italoargentinos 1 (245). Le cifre devono essere confermate dal verbale ufficiale."
+   }
+  },
+  {
+   "id": "comites-cuyo-resultado-mendoza",
+   "topic": "politica",
+   "source": "El Monterizo",
+   "place": "Mendoza",
+   "country": "AR",
+   "area": "cuyo",
+   "kind": "comunita",
+   "date": "2026-12-06",
+   "url": "https://elmonterizo.com/los-italianos-en-mendoza-votaron-y-la-lista-de-marcela-penna-se-impuso-con-claridad",
+   "title": {
+    "es": "Comites de Cuyo: la lista del MAIE encabezada por Marcela Penna se impone por 324 votos",
+    "it": "Comites del Cuyo: la lista del MAIE guidata da Marcela Penna vince con 324 voti di scarto"
+   },
+   "summary": {
+    "es": "En el escrutinio del Comites de Cuyo, con sede en Mendoza, la lista del MAIE obtuvo 996 votos y la lista opositora, que unió a dos espacios, 672. Hubo además 100 votos nulos, 32 en blanco y 14 impugnados, sobre un total de 1.814. Se eligen 12 consejeros; Marcela Penna, actual presidenta del comité, encabezaba la lista ganadora.",
+    "it": "Nello scrutinio del Comites del Cuyo, con sede a Mendoza, la lista del MAIE ha ottenuto 996 voti e la lista d'opposizione, che univa due gruppi, 672. Ci sono stati inoltre 100 voti nulli, 32 bianchi e 14 contestati, su un totale di 1.814. Si eleggono 12 consiglieri; Marcela Penna, attuale presidente del comitato, guidava la lista vincitrice."
+   }
+  },
+  {
+   "id": "tucuman-relatos-de-humba-cronica",
+   "topic": "cultura",
+   "source": "Diario Cuarto Poder",
+   "place": "San Miguel de Tucumán",
+   "country": "AR",
+   "area": "noa",
+   "kind": "comunita",
+   "date": "2026-12-07",
+   "url": "https://www.diariocuartopoder.com/relatos-de-humba-atrapo-el-eco-ancestral-en-la-sociedad-italiana-de-la-mano-de-bruno-cinellu/",
+   "title": {
+    "es": "Tucumán: Bruno Cinellu presentó «Relatos de Humba» en la Sociedad Italiana",
+    "it": "Tucumán: Bruno Cinellu ha presentato «Relatos de Humba» alla Società Italiana"
+   },
+   "summary": {
+    "es": "La Sociedad Italiana de Tucumán recibió la segunda presentación de la novela «Relatos de Humba», de Bruno Cinellu, un libro que aborda los sentimientos ligados a la inmigración. Participaron el escritor Rodolfo Atilio Torasso y el editor Manuel Rivas, de Letras de Fuego Ediciones. Miguel Giuggiolini condujo el encuentro y cantó en español e italiano.",
+    "it": "La Società Italiana di Tucumán ha ospitato la seconda presentazione del romanzo «Relatos de Humba» di Bruno Cinellu, un libro che affronta i sentimenti legati all'emigrazione. Hanno partecipato lo scrittore Rodolfo Atilio Torasso e l'editore Manuel Rivas, di Letras de Fuego Ediciones. Miguel Giuggiolini ha condotto l'incontro e cantato in spagnolo e in italiano."
+   }
+  },
+  {
+   "id": "san-lorenzo-mercatino-di-natale-sigue",
+   "topic": "comunita",
+   "source": "Municipalidad de San Lorenzo",
+   "place": "San Lorenzo",
+   "country": "AR",
+   "area": "centro",
+   "kind": "istituzionale",
+   "date": "2026-12-07",
+   "url": "https://prensa.sanlorenzo.gob.ar/navidad27/",
+   "title": {
+    "es": "San Lorenzo: el Mercatino di Natale de la Sociedad Italiana vuelve los próximos dos fines de semana",
+    "it": "San Lorenzo: il Mercatino di Natale della Società Italiana torna nei prossimi due fine settimana"
+   },
+   "summary": {
+    "es": "La Municipalidad de San Lorenzo y la Sociedad Italiana Unione e Benevolenza abrieron el Mercatino di Natale en la plaza San Martín, con comidas típicas, música, danzas italianas y una feria de emprendedores. La propuesta se repetirá los dos próximos fines de semana de diciembre, junto al Mercado Navideño del Campo de la Gloria.",
+    "it": "Il Comune di San Lorenzo e la Società Italiana Unione e Benevolenza hanno aperto il Mercatino di Natale in piazza San Martín, con piatti tipici, musica, danze italiane e una fiera di imprenditori locali. L'iniziativa si ripeterà nei prossimi due fine settimana di dicembre, insieme al Mercato natalizio del Campo de la Gloria."
+   }
+  },
+  {
+   "id": "italia-viva-enmiendas-italianos-exterior-presupuesto",
+   "topic": "italia",
+   "source": "Italia Chiama Italia",
+   "place": "Roma",
+   "country": "IT",
+   "area": "italia",
+   "kind": "agenzia",
+   "date": "2026-12-07",
+   "url": "https://www.italiachiamaitalia.it/manovra-italia-viva-emendamento-per-gli-italiani-nel-mondo-pensioni-imu-lingua-italiana/",
+   "title": {
+    "es": "Presupuesto 2027: Italia Viva propone enmiendas para consulados, jubilados en el exterior y lengua italiana",
+    "it": "Manovra 2027: Italia Viva propone emendamenti su consolati, pensionati all'estero e lingua italiana"
+   },
+   "summary": {
+    "es": "Italia Viva presentó, por medio del diputado Davide Faraone, seis enmiendas a la ley de presupuesto 2027 para los italianos en el exterior. Proponen 200 empleados más y 10 millones de euros anuales para los servicios consulares, 30 millones más por año para lengua y cultura y 2 millones para Comites y CGIE. Son propuestas de un partido, que el Parlamento todavía debe tratar.",
+    "it": "Italia Viva ha presentato, tramite il deputato Davide Faraone, sei emendamenti alla legge di bilancio 2027 per gli italiani all'estero. Propongono 200 addetti in più e 10 milioni di euro l'anno per i servizi consolari, 30 milioni in più l'anno per lingua e cultura e 2 milioni per Comites e CGIE. Sono proposte di un partito, che il Parlamento deve ancora esaminare."
+   }
+  }
+ ]
+}
