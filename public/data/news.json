@@ -1,140 +1,140 @@
 {
- "edition": "2026-12-08",
- "updated": "2026-12-08T07:00:00-03:00",
+ "edition": "2026-12-09",
+ "updated": "2026-12-09T07:00:00-03:00",
  "sources_monitored": 126,
  "items": [
   {
-   "id": "comites-buenos-aires-resultados-2026",
+   "id": "comites-mar-del-plata-resultados-becchi",
    "topic": "politica",
    "lead": true,
-   "source": "Diario Popular",
-   "place": "Buenos Aires",
+   "source": "Infobrisas",
+   "place": "Mar del Plata",
    "country": "AR",
-   "area": "amba",
+   "area": "bonaerense",
    "kind": "comunita",
-   "date": "2026-12-07",
-   "url": "https://www.diariopopular.com.ar/sociedad/en-su-primera-eleccion-uniti-se-convirtio-la-segunda-fuerza-la-colectividad-italiana-n932953",
+   "date": "2026-12-08",
+   "url": "https://www.infobrisas.com/noticias/2026/12/08/117416-alberto-becchi-hizo-un-balance-de-su-gestion-al-frente-del-comites-y-confirmo-cambios-en-la-conduccion",
    "title": {
-    "es": "Comites de Buenos Aires: MAIE obtiene 7 de los 18 consejeros y UNITI, en su debut, 5",
-    "it": "Comites di Buenos Aires: il MAIE ottiene 7 dei 18 consiglieri e UNITI, al debutto, 5"
+    "es": "Comites de Mar del Plata: Italiani per il Futuro obtiene 5 bancas, el MAIE 4 y Nuove Generazioni 3",
+    "it": "Comites di Mar del Plata: Italiani per il Futuro ottiene 5 seggi, il MAIE 4 e Nuove Generazioni 3"
    },
    "summary": {
-    "es": "Según el escrutinio publicado por Diario Popular, en el Comites de Buenos Aires el MAIE sumó 4.137 votos (41,8%) y 7 bancas; UNITI, que se presentaba por primera vez, 2.736 votos (27,6%) y 5 bancas. Integrazione (15,5%) y USEI (15%) lograron 3 consejeros cada una. Votaron por correo los inscriptos en el registro especial.",
-    "it": "Secondo lo scrutinio pubblicato da Diario Popular, nel Comites di Buenos Aires il MAIE ha ottenuto 4.137 voti (41,8%) e 7 seggi; UNITI, alla prima partecipazione, 2.736 voti (27,6%) e 5 seggi. Integrazione (15,5%) e USEI (15%) hanno ottenuto 3 consiglieri ciascuna. Hanno votato per corrispondenza gli iscritti all'elenco speciale."
+    "es": "El presidente saliente, Alberto Becchi, hizo un balance de su gestión: según sus datos se tramitaron unas 6.400 solicitudes de material electoral, pero llegaron cerca de 4.700 sobres, y atribuyó la diferencia al servicio postal. El nuevo Comites se constituirá el 14 de diciembre y, anticipó, tendrá una presidenta.",
+    "it": "Il presidente uscente, Alberto Becchi, ha tracciato un bilancio del suo mandato: secondo i suoi dati sono state gestite circa 6.400 richieste di materiale elettorale, ma sono arrivate circa 4.700 buste, e ha attribuito la differenza al servizio postale. Il nuovo Comites si insedierà il 14 dicembre e, ha anticipato, avrà una presidente."
    }
   },
   {
-   "id": "comites-resultados-provisorios-la-plata-cordoba",
+   "id": "comites-la-plata-bolivar-cerrezuela",
    "topic": "politica",
-   "source": "La Rosca Electoral",
-   "place": "La Plata / Córdoba",
+   "source": "Diario La Mañana",
+   "place": "Bolívar",
    "country": "AR",
-   "area": "nacional",
+   "area": "bonaerense",
    "kind": "comunita",
-   "date": "2026-12-07",
-   "url": "https://laroscaelectoral.com.ar/noticias/com-it-es-de-cuyo-el-recuento-extraoficial-da-996-votos-al-maie-y-672-a-la-otra-lista",
+   "date": "2026-12-08",
+   "url": "https://www.diariolamanana.com.ar/nota-con-emilio-cerrezuela-breccia-bolivar-continua-teniendo-representatividad-en-el-comites-del-consulado-de-la-plata-157277",
    "title": {
-    "es": "Comites: primeros datos provisorios de La Plata y Córdoba, a la espera de las actas oficiales",
-    "it": "Comites: primi dati provvisori da La Plata e Córdoba, in attesa dei verbali ufficiali"
+    "es": "Comites de La Plata: resultados oficiales, MAIE 7 consejeros y USEI 5; Bolívar mantiene un representante",
+    "it": "Comites di La Plata: risultati ufficiali, MAIE 7 consiglieri e USEI 5; Bolívar mantiene un rappresentante"
    },
    "summary": {
-    "es": "La Rosca Electoral recopiló cifras provisorias difundidas por Ricardo Merlo (MAIE): en La Plata, 62% para el MAIE y 38% para USEI; en Córdoba y NOA, 80% para la lista del MAIE y 20% para ADIA. El medio aclara que son datos de parte, no oficiales, y que los resultados definitivos los comunicarán los Comités Electorales de cada circunscripción.",
-    "it": "La Rosca Electoral ha raccolto dati provvisori diffusi da Ricardo Merlo (MAIE): a La Plata, 62% al MAIE e 38% a USEI; a Córdoba e nel NOA, 80% alla lista del MAIE e 20% ad ADIA. La testata precisa che si tratta di dati di parte, non ufficiali, e che i risultati definitivi saranno comunicati dai Comitati elettorali circoscrizionali."
+    "es": "Tras casi dos días de escrutinio, el Consulado de La Plata oficializó el resultado. Emilio Cerrezuela Breccia, de Bolívar, fue electo por la lista USEI con 583 preferencias. Según el diario, unos 400 bolivarenses votaron y el nuevo Comites asumirá el 16 de diciembre.",
+    "it": "Dopo quasi due giorni di scrutinio, il Consolato di La Plata ha ufficializzato il risultato. Emilio Cerrezuela Breccia, di Bolívar, è stato eletto nella lista USEI con 583 preferenze. Secondo il giornale, hanno votato circa 400 persone di Bolívar e il nuovo Comites si insedierà il 16 dicembre."
    }
   },
   {
-   "id": "comites-lomas-de-zamora-reparto-provisorio",
+   "id": "comites-la-plata-chacabuco-di-pinto",
    "topic": "politica",
-   "source": "La Rosca Electoral",
-   "place": "Lomas de Zamora",
+   "source": "Chacabuco en Red",
+   "place": "Chacabuco",
    "country": "AR",
-   "area": "amba",
+   "area": "bonaerense",
    "kind": "comunita",
    "date": "2026-12-07",
-   "url": "https://laroscaelectoral.com.ar/archivo/comites-argentina",
+   "url": "https://chacabucoenred.com/leandro-di-pinto-integrara-el-comites-la-plata-de-italianos-en-el-exterior",
    "title": {
-    "es": "Comites de Lomas de Zamora: 1.899 votos y un reparto provisorio de los 12 consejeros",
-    "it": "Comites di Lomas de Zamora: 1.899 voti e una ripartizione provvisoria dei 12 consiglieri"
+    "es": "Chacabuco tendrá por primera vez un consejero en el Comites de La Plata",
+    "it": "Chacabuco avrà per la prima volta un consigliere nel Comites di La Plata"
    },
    "summary": {
-    "es": "En la circunscripción de Lomas de Zamora se contaron 1.899 votos, según datos provisorios recogidos por La Rosca Electoral. El reparto estimado de los 12 consejeros es: MAIE 6 (898 votos), A Futuro e Radici 3 (418), Integrazione 2 (338) y Jóvenes Italoargentinos 1 (245). Las cifras deben confirmarse con el acta oficial.",
-    "it": "Nella circoscrizione di Lomas de Zamora sono stati contati 1.899 voti, secondo dati provvisori raccolti da La Rosca Electoral. La ripartizione stimata dei 12 consiglieri è: MAIE 6 (898 voti), A Futuro e Radici 3 (418), Integrazione 2 (338) e Jóvenes Italoargentinos 1 (245). Le cifre devono essere confermate dal verbale ufficiale."
+    "es": "Leandro Martín Di Pinto, presidente de la Asociación Italianos de Chacabuco, fue electo en la lista del MAIE con 653 votos. Según el medio local, es la primera vez que un representante de la ciudad integra el Comites de la circunscripción de La Plata. La fecha de asunción aún no fue confirmada.",
+    "it": "Leandro Martín Di Pinto, presidente dell'Asociación Italianos de Chacabuco, è stato eletto nella lista del MAIE con 653 voti. Secondo il media locale, è la prima volta che un rappresentante della città entra nel Comites della circoscrizione di La Plata. La data di insediamento non è ancora confermata."
    }
   },
   {
-   "id": "comites-cuyo-resultado-mendoza",
+   "id": "comites-rosario-asignacion-bancas",
    "topic": "politica",
-   "source": "El Monterizo",
-   "place": "Mendoza",
-   "country": "AR",
-   "area": "cuyo",
-   "kind": "comunita",
-   "date": "2026-12-06",
-   "url": "https://elmonterizo.com/los-italianos-en-mendoza-votaron-y-la-lista-de-marcela-penna-se-impuso-con-claridad",
-   "title": {
-    "es": "Comites de Cuyo: la lista del MAIE encabezada por Marcela Penna se impone por 324 votos",
-    "it": "Comites del Cuyo: la lista del MAIE guidata da Marcela Penna vince con 324 voti di scarto"
-   },
-   "summary": {
-    "es": "En el escrutinio del Comites de Cuyo, con sede en Mendoza, la lista del MAIE obtuvo 996 votos y la lista opositora, que unió a dos espacios, 672. Hubo además 100 votos nulos, 32 en blanco y 14 impugnados, sobre un total de 1.814. Se eligen 12 consejeros; Marcela Penna, actual presidenta del comité, encabezaba la lista ganadora.",
-    "it": "Nello scrutinio del Comites del Cuyo, con sede a Mendoza, la lista del MAIE ha ottenuto 996 voti e la lista d'opposizione, che univa due gruppi, 672. Ci sono stati inoltre 100 voti nulli, 32 bianchi e 14 contestati, su un totale di 1.814. Si eleggono 12 consiglieri; Marcela Penna, attuale presidente del comitato, guidava la lista vincitrice."
-   }
-  },
-  {
-   "id": "tucuman-relatos-de-humba-cronica",
-   "topic": "cultura",
-   "source": "Diario Cuarto Poder",
-   "place": "San Miguel de Tucumán",
-   "country": "AR",
-   "area": "noa",
-   "kind": "comunita",
-   "date": "2026-12-07",
-   "url": "https://www.diariocuartopoder.com/relatos-de-humba-atrapo-el-eco-ancestral-en-la-sociedad-italiana-de-la-mano-de-bruno-cinellu/",
-   "title": {
-    "es": "Tucumán: Bruno Cinellu presentó «Relatos de Humba» en la Sociedad Italiana",
-    "it": "Tucumán: Bruno Cinellu ha presentato «Relatos de Humba» alla Società Italiana"
-   },
-   "summary": {
-    "es": "La Sociedad Italiana de Tucumán recibió la segunda presentación de la novela «Relatos de Humba», de Bruno Cinellu, un libro que aborda los sentimientos ligados a la inmigración. Participaron el escritor Rodolfo Atilio Torasso y el editor Manuel Rivas, de Letras de Fuego Ediciones. Miguel Giuggiolini condujo el encuentro y cantó en español e italiano.",
-    "it": "La Società Italiana di Tucumán ha ospitato la seconda presentazione del romanzo «Relatos de Humba» di Bruno Cinellu, un libro che affronta i sentimenti legati all'emigrazione. Hanno partecipato lo scrittore Rodolfo Atilio Torasso e l'editore Manuel Rivas, di Letras de Fuego Ediciones. Miguel Giuggiolini ha condotto l'incontro e cantato in spagnolo e in italiano."
-   }
-  },
-  {
-   "id": "san-lorenzo-mercatino-di-natale-sigue",
-   "topic": "comunita",
-   "source": "Municipalidad de San Lorenzo",
-   "place": "San Lorenzo",
+   "source": "Consulado General de Italia en Rosario",
+   "place": "Rosario",
    "country": "AR",
    "area": "centro",
    "kind": "istituzionale",
    "date": "2026-12-07",
-   "url": "https://prensa.sanlorenzo.gob.ar/navidad27/",
+   "url": "https://consrosario.esteri.it/it/news/dal_consolato/2026/12/elezioni-comites-2026-attribuzione-dei-seggi/",
    "title": {
-    "es": "San Lorenzo: el Mercatino di Natale de la Sociedad Italiana vuelve los próximos dos fines de semana",
-    "it": "San Lorenzo: il Mercatino di Natale della Società Italiana torna nei prossimi due fine settimana"
+    "es": "Rosario: el Consulado publicó la asignación de bancas del nuevo Comites",
+    "it": "Rosario: il Consolato ha pubblicato l'attribuzione dei seggi del nuovo Comites"
    },
    "summary": {
-    "es": "La Municipalidad de San Lorenzo y la Sociedad Italiana Unione e Benevolenza abrieron el Mercatino di Natale en la plaza San Martín, con comidas típicas, música, danzas italianas y una feria de emprendedores. La propuesta se repetirá los dos próximos fines de semana de diciembre, junto al Mercado Navideño del Campo de la Gloria.",
-    "it": "Il Comune di San Lorenzo e la Società Italiana Unione e Benevolenza hanno aperto il Mercatino di Natale in piazza San Martín, con piatti tipici, musica, danze italiane e una fiera di imprenditori locali. L'iniziativa si ripeterà nei prossimi due fine settimana di dicembre, insieme al Mercato natalizio del Campo de la Gloria."
+    "es": "Concluidas las operaciones electorales, el Consulado General de Italia en Rosario publicó en su cartelera y en su sitio web el documento con la asignación de las bancas del Comites. El detalle de los consejeros electos puede consultarse en el archivo adjunto al aviso.",
+    "it": "Concluse le operazioni elettorali, il Consolato Generale d'Italia a Rosario ha pubblicato all'albo e sul sito il documento con l'attribuzione dei seggi del Comites. Il dettaglio dei consiglieri eletti è consultabile nel file allegato all'avviso."
    }
   },
   {
-   "id": "italia-viva-enmiendas-italianos-exterior-presupuesto",
-   "topic": "italia",
-   "source": "Italia Chiama Italia",
+   "id": "nicoletti-entrevista-senza-confini",
+   "topic": "economia",
+   "source": "Inform",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "nacional",
+   "kind": "agenzia",
+   "date": "2026-12-06",
+   "url": "https://comunicazioneinform.it/a-senza-confini-lintervista-allambasciatore-ditalia-in-argentina-fabrizio-nicoletti/",
+   "title": {
+    "es": "El embajador Nicoletti, entrevistado en «Senza Confini» sobre los vínculos entre Italia y Argentina",
+    "it": "L'ambasciatore Nicoletti intervistato a «Senza Confini» sui legami tra Italia e Argentina"
+   },
+   "summary": {
+    "es": "Un nuevo episodio de la serie de la Farnesina realizada con Rai Isoradio está dedicado al embajador Fabrizio Nicoletti. Habla de las relaciones económicas, de las oportunidades en agroindustria, energía y minería, del acuerdo UE-Mercosur y de la promoción cultural y deportiva italiana en el país.",
+    "it": "Una nuova puntata della serie della Farnesina realizzata con Rai Isoradio è dedicata all'ambasciatore Fabrizio Nicoletti. Si parla di rapporti economici, opportunità nell'agroindustria, nell'energia e nelle miniere, dell'accordo UE-Mercosur e della promozione culturale e sportiva italiana nel Paese."
+   }
+  },
+  {
+   "id": "iic-lectura-dantis-infierno-10-diciembre",
+   "topic": "cultura",
+   "source": "Istituto Italiano di Cultura de Buenos Aires",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "istituzionale",
+   "date": "2026-12-09",
+   "url": "https://iicbuenosaires.esteri.it/es/gli_eventi/calendario/lectura-dantis-inferno-27/",
+   "title": {
+    "es": "Lectura Dantis: el jueves 10 se lee el canto XXXI del Infierno en el Instituto Italiano de Cultura",
+    "it": "Lectura Dantis: giovedì 10 si legge il canto XXXI dell'Inferno all'Istituto Italiano di Cultura"
+   },
+   "summary": {
+    "es": "La profesora Claudia Fernández guía en italiano la lectura del canto de los gigantes, el jueves 10 de diciembre de 14 a 16 en la Sala Benedetto Croce (Marcelo T. de Alvear 1119, 3.º piso). La actividad es gratuita y exclusiva para socios del Instituto; el ciclo continúa el 17 de diciembre.",
+    "it": "La professoressa Claudia Fernández guida in italiano la lettura del canto dei giganti, giovedì 10 dicembre dalle 14 alle 16 nella Sala Benedetto Croce (Marcelo T. de Alvear 1119, 3° piano). L'attività è gratuita e riservata ai soci dell'Istituto; il ciclo prosegue il 17 dicembre."
+   }
+  },
+  {
+   "id": "eni-argentina-gnl-descalzi",
+   "topic": "economia",
+   "source": "ANSA",
    "place": "Roma",
    "country": "IT",
    "area": "italia",
    "kind": "agenzia",
-   "date": "2026-12-07",
-   "url": "https://www.italiachiamaitalia.it/manovra-italia-viva-emendamento-per-gli-italiani-nel-mondo-pensioni-imu-lingua-italiana/",
+   "date": "2026-12-08",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/descalzi-operazione-eni-in-argentina-garantira-fino-14-15-domanda-gas-italiana_f9bdd489-0a68-4953-b2d1-62b485db4cf8.html",
    "title": {
-    "es": "Presupuesto 2027: Italia Viva propone enmiendas para consulados, jubilados en el exterior y lengua italiana",
-    "it": "Manovra 2027: Italia Viva propone emendamenti su consolati, pensionati all'estero e lingua italiana"
+    "es": "Descalzi (Eni): el proyecto de GNL en Argentina podrá cubrir hasta el 15% de la demanda de gas de Italia",
+    "it": "Descalzi (Eni): il progetto di GNL in Argentina potrà coprire fino al 15% della domanda di gas italiana"
    },
    "summary": {
-    "es": "Italia Viva presentó, por medio del diputado Davide Faraone, seis enmiendas a la ley de presupuesto 2027 para los italianos en el exterior. Proponen 200 empleados más y 10 millones de euros anuales para los servicios consulares, 30 millones más por año para lengua y cultura y 2 millones para Comites y CGIE. Son propuestas de un partido, que el Parlamento todavía debe tratar.",
-    "it": "Italia Viva ha presentato, tramite il deputato Davide Faraone, sei emendamenti alla legge di bilancio 2027 per gli italiani all'estero. Propongono 200 addetti in più e 10 milioni di euro l'anno per i servizi consolari, 30 milioni in più l'anno per lingua e cultura e 2 milioni per Comites e CGIE. Sono proposte di un partito, che il Parlamento deve ancora esaminare."
+    "es": "El director ejecutivo de Eni, Claudio Descalzi, explicó en Roma que la operación en Argentina podría abastecer en una primera fase el 9% de la demanda italiana de gas como GNL, y entre el 14 y el 15% en una segunda. La presentó como una forma de reforzar la autonomía energética de Italia.",
+    "it": "L'amministratore delegato di Eni, Claudio Descalzi, ha spiegato a Roma che l'operazione in Argentina potrebbe coprire in una prima fase il 9% della domanda italiana di gas come GNL, e tra il 14 e il 15% in una seconda. L'ha presentata come un modo per rafforzare l'autonomia energetica dell'Italia."
    }
   }
  ]
