@@ -1,140 +1,178 @@
 {
- "edition": "2026-12-09",
- "updated": "2026-12-09T07:00:00-03:00",
+ "edition": "2026-12-11",
+ "updated": "2026-12-11T07:00:00-03:00",
  "sources_monitored": 126,
  "items": [
   {
-   "id": "comites-mar-del-plata-resultados-becchi",
+   "id": "comites-buenos-aires-primera-sesion-17-diciembre",
    "topic": "politica",
    "lead": true,
+   "source": "AISE – Agenzia Internazionale Stampa Estero",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "agenzia",
+   "date": "2026-12-09",
+   "url": "https://www.aise.it/comitescgie/il-nuovo-comites-di-buenos-aires/240481/1",
+   "title": {
+    "es": "El nuevo Comites de Buenos Aires se reúne por primera vez el 17 de diciembre",
+    "it": "Il nuovo Comites di Buenos Aires si riunisce per la prima volta il 17 dicembre"
+   },
+   "summary": {
+    "es": "La primera sesión del Comites electo será el jueves 17 de diciembre a las 16 en el Consulado General; quienes quieran asistir deben inscribirse por correo a segrcg.buenosaires@esteri.it. En la elección votaron 9.903 de los 16.295 inscriptos y los 18 consejeros se repartieron entre MAIE (7), UNITI (5), Integrazione (3) y USEI (3).",
+    "it": "La prima seduta del Comites eletto si terrà giovedì 17 dicembre alle 16 presso il Consolato Generale; chi desidera assistere deve iscriversi via e-mail a segrcg.buenosaires@esteri.it. Hanno votato 9.903 dei 16.295 iscritti e i 18 consiglieri si sono divisi fra MAIE (7), UNITI (5), Integrazione (3) e USEI (3)."
+   }
+  },
+  {
+   "id": "comites-mar-del-plata-consejeros-electos",
+   "topic": "politica",
    "source": "Infobrisas",
    "place": "Mar del Plata",
    "country": "AR",
    "area": "bonaerense",
    "kind": "comunita",
-   "date": "2026-12-08",
-   "url": "https://www.infobrisas.com/noticias/2026/12/08/117416-alberto-becchi-hizo-un-balance-de-su-gestion-al-frente-del-comites-y-confirmo-cambios-en-la-conduccion",
+   "date": "2026-12-10",
+   "url": "https://www.infobrisas.com/noticias/2026/12/10/117633-la-lista-1-gano-las-elecciones-del-comites-con-el-45por_ciento",
    "title": {
-    "es": "Comites de Mar del Plata: Italiani per il Futuro obtiene 5 bancas, el MAIE 4 y Nuove Generazioni 3",
-    "it": "Comites di Mar del Plata: Italiani per il Futuro ottiene 5 seggi, il MAIE 4 e Nuove Generazioni 3"
+    "es": "Comites de Mar del Plata: los porcentajes finales y los nombres de los consejeros de la Lista 1",
+    "it": "Comites di Mar del Plata: le percentuali finali e i nomi dei consiglieri della Lista 1"
    },
    "summary": {
-    "es": "El presidente saliente, Alberto Becchi, hizo un balance de su gestión: según sus datos se tramitaron unas 6.400 solicitudes de material electoral, pero llegaron cerca de 4.700 sobres, y atribuyó la diferencia al servicio postal. El nuevo Comites se constituirá el 14 de diciembre y, anticipó, tendrá una presidenta.",
-    "it": "Il presidente uscente, Alberto Becchi, ha tracciato un bilancio del suo mandato: secondo i suoi dati sono state gestite circa 6.400 richieste di materiale elettorale, ma sono arrivate circa 4.700 buste, e ha attribuito la differenza al servizio postale. Il nuovo Comites si insedierà il 14 dicembre e, ha anticipato, avrà una presidente."
+    "es": "Según el escrutinio del Consulado, Italiani per il Futuro obtuvo 1.906 de 4.271 votos válidos (44,6%), la Lista 2 el 35,7% y la Lista 3 el 19,7%. Por la Lista 1 ingresan Ana María Biasone, Pablo Vottola, Fernando Rizzi, Raffaele Vitiello y Mariana Lalanne, para el período 2026-2031.",
+    "it": "Secondo lo scrutinio del Consolato, Italiani per il Futuro ha ottenuto 1.906 dei 4.271 voti validi (44,6%), la Lista 2 il 35,7% e la Lista 3 il 19,7%. Per la Lista 1 entrano Ana María Biasone, Pablo Vottola, Fernando Rizzi, Raffaele Vitiello e Mariana Lalanne, per il periodo 2026-2031."
    }
   },
   {
-   "id": "comites-la-plata-bolivar-cerrezuela",
+   "id": "funes-martelli-comites-rosario",
    "topic": "politica",
-   "source": "Diario La Mañana",
-   "place": "Bolívar",
-   "country": "AR",
-   "area": "bonaerense",
-   "kind": "comunita",
-   "date": "2026-12-08",
-   "url": "https://www.diariolamanana.com.ar/nota-con-emilio-cerrezuela-breccia-bolivar-continua-teniendo-representatividad-en-el-comites-del-consulado-de-la-plata-157277",
-   "title": {
-    "es": "Comites de La Plata: resultados oficiales, MAIE 7 consejeros y USEI 5; Bolívar mantiene un representante",
-    "it": "Comites di La Plata: risultati ufficiali, MAIE 7 consiglieri e USEI 5; Bolívar mantiene un rappresentante"
-   },
-   "summary": {
-    "es": "Tras casi dos días de escrutinio, el Consulado de La Plata oficializó el resultado. Emilio Cerrezuela Breccia, de Bolívar, fue electo por la lista USEI con 583 preferencias. Según el diario, unos 400 bolivarenses votaron y el nuevo Comites asumirá el 16 de diciembre.",
-    "it": "Dopo quasi due giorni di scrutinio, il Consolato di La Plata ha ufficializzato il risultato. Emilio Cerrezuela Breccia, di Bolívar, è stato eletto nella lista USEI con 583 preferenze. Secondo il giornale, hanno votato circa 400 persone di Bolívar e il nuovo Comites si insedierà il 16 dicembre."
-   }
-  },
-  {
-   "id": "comites-la-plata-chacabuco-di-pinto",
-   "topic": "politica",
-   "source": "Chacabuco en Red",
-   "place": "Chacabuco",
-   "country": "AR",
-   "area": "bonaerense",
-   "kind": "comunita",
-   "date": "2026-12-07",
-   "url": "https://chacabucoenred.com/leandro-di-pinto-integrara-el-comites-la-plata-de-italianos-en-el-exterior",
-   "title": {
-    "es": "Chacabuco tendrá por primera vez un consejero en el Comites de La Plata",
-    "it": "Chacabuco avrà per la prima volta un consigliere nel Comites di La Plata"
-   },
-   "summary": {
-    "es": "Leandro Martín Di Pinto, presidente de la Asociación Italianos de Chacabuco, fue electo en la lista del MAIE con 653 votos. Según el medio local, es la primera vez que un representante de la ciudad integra el Comites de la circunscripción de La Plata. La fecha de asunción aún no fue confirmada.",
-    "it": "Leandro Martín Di Pinto, presidente dell'Asociación Italianos de Chacabuco, è stato eletto nella lista del MAIE con 653 voti. Secondo il media locale, è la prima volta che un rappresentante della città entra nel Comites della circoscrizione di La Plata. La data di insediamento non è ancora confermata."
-   }
-  },
-  {
-   "id": "comites-rosario-asignacion-bancas",
-   "topic": "politica",
-   "source": "Consulado General de Italia en Rosario",
-   "place": "Rosario",
+   "source": "InfoFunes",
+   "place": "Funes",
    "country": "AR",
    "area": "centro",
-   "kind": "istituzionale",
-   "date": "2026-12-07",
-   "url": "https://consrosario.esteri.it/it/news/dal_consolato/2026/12/elezioni-comites-2026-attribuzione-dei-seggi/",
+   "kind": "comunita",
+   "date": "2026-12-09",
+   "url": "https://infofunes.com.ar/region/una-exconcejala-de-funes-representara-a-los-italianos-de-toda-la-region--como-fue-la-eleccion-y-que-implica_a6b192d4f21b373160b9ed3d9",
    "title": {
-    "es": "Rosario: el Consulado publicó la asignación de bancas del nuevo Comites",
-    "it": "Rosario: il Consolato ha pubblicato l'attribuzione dei seggi del nuovo Comites"
+    "es": "Funes tendrá una consejera en el Comites de Rosario",
+    "it": "Funes avrà una consigliera nel Comites di Rosario"
    },
    "summary": {
-    "es": "Concluidas las operaciones electorales, el Consulado General de Italia en Rosario publicó en su cartelera y en su sitio web el documento con la asignación de las bancas del Comites. El detalle de los consejeros electos puede consultarse en el archivo adjunto al aviso.",
-    "it": "Concluse le operazioni elettorali, il Consolato Generale d'Italia a Rosario ha pubblicato all'albo e sul sito il documento con l'attribuzione dei seggi del Comites. Il dettaglio dei consiglieri eletti è consultabile nel file allegato all'avviso."
+    "es": "La exconcejala Ana María Martelli fue electa por la lista Integrazione al Comites de Rosario, que representa a los italianos de Santa Fe, el Litoral y el norte bonaerense durante cinco años. Durante la campaña propuso abrir en Funes, donde viven más de 3.000 ciudadanos italianos, una oficina del Consulado.",
+    "it": "L'ex consigliera comunale Ana María Martelli è stata eletta con la lista Integrazione nel Comites di Rosario, che rappresenta per cinque anni gli italiani di Santa Fe, del Litoral e del nord della provincia di Buenos Aires. In campagna ha proposto di aprire a Funes, dove vivono oltre 3.000 cittadini italiani, un ufficio del Consolato."
    }
   },
   {
-   "id": "nicoletti-entrevista-senza-confini",
+   "id": "comites-calendario-resultados-normalizados-analisis",
+   "topic": "politica",
+   "source": "La Rosca Electoral",
+   "place": "Argentina",
+   "country": "AR",
+   "area": "nacional",
+   "kind": "comunita",
+   "date": "2026-12-10",
+   "url": "https://laroscaelectoral.com.ar/noticias/elecciones-com-it-es-nueve-circunscripciones-necesitan-un-calendario-y-resultados-que-se-puedan",
+   "title": {
+    "es": "Análisis: piden un calendario único y resultados comparables para las elecciones del Comites",
+    "it": "Analisi: si chiedono un calendario unico e risultati confrontabili per le elezioni dei Comites"
+   },
+   "summary": {
+    "es": "En una nota de análisis, Pablo Mansilla señala que Buenos Aires, Rosario y Lomas de Zamora publicaron sus actas con criterios distintos y que ninguna incluye el padrón habilitado, por lo que no puede calcularse la participación. El autor propone un sitio común con el cronograma y una planilla de resultados estándar por consulado.",
+    "it": "In un articolo di analisi, Pablo Mansilla osserva che Buenos Aires, Rosario e Lomas de Zamora hanno pubblicato i verbali con criteri diversi e che nessuno riporta gli elettori ammessi, per cui non si può calcolare l'affluenza. L'autore propone un sito comune con il calendario e un modello standard dei risultati per ogni consolato."
+   }
+  },
+  {
+   "id": "nicoletti-menem-camara-diputados",
    "topic": "economia",
-   "source": "Inform",
+   "source": "ANSA Latina",
    "place": "Buenos Aires",
    "country": "AR",
    "area": "nacional",
    "kind": "agenzia",
-   "date": "2026-12-06",
-   "url": "https://comunicazioneinform.it/a-senza-confini-lintervista-allambasciatore-ditalia-in-argentina-fabrizio-nicoletti/",
+   "date": "2026-12-10",
+   "url": "https://www.ansalatina.com/americalatina/noticia/politica/2026/12/10/embajador-italiano-en-argentina-visito-al-presidente-camara-de-diputados_8342cdb3-7edb-4331-91e6-fb9df1f55357.html",
    "title": {
-    "es": "El embajador Nicoletti, entrevistado en «Senza Confini» sobre los vínculos entre Italia y Argentina",
-    "it": "L'ambasciatore Nicoletti intervistato a «Senza Confini» sui legami tra Italia e Argentina"
+    "es": "El embajador Nicoletti se reunió con el presidente de la Cámara de Diputados, Martín Menem",
+    "it": "L'ambasciatore Nicoletti ha incontrato il presidente della Camera dei Deputati, Martín Menem"
    },
    "summary": {
-    "es": "Un nuevo episodio de la serie de la Farnesina realizada con Rai Isoradio está dedicado al embajador Fabrizio Nicoletti. Habla de las relaciones económicas, de las oportunidades en agroindustria, energía y minería, del acuerdo UE-Mercosur y de la promoción cultural y deportiva italiana en el país.",
-    "it": "Una nuova puntata della serie della Farnesina realizzata con Rai Isoradio è dedicata all'ambasciatore Fabrizio Nicoletti. Si parla di rapporti economici, opportunità nell'agroindustria, nell'energia e nelle miniere, dell'accordo UE-Mercosur e della promozione culturale e sportiva italiana nel Paese."
+    "es": "El embajador de Italia, Fabrizio Nicoletti, visitó el Congreso para conversar con Menem sobre las relaciones políticas y económicas entre ambos países. Destacaron el proyecto de GNL de Eni, YPF y XRG y las oportunidades para empresas italianas en energía e infraestructura.",
+    "it": "L'ambasciatore d'Italia, Fabrizio Nicoletti, si è recato al Congresso per parlare con Menem dei rapporti politici ed economici tra i due Paesi. Al centro il progetto di GNL di Eni, YPF e XRG e le opportunità per le imprese italiane nell'energia e nelle infrastrutture."
    }
   },
   {
-   "id": "iic-lectura-dantis-infierno-10-diciembre",
+   "id": "italian-fest-alpini-circulo-trentino",
+   "topic": "comunita",
+   "source": "La Sfogliatella",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "comunita",
+   "date": "2026-12-09",
+   "url": "https://lasfogliatella.com.ar/italian-fest-fiesta-y-encuentro-tano-en-el-circulo-trentino/",
+   "title": {
+    "es": "Italian Fest de los Alpini este sábado 12 en el Círculo Trentino",
+    "it": "Italian Fest degli Alpini sabato 12 al Circolo Trentino"
+   },
+   "summary": {
+    "es": "La sección argentina de la Associazione Nazionale Alpini organiza una fiesta con pizza el sábado 12 de diciembre desde las 19 en el Círculo Trentino (Seguí 645, Caballito). Lo recaudado se destinará a confeccionar uniformes históricos de los Alpini para la inauguración del museo MITA, prevista para 2027.",
+    "it": "La sezione argentina dell'Associazione Nazionale Alpini organizza una festa con pizza sabato 12 dicembre dalle 19 al Circolo Trentino (Seguí 645, Caballito). Il ricavato servirà a realizzare uniformi storiche degli Alpini per l'inaugurazione del museo MITA, prevista nel 2027."
+   }
+  },
+  {
+   "id": "lectura-dantis-canto-xxxiv-infierno",
    "topic": "cultura",
    "source": "Istituto Italiano di Cultura de Buenos Aires",
    "place": "Buenos Aires",
    "country": "AR",
    "area": "amba",
    "kind": "istituzionale",
-   "date": "2026-12-09",
-   "url": "https://iicbuenosaires.esteri.it/es/gli_eventi/calendario/lectura-dantis-inferno-27/",
+   "date": "2026-12-10",
+   "url": "https://iicbuenosaires.esteri.it/es/gli_eventi/calendario/lectura-dantis-infierno-28/",
    "title": {
-    "es": "Lectura Dantis: el jueves 10 se lee el canto XXXI del Infierno en el Instituto Italiano de Cultura",
-    "it": "Lectura Dantis: giovedì 10 si legge il canto XXXI dell'Inferno all'Istituto Italiano di Cultura"
+    "es": "Lectura Dantis: el 17 de diciembre se lee el último canto del Infierno",
+    "it": "Lectura Dantis: il 17 dicembre si legge l'ultimo canto dell'Inferno"
    },
    "summary": {
-    "es": "La profesora Claudia Fernández guía en italiano la lectura del canto de los gigantes, el jueves 10 de diciembre de 14 a 16 en la Sala Benedetto Croce (Marcelo T. de Alvear 1119, 3.º piso). La actividad es gratuita y exclusiva para socios del Instituto; el ciclo continúa el 17 de diciembre.",
-    "it": "La professoressa Claudia Fernández guida in italiano la lettura del canto dei giganti, giovedì 10 dicembre dalle 14 alle 16 nella Sala Benedetto Croce (Marcelo T. de Alvear 1119, 3° piano). L'attività è gratuita e riservata ai soci dell'Istituto; il ciclo prosegue il 17 dicembre."
+    "es": "El ciclo del Instituto Italiano de Cultura llega al canto XXXIV, el de Lucifer, que cierra el Infierno. La lectura, en italiano, estará a cargo de la profesora Claudia Fernández el jueves 17 a las 14 en la Sala Benedetto Croce (Marcelo T. de Alvear).",
+    "it": "Il ciclo dell'Istituto Italiano di Cultura arriva al canto XXXIV, quello di Lucifero, che chiude l'Inferno. La lettura, in italiano, sarà curata dalla professoressa Claudia Fernández giovedì 17 alle 14 nella Sala Benedetto Croce (Marcelo T. de Alvear)."
    }
   },
   {
-   "id": "eni-argentina-gnl-descalzi",
-   "topic": "economia",
-   "source": "ANSA",
-   "place": "Roma",
-   "country": "IT",
-   "area": "italia",
-   "kind": "agenzia",
-   "date": "2026-12-08",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/descalzi-operazione-eni-in-argentina-garantira-fino-14-15-domanda-gas-italiana_f9bdd489-0a68-4953-b2d1-62b485db4cf8.html",
+   "id": "tres-arroyos-tavola-di-natale",
+   "topic": "cultura",
+   "source": "La Voz del Pueblo",
+   "place": "Tres Arroyos",
+   "country": "AR",
+   "area": "bonaerense",
+   "kind": "comunita",
+   "date": "2026-12-10",
+   "url": "https://www.lavozdelpueblo.com.ar/la-sociedad-italiana-realizara-la-charla-la-tavola-di-natale",
    "title": {
-    "es": "Descalzi (Eni): el proyecto de GNL en Argentina podrá cubrir hasta el 15% de la demanda de gas de Italia",
-    "it": "Descalzi (Eni): il progetto di GNL in Argentina potrà coprire fino al 15% della domanda di gas italiana"
+    "es": "Tres Arroyos: la Sociedad Italiana ofrece la charla «La tavola di Natale»",
+    "it": "Tres Arroyos: la Società Italiana propone l'incontro «La tavola di Natale»"
    },
    "summary": {
-    "es": "El director ejecutivo de Eni, Claudio Descalzi, explicó en Roma que la operación en Argentina podría abastecer en una primera fase el 9% de la demanda italiana de gas como GNL, y entre el 14 y el 15% en una segunda. La presentó como una forma de reforzar la autonomía energética de Italia.",
-    "it": "L'amministratore delegato di Eni, Claudio Descalzi, ha spiegato a Roma che l'operazione in Argentina potrebbe coprire in una prima fase il 9% della domanda italiana di gas come GNL, e tra il 14 e il 15% in una seconda. L'ha presentata come un modo per rafforzare l'autonomia energetica dell'Italia."
+    "es": "El Grupo de Cultura de la Sociedad Italiana dedica una charla a las tradiciones navideñas italianas el miércoles 16 a las 20 en Av. Moreno 137. Hablarán Valeria D'Annunzio sobre la mesa, Marcela Jaureguibehere sobre costumbres y Andrea Vago sobre el panettone y otros dulces; habrá brindis.",
+    "it": "Il Gruppo di Cultura della Società Italiana dedica un incontro alle tradizioni natalizie italiane mercoledì 16 alle 20 in Av. Moreno 137. Interverranno Valeria D'Annunzio sulla tavola, Marcela Jaureguibehere sulle usanze e Andrea Vago sul panettone e altri dolci; è previsto un brindisi."
+   }
+  },
+  {
+   "id": "rafaela-la-fenice-informe-gestion",
+   "topic": "cultura",
+   "source": "Diario La Opinión",
+   "place": "Rafaela",
+   "country": "AR",
+   "area": "centro",
+   "kind": "comunita",
+   "date": "2026-12-09",
+   "url": "https://diariolaopinion.com.ar/informacion-general/la-fenice-marcelo-allasino-presentara-su-informe-de-gestion-2025-2026.htm",
+   "title": {
+    "es": "Rafaela: La Fenice, la sala de la Sociedad Italiana, presenta hoy su balance 2025-2026",
+    "it": "Rafaela: La Fenice, la sala della Società Italiana, presenta oggi il bilancio 2025-2026"
+   },
+   "summary": {
+    "es": "Marcelo Allasino presentará este viernes 11 a las 11 el informe de gestión de La Fenice, el espacio teatral de la Sociedad Italiana de Rafaela. Repasará la programación, las producciones propias, la formación artística, los festivales y el trabajo con escuelas.",
+    "it": "Marcelo Allasino presenterà venerdì 11 alle 11 il rapporto di gestione de La Fenice, lo spazio teatrale della Società Italiana di Rafaela. Illustrerà la programmazione, le produzioni, la formazione artistica, i festival e il lavoro con le scuole."
    }
   }
  ]
