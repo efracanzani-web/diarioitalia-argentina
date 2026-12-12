@@ -1,178 +1,140 @@
 {
- "edition": "2026-12-11",
- "updated": "2026-12-11T07:00:00-03:00",
+ "edition": "2026-12-12",
+ "updated": "2026-12-12T07:00:00-03:00",
  "sources_monitored": 126,
  "items": [
   {
-   "id": "comites-buenos-aires-primera-sesion-17-diciembre",
+   "id": "comites-argentina-2026-2031-mapa-de-los-126-consejeros",
    "topic": "politica",
    "lead": true,
-   "source": "AISE – Agenzia Internazionale Stampa Estero",
-   "place": "Buenos Aires",
+   "source": "Gaucho News",
+   "place": "Argentina",
    "country": "AR",
-   "area": "amba",
+   "area": "nacional",
    "kind": "agenzia",
-   "date": "2026-12-09",
-   "url": "https://www.aise.it/comitescgie/il-nuovo-comites-di-buenos-aires/240481/1",
+   "date": "2026-12-11",
+   "url": "https://www.gauchonews.it/italiani-argentina-argentini-italia/nuovi-comites-2026-in-argentina-tutti-i-membri-eletti/",
    "title": {
-    "es": "El nuevo Comites de Buenos Aires se reúne por primera vez el 17 de diciembre",
-    "it": "Il nuovo Comites di Buenos Aires si riunisce per la prima volta il 17 dicembre"
+    "es": "Comites 2026-2031: el mapa completo de los 126 consejeros electos en las nueve circunscripciones",
+    "it": "Comites 2026-2031: la mappa completa dei 126 consiglieri eletti nelle nove circoscrizioni"
    },
    "summary": {
-    "es": "La primera sesión del Comites electo será el jueves 17 de diciembre a las 16 en el Consulado General; quienes quieran asistir deben inscribirse por correo a segrcg.buenosaires@esteri.it. En la elección votaron 9.903 de los 16.295 inscriptos y los 18 consejeros se repartieron entre MAIE (7), UNITI (5), Integrazione (3) y USEI (3).",
-    "it": "La prima seduta del Comites eletto si terrà giovedì 17 dicembre alle 16 presso il Consolato Generale; chi desidera assistere deve iscriversi via e-mail a segrcg.buenosaires@esteri.it. Hanno votato 9.903 dei 16.295 iscritti e i 18 consiglieri si sono divisi fra MAIE (7), UNITI (5), Integrazione (3) e USEI (3)."
+    "es": "Concluidos los escrutinios del 4 de diciembre, ya están proclamados los consejeros de los nueve Comites de Argentina para 2026-2031. El MAIE obtuvo la mayoría de las bancas en siete circunscripciones y suma 74 de 126; las excepciones son Morón, donde ganó Italia Unita, y Mar del Plata, donde se impuso Italiani per il Futuro. En Bahía Blanca el MAIE fue la única lista.",
+    "it": "Concluso lo spoglio del 4 dicembre, sono stati proclamati i consiglieri dei nove Comites dell'Argentina per il 2026-2031. Il MAIE ha ottenuto la maggioranza dei seggi in sette circoscrizioni e ne somma 74 su 126; fanno eccezione Morón, dove ha vinto Italia Unita, e Mar del Plata, dove si è imposta Italiani per il Futuro. A Bahía Blanca il MAIE era l'unica lista."
    }
   },
   {
-   "id": "comites-mar-del-plata-consejeros-electos",
+   "id": "comites-mar-del-plata-sesion-constitutiva-lunes-14",
    "topic": "politica",
    "source": "Infobrisas",
    "place": "Mar del Plata",
    "country": "AR",
    "area": "bonaerense",
    "kind": "comunita",
-   "date": "2026-12-10",
-   "url": "https://www.infobrisas.com/noticias/2026/12/10/117633-la-lista-1-gano-las-elecciones-del-comites-con-el-45por_ciento",
+   "date": "2026-12-11",
+   "url": "https://www.infobrisas.com/noticias/2026/12/11/117912-el-lunes-se-conoceran-las-nuevas-autoridades-del-comites-de-mar-del-plata",
    "title": {
-    "es": "Comites de Mar del Plata: los porcentajes finales y los nombres de los consejeros de la Lista 1",
-    "it": "Comites di Mar del Plata: le percentuali finali e i nomi dei consiglieri della Lista 1"
+    "es": "Comites de Mar del Plata: el lunes 14 se eligen presidente, vicepresidente y secretario",
+    "it": "Comites di Mar del Plata: lunedì 14 si eleggono presidente, vicepresidente e segretario"
    },
    "summary": {
-    "es": "Según el escrutinio del Consulado, Italiani per il Futuro obtuvo 1.906 de 4.271 votos válidos (44,6%), la Lista 2 el 35,7% y la Lista 3 el 19,7%. Por la Lista 1 ingresan Ana María Biasone, Pablo Vottola, Fernando Rizzi, Raffaele Vitiello y Mariana Lalanne, para el período 2026-2031.",
-    "it": "Secondo lo scrutinio del Consolato, Italiani per il Futuro ha ottenuto 1.906 dei 4.271 voti validi (44,6%), la Lista 2 il 35,7% e la Lista 3 il 19,7%. Per la Lista 1 entrano Ana María Biasone, Pablo Vottola, Fernando Rizzi, Raffaele Vitiello e Mariana Lalanne, per il periodo 2026-2031."
+    "es": "El nuevo Comites de Mar del Plata realizará su primera sesión el lunes 14 de diciembre para designar a sus autoridades. La circunscripción va del Partido de La Costa a Necochea, incluye Tandil y reúne unos 70.000 ciudadanos italianos. Ana María Biasone, cabeza de la lista más votada, inicia su segundo mandato; los cargos duran cinco años.",
+    "it": "Il nuovo Comites di Mar del Plata terrà la prima seduta lunedì 14 dicembre per nominare le cariche. La circoscrizione va dal Partido de La Costa a Necochea, comprende Tandil e conta circa 70.000 cittadini italiani. Ana María Biasone, capolista della lista più votata, inizia il suo secondo mandato; gli incarichi durano cinque anni."
    }
   },
   {
-   "id": "funes-martelli-comites-rosario",
+   "id": "comites-buenos-aires-paridad-de-genero-nueve-y-nueve",
    "topic": "politica",
-   "source": "InfoFunes",
-   "place": "Funes",
+   "source": "Il Globo",
+   "place": "Buenos Aires",
    "country": "AR",
-   "area": "centro",
-   "kind": "comunita",
-   "date": "2026-12-09",
-   "url": "https://infofunes.com.ar/region/una-exconcejala-de-funes-representara-a-los-italianos-de-toda-la-region--como-fue-la-eleccion-y-que-implica_a6b192d4f21b373160b9ed3d9",
-   "title": {
-    "es": "Funes tendrá una consejera en el Comites de Rosario",
-    "it": "Funes avrà una consigliera nel Comites di Rosario"
-   },
-   "summary": {
-    "es": "La exconcejala Ana María Martelli fue electa por la lista Integrazione al Comites de Rosario, que representa a los italianos de Santa Fe, el Litoral y el norte bonaerense durante cinco años. Durante la campaña propuso abrir en Funes, donde viven más de 3.000 ciudadanos italianos, una oficina del Consulado.",
-    "it": "L'ex consigliera comunale Ana María Martelli è stata eletta con la lista Integrazione nel Comites di Rosario, che rappresenta per cinque anni gli italiani di Santa Fe, del Litoral e del nord della provincia di Buenos Aires. In campagna ha proposto di aprire a Funes, dove vivono oltre 3.000 cittadini italiani, un ufficio del Consolato."
-   }
-  },
-  {
-   "id": "comites-calendario-resultados-normalizados-analisis",
-   "topic": "politica",
-   "source": "La Rosca Electoral",
-   "place": "Argentina",
-   "country": "AR",
-   "area": "nacional",
-   "kind": "comunita",
+   "area": "amba",
+   "kind": "agenzia",
    "date": "2026-12-10",
-   "url": "https://laroscaelectoral.com.ar/noticias/elecciones-com-it-es-nueve-circunscripciones-necesitan-un-calendario-y-resultados-que-se-puedan",
+   "url": "https://ilglobo.com/news/comites-di-buenos-aires-parita-di-genere-nel-nuovo-consiglio-senza-quote-obbligatorie-156144/",
    "title": {
-    "es": "Análisis: piden un calendario único y resultados comparables para las elecciones del Comites",
-    "it": "Analisi: si chiedono un calendario unico e risultati confrontabili per le elezioni dei Comites"
+    "es": "Comites de Buenos Aires: el nuevo consejo tendrá nueve mujeres y nueve hombres",
+    "it": "Comites di Buenos Aires: il nuovo consiglio avrà nove donne e nove uomini"
    },
    "summary": {
-    "es": "En una nota de análisis, Pablo Mansilla señala que Buenos Aires, Rosario y Lomas de Zamora publicaron sus actas con criterios distintos y que ninguna incluye el padrón habilitado, por lo que no puede calcularse la participación. El autor propone un sitio común con el cronograma y una planilla de resultados estándar por consulado.",
-    "it": "In un articolo di analisi, Pablo Mansilla osserva che Buenos Aires, Rosario e Lomas de Zamora hanno pubblicato i verbali con criteri diversi e che nessuno riporta gli elettori ammessi, per cui non si può calcolare l'affluenza. L'autore propone un sito comune con il calendario e un modello standard dei risultati per ogni consolato."
+    "es": "Los 18 consejeros electos del Comites de Buenos Aires, cuyos resultados se validaron el 7 de diciembre, son nueve mujeres y nueve hombres. La paridad surgió de las candidaturas y de los votos de preferencia, sin cupos obligatorios. Mariel Pitton Straface (MAIE) fue la mujer más votada. El consejo se instalará el 17 de diciembre a las 16 en el Consulado General.",
+    "it": "I 18 consiglieri eletti del Comites di Buenos Aires, i cui risultati sono stati convalidati il 7 dicembre, sono nove donne e nove uomini. La parità è nata dalle candidature e dai voti di preferenza, senza quote obbligatorie. Mariel Pitton Straface (MAIE) è stata la donna più votata. Il consiglio si insedierà il 17 dicembre alle 16 al Consolato Generale."
    }
   },
   {
-   "id": "nicoletti-menem-camara-diputados",
-   "topic": "economia",
+   "id": "circulo-italiano-buenos-aires-cierre-ano-academico",
+   "topic": "cultura",
    "source": "ANSA Latina",
    "place": "Buenos Aires",
    "country": "AR",
-   "area": "nacional",
+   "area": "amba",
    "kind": "agenzia",
-   "date": "2026-12-10",
-   "url": "https://www.ansalatina.com/americalatina/noticia/politica/2026/12/10/embajador-italiano-en-argentina-visito-al-presidente-camara-de-diputados_8342cdb3-7edb-4331-91e6-fb9df1f55357.html",
+   "date": "2026-12-11",
+   "url": "https://www.ansalatina.com/americalatina/noticia/cultura_y_moda/2026/12/11/cierre-del-ano-academico-en-el-circulo-italiano-de-buenos-aires_5e673e12-d286-4f68-baad-3a178e647f29.html",
    "title": {
-    "es": "El embajador Nicoletti se reunió con el presidente de la Cámara de Diputados, Martín Menem",
-    "it": "L'ambasciatore Nicoletti ha incontrato il presidente della Camera dei Deputati, Martín Menem"
+    "es": "El Círculo Italiano de Buenos Aires cerró su año académico con más de cien alumnos",
+    "it": "Il Círculo Italiano di Buenos Aires ha chiuso l'anno accademico con oltre cento studenti"
    },
    "summary": {
-    "es": "El embajador de Italia, Fabrizio Nicoletti, visitó el Congreso para conversar con Menem sobre las relaciones políticas y económicas entre ambos países. Destacaron el proyecto de GNL de Eni, YPF y XRG y las oportunidades para empresas italianas en energía e infraestructura.",
-    "it": "L'ambasciatore d'Italia, Fabrizio Nicoletti, si è recato al Congresso per parlare con Menem dei rapporti politici ed economici tra i due Paesi. Al centro il progetto di GNL di Eni, YPF e XRG e le opportunità per le imprese italiane nell'energia e nelle infrastrutture."
+    "es": "Más de cien estudiantes de italiano participaron del cierre de año del Círculo Italiano, donde recibieron diplomas de los niveles A1 a B1 y medallas con versos de Dante. Asistió Francesco Massimo Manno, del área escolar del Consulado General. Hubo un recital de la soprano Nerina Gaggiero con el pianista Hernán Fassa, y se anunciaron los cursos de verano.",
+    "it": "Oltre cento studenti di italiano hanno partecipato alla chiusura dell'anno del Círculo Italiano, ricevendo i diplomi dei livelli da A1 a B1 e medaglie con versi di Dante. Era presente Francesco Massimo Manno, dell'ufficio scuole del Consolato Generale. Si è esibita la soprano Nerina Gaggiero con il pianista Hernán Fassa, e sono stati annunciati i corsi estivi."
    }
   },
   {
-   "id": "italian-fest-alpini-circulo-trentino",
+   "id": "concepcion-del-uruguay-feria-navidena-sociedad-italiana",
    "topic": "comunita",
-   "source": "La Sfogliatella",
-   "place": "Buenos Aires",
+   "source": "La Pirámide (vía Examedia)",
+   "place": "Concepción del Uruguay",
    "country": "AR",
-   "area": "amba",
+   "area": "nea",
    "kind": "comunita",
-   "date": "2026-12-09",
-   "url": "https://lasfogliatella.com.ar/italian-fest-fiesta-y-encuentro-tano-en-el-circulo-trentino/",
+   "date": "2026-12-11",
+   "url": "https://www.examedia.com.ar/portada/post/88408341",
    "title": {
-    "es": "Italian Fest de los Alpini este sábado 12 en el Círculo Trentino",
-    "it": "Italian Fest degli Alpini sabato 12 al Circolo Trentino"
+    "es": "Concepción del Uruguay: la Sociedad Italiana La Benevolenza organiza una feria navideña el domingo",
+    "it": "Concepción del Uruguay: la Società Italiana La Benevolenza organizza una fiera natalizia domenica"
    },
    "summary": {
-    "es": "La sección argentina de la Associazione Nazionale Alpini organiza una fiesta con pizza el sábado 12 de diciembre desde las 19 en el Círculo Trentino (Seguí 645, Caballito). Lo recaudado se destinará a confeccionar uniformes históricos de los Alpini para la inauguración del museo MITA, prevista para 2027.",
-    "it": "La sezione argentina dell'Associazione Nazionale Alpini organizza una festa con pizza sabato 12 dicembre dalle 19 al Circolo Trentino (Seguí 645, Caballito). Il ricavato servirà a realizzare uniformi storiche degli Alpini per l'inaugurazione del museo MITA, prevista nel 2027."
+    "es": "La Sociedad Italiana La Benevolenza realizará una Feria Navideña abierta al público el domingo 13 de diciembre, de 18 a 22, en su sede de 3 de Febrero 165. La propuesta ofrece un espacio a emprendedores locales antes de las fiestas de fin de año.",
+    "it": "La Società Italiana La Benevolenza terrà una Fiera natalizia aperta al pubblico domenica 13 dicembre, dalle 18 alle 22, nella sede di 3 de Febrero 165. L'iniziativa offre uno spazio agli imprenditori locali in vista delle feste di fine anno."
    }
   },
   {
-   "id": "lectura-dantis-canto-xxxiv-infierno",
-   "topic": "cultura",
-   "source": "Istituto Italiano di Cultura de Buenos Aires",
-   "place": "Buenos Aires",
-   "country": "AR",
-   "area": "amba",
-   "kind": "istituzionale",
-   "date": "2026-12-10",
-   "url": "https://iicbuenosaires.esteri.it/es/gli_eventi/calendario/lectura-dantis-infierno-28/",
-   "title": {
-    "es": "Lectura Dantis: el 17 de diciembre se lee el último canto del Infierno",
-    "it": "Lectura Dantis: il 17 dicembre si legge l'ultimo canto dell'Inferno"
-   },
-   "summary": {
-    "es": "El ciclo del Instituto Italiano de Cultura llega al canto XXXIV, el de Lucifer, que cierra el Infierno. La lectura, en italiano, estará a cargo de la profesora Claudia Fernández el jueves 17 a las 14 en la Sala Benedetto Croce (Marcelo T. de Alvear).",
-    "it": "Il ciclo dell'Istituto Italiano di Cultura arriva al canto XXXIV, quello di Lucifero, che chiude l'Inferno. La lettura, in italiano, sarà curata dalla professoressa Claudia Fernández giovedì 17 alle 14 nella Sala Benedetto Croce (Marcelo T. de Alvear)."
-   }
-  },
-  {
-   "id": "tres-arroyos-tavola-di-natale",
-   "topic": "cultura",
-   "source": "La Voz del Pueblo",
-   "place": "Tres Arroyos",
+   "id": "san-pedro-esgrima-sociedad-italiana-reconocimiento",
+   "topic": "sport",
+   "source": "La Opinión (San Pedro)",
+   "place": "San Pedro",
    "country": "AR",
    "area": "bonaerense",
    "kind": "comunita",
-   "date": "2026-12-10",
-   "url": "https://www.lavozdelpueblo.com.ar/la-sociedad-italiana-realizara-la-charla-la-tavola-di-natale",
+   "date": "2026-12-11",
+   "url": "https://www.laopinionsemanario.com.ar/noticia/esgrima-reconocimiento-para-los-representantes-de-la-sociedad-italiana",
    "title": {
-    "es": "Tres Arroyos: la Sociedad Italiana ofrece la charla «La tavola di Natale»",
-    "it": "Tres Arroyos: la Società Italiana propone l'incontro «La tavola di Natale»"
+    "es": "Esgrima: premian a los tiradores de la Sociedad Italiana de San Pedro",
+    "it": "Scherma: premiati gli schermidori della Società Italiana di San Pedro"
    },
    "summary": {
-    "es": "El Grupo de Cultura de la Sociedad Italiana dedica una charla a las tradiciones navideñas italianas el miércoles 16 a las 20 en Av. Moreno 137. Hablarán Valeria D'Annunzio sobre la mesa, Marcela Jaureguibehere sobre costumbres y Andrea Vago sobre el panettone y otros dulces; habrá brindis.",
-    "it": "Il Gruppo di Cultura della Società Italiana dedica un incontro alle tradizioni natalizie italiane mercoledì 16 alle 20 in Av. Moreno 137. Interverranno Valeria D'Annunzio sulla tavola, Marcela Jaureguibehere sulle usanze e Andrea Vago sul panettone e altri dolci; è previsto un brindisi."
+    "es": "La Federación de Esgrima de la Ciudad de Buenos Aires distinguió, en la sede del Comité Olímpico Argentino, a deportistas de la Sociedad Italiana de San Pedro por su posición en los rankings de florete. Isabella y Máximo Garrote Arellano fueron segundos en sus categorías, y Ulises Rodríguez Larrea y Jaime Dante Peix terminaron terceros.",
+    "it": "La Federazione di Scherma della Città di Buenos Aires ha premiato, nella sede del Comitato Olimpico Argentino, gli atleti della Società Italiana di San Pedro per i piazzamenti nei ranking di fioretto. Isabella e Máximo Garrote Arellano sono arrivati secondi nelle rispettive categorie, Ulises Rodríguez Larrea e Jaime Dante Peix terzi."
    }
   },
   {
-   "id": "rafaela-la-fenice-informe-gestion",
-   "topic": "cultura",
-   "source": "Diario La Opinión",
-   "place": "Rafaela",
+   "id": "mar-del-plata-murio-giuseppe-salerno-acordeonista-del-puerto",
+   "topic": "societa",
+   "source": "Pescare",
+   "place": "Mar del Plata",
    "country": "AR",
-   "area": "centro",
+   "area": "bonaerense",
    "kind": "comunita",
-   "date": "2026-12-09",
-   "url": "https://diariolaopinion.com.ar/informacion-general/la-fenice-marcelo-allasino-presentara-su-informe-de-gestion-2025-2026.htm",
+   "date": "2026-12-11",
+   "url": "https://pescare.com.ar/murio-giuseppe-salerno-el-acordeon-que-hizo-historia-en-el-puerto-de-mar-del-plata/",
    "title": {
-    "es": "Rafaela: La Fenice, la sala de la Sociedad Italiana, presenta hoy su balance 2025-2026",
-    "it": "Rafaela: La Fenice, la sala della Società Italiana, presenta oggi il bilancio 2025-2026"
+    "es": "Murió Giuseppe Salerno, el acordeonista italiano del puerto de Mar del Plata",
+    "it": "È morto Giuseppe Salerno, il fisarmonicista italiano del porto di Mar del Plata"
    },
    "summary": {
-    "es": "Marcelo Allasino presentará este viernes 11 a las 11 el informe de gestión de La Fenice, el espacio teatral de la Sociedad Italiana de Rafaela. Repasará la programación, las producciones propias, la formación artística, los festivales y el trabajo con escuelas.",
-    "it": "Marcelo Allasino presenterà venerdì 11 alle 11 il rapporto di gestione de La Fenice, lo spazio teatrale della Società Italiana di Rafaela. Illustrerà la programmazione, le produzioni, la formazione artistica, i festival e il lavoro con le scuole."
+    "es": "Giuseppe «Popeye» Salerno, nacido en el sur de Italia en 1950 y llegado a la Argentina en 1957, murió a los 76 años. Durante medio siglo tocó el acordeón en la banquina del puerto marplatense para los pescadores. El Consorcio Portuario Regional confirmó la noticia.",
+    "it": "Giuseppe «Popeye» Salerno, nato nel Sud Italia nel 1950 e arrivato in Argentina nel 1957, è morto a 76 anni. Per mezzo secolo ha suonato la fisarmonica sulla banchina del porto di Mar del Plata per i pescatori. Il Consorzio Portuale Regionale ha confermato la notizia."
    }
   }
  ]
