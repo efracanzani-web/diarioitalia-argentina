@@ -1,140 +1,121 @@
 {
- "edition": "2026-12-15",
- "updated": "2026-12-15T07:00:00-03:00",
+ "edition": "2026-12-17",
+ "updated": "2026-12-17T07:00:00-03:00",
  "sources_monitored": 126,
  "items": [
   {
-   "id": "consulado-buenos-aires-concierto-fin-de-ano-malika-ayane-coliseo",
-   "topic": "comunita",
+   "id": "comites-buenos-aires-eleccion-autoridades-jueves-17",
+   "topic": "politica",
    "lead": true,
-   "source": "La Sfogliatella",
+   "source": "ANSA Latina",
    "place": "Buenos Aires",
    "country": "AR",
    "area": "amba",
-   "kind": "comunita",
-   "date": "2026-12-14",
-   "url": "https://lasfogliatella.com.ar/concerto-di-fine-anno-malika-ayane-brillo-en-el-teatro-coliseo/",
+   "kind": "agenzia",
+   "date": "2026-12-16",
+   "url": "https://www.ansalatina.com/americalatina/noticia/politica/2026/12/16/el-comites-de-buenos-aires-eligira-este-jueves-a-sus-nuevas-autoridades_6da28a46-3155-4f23-b83f-e05c8a70f74a.html",
    "title": {
-    "es": "Concierto de fin de año del Consulado en el Coliseo: Malika Ayane y el debut de la nueva cónsul general",
-    "it": "Concerto di fine anno del Consolato al Coliseo: Malika Ayane e il debutto della nuova console generale"
+    "es": "El Comites de Buenos Aires elige hoy a sus nuevas autoridades",
+    "it": "Il Comites di Buenos Aires elegge oggi i nuovi vertici"
    },
    "summary": {
-    "es": "El Consulado General de Italia en Buenos Aires realizó el 10 de diciembre su tradicional concierto de fin de año en el Teatro Coliseo, con la cantautora milanesa Malika Ayane y la conducción de Iván de Pineda. Fue la primera aparición pública de la cónsul general Elisabetta Holsztejn Tarczewski, primera mujer en el cargo. También habló el embajador Fabrizio Nicoletti.",
-    "it": "Il Consolato Generale d'Italia a Buenos Aires ha tenuto il 10 dicembre il tradizionale concerto di fine anno al Teatro Coliseo, con la cantautrice milanese Malika Ayane e la conduzione di Iván de Pineda. È stata la prima uscita pubblica della console generale Elisabetta Holsztejn Tarczewski, prima donna nell'incarico. Ha preso la parola anche l'ambasciatore Fabrizio Nicoletti."
+    "es": "Los 18 consejeros electos el 4 de diciembre asumen este jueves 17 en el Consulado General y eligen la nueva conducción; la presidencia se define en votación interna. En las urnas, MAIE obtuvo 7 bancas, UNITI 5, e Integrazione y USEI 3 cada una. Termina así la gestión de Darío Signorini, presidente desde 2015.",
+    "it": "I 18 consiglieri eletti il 4 dicembre si insediano giovedì 17 al Consolato Generale e scelgono i nuovi vertici; la presidenza si decide con un voto interno. Alle urne il MAIE ha ottenuto 7 seggi, UNITI 5, Integrazione e USEI 3 ciascuna. Si chiude così la gestione di Darío Signorini, presidente dal 2015."
    }
   },
   {
-   "id": "mar-del-plata-consulado-20-anos-chalet-lusitania",
-   "topic": "cittadinanza",
-   "source": "La Capital (Mar del Plata)",
+   "id": "comites-mar-del-plata-ana-biasone-primera-presidenta",
+   "topic": "politica",
+   "source": "Infobrisas",
    "place": "Mar del Plata",
    "country": "AR",
    "area": "bonaerense",
    "kind": "comunita",
-   "date": "2026-12-13",
-   "url": "https://www.lacapitalmdp.com/el-consulado-de-italia-celebro-20-anos-de-trayectoria-y-trabajo-en-el-chalet-lusitania/",
-   "title": {
-    "es": "El Consulado de Italia en Mar del Plata celebró sus 20 años en el Chalet Lusitania",
-    "it": "Il Consolato d'Italia a Mar del Plata ha celebrato i suoi 20 anni allo Chalet Lusitania"
-   },
-   "summary": {
-    "es": "El domingo 13 de diciembre el Consulado de Italia en Mar del Plata festejó dos décadas en su sede del Chalet Lusitania, con el cónsul Andrea Varischetti y el intendente Guillermo Montenegro. Se descubrió una placa conmemorativa y la artista Valeria Luchessi donó la obra «Bristol 1920», homenaje a los inmigrantes italianos, que quedará expuesta sobre la calle Falucho.",
-    "it": "Domenica 13 dicembre il Consolato d'Italia a Mar del Plata ha festeggiato due decenni nella sede dello Chalet Lusitania, con il console Andrea Varischetti e il sindaco Guillermo Montenegro. È stata scoperta una targa commemorativa e l'artista Valeria Luchessi ha donato l'opera «Bristol 1920», omaggio agli emigrati italiani, che resterà esposta su via Falucho."
-   }
-  },
-  {
-   "id": "comites-la-plata-primera-sesion-miercoles-16",
-   "topic": "politica",
-   "source": "Il Globo",
-   "place": "La Plata",
-   "country": "AR",
-   "area": "bonaerense",
-   "kind": "agenzia",
    "date": "2026-12-15",
-   "url": "https://ilglobo.com/news/comites-in-argentina-la-mappa-dei-108-seggi-oltre-buenos-aires-156369/",
+   "url": "https://www.infobrisas.com/noticias/2026/12/15/118171-ana-biasone-es-la-primera-mujer-en-presidir-el-comites-mar-del-plata",
    "title": {
-    "es": "Comites de La Plata: el nuevo consejo se reúne por primera vez el miércoles 16",
-    "it": "Comites di La Plata: il nuovo consiglio si riunisce per la prima volta mercoledì 16"
+    "es": "Ana Biasone, primera mujer en presidir el Comites de Mar del Plata",
+    "it": "Ana Biasone, prima donna alla presidenza del Comites di Mar del Plata"
    },
    "summary": {
-    "es": "El Comites de La Plata electo para 2026-2031 realizará su primera sesión el miércoles 16 de diciembre a las 17 en Diagonal 74 n.º 823. Según los resultados oficiales, el MAIE obtuvo 7 bancas y USEI 5. Los consejeros duran cinco años y participan además en la elección del CGIE.",
-    "it": "Il Comites di La Plata eletto per il 2026-2031 terrà la prima seduta mercoledì 16 dicembre alle 17 in Diagonal 74 n. 823. Secondo i risultati ufficiali, il MAIE ha ottenuto 7 seggi e USEI 5. I consiglieri restano in carica cinque anni e partecipano anche all'elezione del CGIE."
+    "es": "Ana Biasone fue elegida presidenta del Comites de Mar del Plata para el período 2026-2031, la primera mujer en el cargo en esa circunscripción consular. Pablo Vottola será secretario. La asunción se realizó en el Consulado, con el cónsul Andrea Varischetti. Biasone agradeció a los expresidentes Rafael Vitiello y Alberto Becchi.",
+    "it": "Ana Biasone è stata eletta presidente del Comites di Mar del Plata per il periodo 2026-2031, prima donna nell'incarico in quella circoscrizione consolare. Pablo Vottola sarà segretario. L'insediamento si è svolto al Consolato, alla presenza del console Andrea Varischetti. Biasone ha ringraziato gli ex presidenti Rafael Vitiello e Alberto Becchi."
    }
   },
   {
-   "id": "comites-bahia-blanca-despedida-cesar-puliafito",
-   "topic": "politica",
-   "source": "Comites Bahía Blanca",
-   "place": "Bahía Blanca",
-   "country": "AR",
-   "area": "bonaerense",
-   "kind": "istituzionale",
-   "date": "2026-12-14",
-   "url": "https://comitesbahiablanca.com/saludo-del-presiente-saliente-del-com-it-es-bahia-blanca-cesar-puliafito/",
-   "title": {
-    "es": "Bahía Blanca: César Puliafito se despide de la presidencia del Comites tras once años",
-    "it": "Bahía Blanca: César Puliafito lascia la presidenza del Comites dopo undici anni"
-   },
-   "summary": {
-    "es": "El presidente saliente del Comites de Bahía Blanca, César Puliafito, publicó una carta de despedida tras once años en el cargo. Agradece a los consejeros de todas las listas, a las instituciones del Sistema Italia en Argentina y a su familia, y define la etapa como de aprendizajes y logros colectivos. La carta no menciona a su sucesor.",
-    "it": "Il presidente uscente del Comites di Bahía Blanca, César Puliafito, ha pubblicato una lettera di commiato dopo undici anni nell'incarico. Ringrazia i consiglieri di tutte le liste, le istituzioni del Sistema Italia in Argentina e la sua famiglia, e definisce il periodo fatto di apprendimenti e risultati collettivi. La lettera non indica il successore."
-   }
-  },
-  {
-   "id": "puerto-tirol-plazoleta-trentina-dany-campestrini",
+   "id": "circolo-italiano-cena-fin-de-ano-carnaval-de-venecia",
    "topic": "comunita",
    "source": "Il Globo",
-   "place": "Puerto Tirol",
-   "country": "AR",
-   "area": "nea",
-   "kind": "agenzia",
-   "date": "2026-12-12",
-   "url": "https://ilglobo.com/es/news/puerto-tirol-da-el-nombre-de-dany-campestrini-a-la-plazoleta-trentina-156243/",
-   "title": {
-    "es": "Puerto Tirol: la Plazoleta Trentina lleva ahora el nombre de Dany Campestrini",
-    "it": "Puerto Tirol: la Plazoleta Trentina ora porta il nome di Dany Campestrini"
-   },
-   "summary": {
-    "es": "En la localidad chaqueña de Puerto Tirol, la Plazoleta Trentina pasó a llamarse «Dany Campestrini», en homenaje al referente de la comunidad trentina y conductor del programa radial «Raíces Trentinas», fallecido este año. El Concejo aprobó el cambio por unanimidad a propuesta del Círculo Trentino. En el acto se descubrió una placa y la escultura «Equipaje y silencio», de Sebastián Novak.",
-    "it": "Nella località chaqueña di Puerto Tirol la Plazoleta Trentina è stata intitolata a «Dany Campestrini», punto di riferimento della comunità trentina e conduttore del programma radiofonico «Raíces Trentinas», scomparso quest'anno. Il Consiglio ha approvato il cambio all'unanimità su proposta del Círculo Trentino. Durante la cerimonia sono state scoperte una targa e la scultura «Equipaje y silencio» di Sebastián Novak."
-   }
-  },
-  {
-   "id": "iic-buenos-aires-muestra-en-la-mente-del-lobo-c3",
-   "topic": "cultura",
-   "source": "Istituto Italiano di Cultura de Buenos Aires",
    "place": "Buenos Aires",
    "country": "AR",
    "area": "amba",
-   "kind": "istituzionale",
+   "kind": "comunita",
    "date": "2026-12-15",
-   "url": "https://iicbuenosaires.esteri.it/es/gli_eventi/calendario/nella-mente-del-lupo-unesperienza-per-comprendere-le-sfide-della-coesistenza/",
+   "url": "https://ilglobo.com/news/latmosfera-del-carnevale-di-venezia-anima-il-cenone-di-fine-anno-del-circolo-italiano-156421/",
    "title": {
-    "es": "«En la mente del lobo»: la muestra del MUSE de Trento se puede visitar gratis en el C3",
-    "it": "«Nella mente del lupo»: la mostra del MUSE di Trento è visitabile gratis al C3"
+    "es": "El Circolo Italiano cerró su temporada con una cena inspirada en el Carnaval de Venecia",
+    "it": "Il Circolo Italiano chiude la stagione con un cenone ispirato al Carnevale di Venezia"
    },
    "summary": {
-    "es": "La exposición inmersiva «En la mente del lobo», producida por el MUSE – Museo delle Scienze de Trento, se presenta por primera vez en Argentina en el Centro Cultural de la Ciencia (C3), Godoy Cruz 2270. Propone recorrer el día de un lobo joven para pensar la convivencia entre personas y fauna. Abre viernes y sábados de 12 a 18, con entrada libre, hasta el 28 de febrero.",
-    "it": "La mostra immersiva «Nella mente del lupo», prodotta dal MUSE – Museo delle Scienze di Trento, è presentata per la prima volta in Argentina al Centro Cultural de la Ciencia (C3), Godoy Cruz 2270. Propone di seguire la giornata di un giovane lupo per riflettere sulla convivenza tra persone e fauna. È aperta venerdì e sabato dalle 12 alle 18, a ingresso libero, fino al 28 febbraio."
+    "es": "Más de cien invitados participaron en el Palacio Leloir de la cena de fin de año del Circolo Italiano de Buenos Aires, con máscaras de la Familia Veneta de Rosario, menú véneto y la soprano Lucila Brien Aiudi. Asistió la cónsul general Elisabetta Holsztejn Tarczewski. La velada cerró la temporada cultural antes de la pausa de verano.",
+    "it": "Oltre cento invitati hanno partecipato a Palazzo Leloir al cenone di fine anno del Circolo Italiano di Buenos Aires, con maschere della Familia Veneta di Rosario, menù veneto e la soprano Lucila Brien Aiudi. Era presente la console generale Elisabetta Holsztejn Tarczewski. La serata ha chiuso la stagione culturale prima della pausa estiva."
    }
   },
   {
-   "id": "moron-sociedad-italiana-reunion-plan-2040",
-   "topic": "comunita",
-   "source": "Diario Huellas",
-   "place": "Morón",
+   "id": "trenque-lauquen-glorieta-sociedad-italiana-jardin-901",
+   "topic": "societa",
+   "source": "Oeste BA",
+   "place": "Trenque Lauquen",
    "country": "AR",
-   "area": "amba",
+   "area": "bonaerense",
    "kind": "comunita",
-   "date": "2026-12-14",
-   "url": "https://diariohuellas.com.ar/2026/12/14/sabbatella-se-reunio-con-autoridades-de-la-sociedad-italiana-de-moron/",
+   "date": "2026-12-16",
+   "url": "https://oesteba.com.ar/destacadas/se-inauguro-la-puesta-en-valor-de-la-historica-glorieta-del-jardin-901",
    "title": {
-    "es": "Morón: la Sociedad Italiana, fundada en 1867, recibió a Martín Sabbatella",
-    "it": "Morón: la Società Italiana, fondata nel 1867, ha ricevuto Martín Sabbatella"
+    "es": "Trenque Lauquen restauró la glorieta que perteneció a la Sociedad Italiana",
+    "it": "Trenque Lauquen restaura il gazebo che appartenne alla Società Italiana"
    },
    "summary": {
-    "es": "El exintendente de Morón Martín Sabbatella se reunió con el presidente de la Sociedad Italiana local, Francisco Matina, y con integrantes de la comisión. Según el medio, hablaron sobre el vínculo entre el municipio y las instituciones de la comunidad, en el marco de una ronda de encuentros para el «Plan Morón 2040». La entidad fue fundada en 1867 por inmigrantes italianos.",
-    "it": "L'ex sindaco di Morón Martín Sabbatella ha incontrato il presidente della Società Italiana locale, Francisco Matina, e membri della commissione. Secondo il giornale, hanno parlato del rapporto tra il comune e le istituzioni della comunità, nell'ambito di una serie di incontri per il «Plan Morón 2040». L'ente è stato fondato nel 1867 da emigrati italiani."
+    "es": "El 15 de diciembre se reinauguró la glorieta del Jardín de Infantes n.º 901, que perteneció a la Sociedad Italiana de Socorros Mutuos y se atribuye a los inmigrantes Arduino Zoppelletto y Carlos Racchi. Participaron el intendente Francisco Recoulat y la presidenta de la Sociedad Italiana, Carla Ricciardi. El jardín presentó una muestra sobre la inmigración italiana.",
+    "it": "Il 15 dicembre è stato reinaugurato il gazebo del Jardín de Infantes n. 901, che appartenne alla Società Italiana di Mutuo Soccorso ed è attribuito agli emigrati Arduino Zoppelletto e Carlos Racchi. Erano presenti il sindaco Francisco Recoulat e la presidente della Società Italiana, Carla Ricciardi. La scuola ha presentato una mostra sull'emigrazione italiana."
+   }
+  },
+  {
+   "id": "consulado-mendoza-pasaportes-fiestas",
+   "topic": "cittadinanza",
+   "source": "Consulado General de Italia en Mendoza",
+   "place": "Mendoza",
+   "country": "AR",
+   "area": "cuyo",
+   "kind": "istituzionale",
+   "date": "2026-12-15",
+   "url": "https://consmendoza.esteri.it/es/news/dal_consolato/2026/12/fiestas-navidenas-modificaciones-en-la-entrega-de-pasaportes/",
+   "title": {
+    "es": "Mendoza: cambios en la entrega de pasaportes por las fiestas",
+    "it": "Mendoza: cambia la consegna dei passaporti durante le feste"
+   },
+   "summary": {
+    "es": "El Consulado General de Italia en Mendoza informó que, por las fiestas, no habrá entrega de pasaportes los días 18, 24 y 31 de diciembre. El resto de los días de diciembre la entrega se realizará con normalidad a las 14.30.",
+    "it": "Il Consolato Generale d'Italia a Mendoza ha comunicato che, per le feste, non ci sarà consegna di passaporti il 18, il 24 e il 31 dicembre. Negli altri giorni di dicembre la consegna avverrà regolarmente alle 14.30."
+   }
+  },
+  {
+   "id": "muestra-raffaella-carra-roma-buenos-aires-2027",
+   "topic": "cultura",
+   "source": "ANSA Latina",
+   "place": "Roma",
+   "country": "IT",
+   "area": "italia",
+   "kind": "agenzia",
+   "date": "2026-12-15",
+   "url": "https://www.ansalatina.com/americalatina/noticia/cultura_y_moda/2026/12/15/el-legado-de-raffaella-carra-en-roma-buenos-aires-y-madrid_db8f7623-9b5d-44ed-992d-a6b26cbd7643.html",
+   "title": {
+    "es": "Una muestra sobre Raffaella Carrà llegará a Buenos Aires en 2027",
+    "it": "Una mostra su Raffaella Carrà arriverà a Buenos Aires nel 2027"
+   },
+   "summary": {
+    "es": "La exposición «Raffaella Carrà. Coraje. Estilo de vida. Libertad» abrirá el 26 de enero en el Museo de las Civilizaciones de Roma y llegará a mediados de 2027 al Palacio Libertad de Buenos Aires, antes de pasar a Madrid. La impulsa el Ministerio de Cultura italiano junto a la Fundación Raffaella Carrà, con curaduría de Alfonsina Russo.",
+    "it": "La mostra «Raffaella Carrà. Coraggio. Stile di vita. Libertà» aprirà il 26 gennaio al Museo delle Civiltà di Roma e arriverà a metà 2027 al Palacio Libertad di Buenos Aires, prima di passare a Madrid. È promossa dal Ministero della Cultura insieme alla Fondazione Raffaella Carrà, con la curatela di Alfonsina Russo."
    }
   }
  ]
