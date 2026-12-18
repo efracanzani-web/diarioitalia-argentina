@@ -1,121 +1,140 @@
 {
- "edition": "2026-12-17",
- "updated": "2026-12-17T07:00:00-03:00",
+ "edition": "2026-12-18",
+ "updated": "2026-12-18T07:00:00-03:00",
  "sources_monitored": 126,
  "items": [
   {
-   "id": "comites-buenos-aires-eleccion-autoridades-jueves-17",
+   "id": "comites-mar-del-plata-biasone-ejes-lengua-deporte-emprendedurismo",
    "topic": "politica",
    "lead": true,
-   "source": "ANSA Latina",
-   "place": "Buenos Aires",
-   "country": "AR",
-   "area": "amba",
-   "kind": "agenzia",
-   "date": "2026-12-16",
-   "url": "https://www.ansalatina.com/americalatina/noticia/politica/2026/12/16/el-comites-de-buenos-aires-eligira-este-jueves-a-sus-nuevas-autoridades_6da28a46-3155-4f23-b83f-e05c8a70f74a.html",
-   "title": {
-    "es": "El Comites de Buenos Aires elige hoy a sus nuevas autoridades",
-    "it": "Il Comites di Buenos Aires elegge oggi i nuovi vertici"
-   },
-   "summary": {
-    "es": "Los 18 consejeros electos el 4 de diciembre asumen este jueves 17 en el Consulado General y eligen la nueva conducción; la presidencia se define en votación interna. En las urnas, MAIE obtuvo 7 bancas, UNITI 5, e Integrazione y USEI 3 cada una. Termina así la gestión de Darío Signorini, presidente desde 2015.",
-    "it": "I 18 consiglieri eletti il 4 dicembre si insediano giovedì 17 al Consolato Generale e scelgono i nuovi vertici; la presidenza si decide con un voto interno. Alle urne il MAIE ha ottenuto 7 seggi, UNITI 5, Integrazione e USEI 3 ciascuna. Si chiude così la gestione di Darío Signorini, presidente dal 2015."
-   }
-  },
-  {
-   "id": "comites-mar-del-plata-ana-biasone-primera-presidenta",
-   "topic": "politica",
    "source": "Infobrisas",
    "place": "Mar del Plata",
    "country": "AR",
    "area": "bonaerense",
    "kind": "comunita",
-   "date": "2026-12-15",
-   "url": "https://www.infobrisas.com/noticias/2026/12/15/118171-ana-biasone-es-la-primera-mujer-en-presidir-el-comites-mar-del-plata",
+   "date": "2026-12-17",
+   "url": "https://www.infobrisas.com/noticias/2026/12/17/118438-lengua-deporte-y-emprendedurismo-los-ejes-de-la-nueva-conduccion-del-comites-mar-del-plata",
    "title": {
-    "es": "Ana Biasone, primera mujer en presidir el Comites de Mar del Plata",
-    "it": "Ana Biasone, prima donna alla presidenza del Comites di Mar del Plata"
+    "es": "Comites de Mar del Plata: lengua, deporte y emprendedurismo, los ejes de la nueva conducción",
+    "it": "Comites di Mar del Plata: lingua, sport e imprenditorialità al centro della nuova gestione"
    },
    "summary": {
-    "es": "Ana Biasone fue elegida presidenta del Comites de Mar del Plata para el período 2026-2031, la primera mujer en el cargo en esa circunscripción consular. Pablo Vottola será secretario. La asunción se realizó en el Consulado, con el cónsul Andrea Varischetti. Biasone agradeció a los expresidentes Rafael Vitiello y Alberto Becchi.",
-    "it": "Ana Biasone è stata eletta presidente del Comites di Mar del Plata per il periodo 2026-2031, prima donna nell'incarico in quella circoscrizione consolare. Pablo Vottola sarà segretario. L'insediamento si è svolto al Consolato, alla presenza del console Andrea Varischetti. Biasone ha ringraziato gli ex presidenti Rafael Vitiello e Alberto Becchi."
+    "es": "Ana Biasone, primera mujer al frente del Comites de Mar del Plata, presentó sus prioridades para los próximos cinco años: idioma, comunidad y deporte. Entre los proyectos figuran la enseñanza universitaria del italiano en la UNMdP, un programa de emprendedurismo juvenil y la vinculación del Museo del Hombre del Puerto con una red de museos de la emigración con sede en Génova. La circunscripción abarca 16 municipios.",
+    "it": "Ana Biasone, prima donna alla guida del Comites di Mar del Plata, ha presentato le priorità per i prossimi cinque anni: lingua, comunità e sport. Tra i progetti, l'insegnamento universitario dell'italiano all'UNMdP, un programma di imprenditorialità giovanile e il collegamento del Museo del Hombre del Puerto con una rete di musei dell'emigrazione con sede a Genova. La circoscrizione comprende 16 municipi."
    }
   },
   {
-   "id": "circolo-italiano-cena-fin-de-ano-carnaval-de-venecia",
-   "topic": "comunita",
-   "source": "Il Globo",
-   "place": "Buenos Aires",
+   "id": "mar-del-plata-cooperacion-espacial-italo-argentina-jornada-espacio",
+   "topic": "cultura",
+   "source": "Inform",
+   "place": "Mar del Plata",
    "country": "AR",
-   "area": "amba",
-   "kind": "comunita",
-   "date": "2026-12-15",
-   "url": "https://ilglobo.com/news/latmosfera-del-carnevale-di-venezia-anima-il-cenone-di-fine-anno-del-circolo-italiano-156421/",
+   "area": "bonaerense",
+   "kind": "agenzia",
+   "date": "2026-12-16",
+   "url": "https://comunicazioneinform.it/ambasciata-ditalia-a-buenos-aires-italia-e-argentina-unite-dallesplorazione-dello-spazio/",
    "title": {
-    "es": "El Circolo Italiano cerró su temporada con una cena inspirada en el Carnaval de Venecia",
-    "it": "Il Circolo Italiano chiude la stagione con un cenone ispirato al Carnevale di Venezia"
+    "es": "Mar del Plata: el Consulado repasó tres décadas de cooperación espacial entre Italia y Argentina",
+    "it": "Mar del Plata: il Consolato ripercorre trent'anni di cooperazione spaziale tra Italia e Argentina"
    },
    "summary": {
-    "es": "Más de cien invitados participaron en el Palacio Leloir de la cena de fin de año del Circolo Italiano de Buenos Aires, con máscaras de la Familia Veneta de Rosario, menú véneto y la soprano Lucila Brien Aiudi. Asistió la cónsul general Elisabetta Holsztejn Tarczewski. La velada cerró la temporada cultural antes de la pausa de verano.",
-    "it": "Oltre cento invitati hanno partecipato a Palazzo Leloir al cenone di fine anno del Circolo Italiano di Buenos Aires, con maschere della Familia Veneta di Rosario, menù veneto e la soprano Lucila Brien Aiudi. Era presente la console generale Elisabetta Holsztejn Tarczewski. La serata ha chiuso la stagione culturale prima della pausa estiva."
+    "es": "Por la VI Jornada Nacional del Espacio, el Consulado en Mar del Plata y la Embajada organizaron un encuentro sobre la cooperación ítalo-argentina en el espacio, con Conrado Varotto y Josefina Pérès, de la CONAE. Se habló del sistema satelital SIASGE y del proyecto de instalar el telescopio italiano Flyeye en El Leoncito, San Juan. Se presentó además la publicación del INAF «Napoli. Seconda stella a destra».",
+    "it": "Per la VI Giornata Nazionale dello Spazio, il Consolato di Mar del Plata e l'Ambasciata hanno organizzato un incontro sulla cooperazione italo-argentina nello spazio, con Conrado Varotto e Josefina Pérès della CONAE. Si è parlato del sistema satellitare SIASGE e del progetto di installare il telescopio italiano Flyeye a El Leoncito, San Juan. Presentata anche la pubblicazione INAF «Napoli. Seconda stella a destra»."
    }
   },
   {
-   "id": "trenque-lauquen-glorieta-sociedad-italiana-jardin-901",
-   "topic": "societa",
-   "source": "Oeste BA",
-   "place": "Trenque Lauquen",
+   "id": "saladillo-dante-alighieri-fin-de-curso-40-anos",
+   "topic": "cultura",
+   "source": "Ahora Saladillo",
+   "place": "Saladillo",
    "country": "AR",
    "area": "bonaerense",
    "kind": "comunita",
-   "date": "2026-12-16",
-   "url": "https://oesteba.com.ar/destacadas/se-inauguro-la-puesta-en-valor-de-la-historica-glorieta-del-jardin-901",
+   "date": "2026-12-17",
+   "url": "https://ahorasaladillo-diariodigital.com.ar/italia-del-mio-cuore-la-dante-alighieri-celebro-acto-de-fin-de-curso-y-ya-se-prepara-para-vivir-sus-40-anos-en-saladillo/",
    "title": {
-    "es": "Trenque Lauquen restauró la glorieta que perteneció a la Sociedad Italiana",
-    "it": "Trenque Lauquen restaura il gazebo che appartenne alla Società Italiana"
+    "es": "Saladillo: la Dante Alighieri cerró el año y se prepara para sus 40 años",
+    "it": "Saladillo: la Dante Alighieri chiude l'anno e si prepara ai 40 anni"
    },
    "summary": {
-    "es": "El 15 de diciembre se reinauguró la glorieta del Jardín de Infantes n.º 901, que perteneció a la Sociedad Italiana de Socorros Mutuos y se atribuye a los inmigrantes Arduino Zoppelletto y Carlos Racchi. Participaron el intendente Francisco Recoulat y la presidenta de la Sociedad Italiana, Carla Ricciardi. El jardín presentó una muestra sobre la inmigración italiana.",
-    "it": "Il 15 dicembre è stato reinaugurato il gazebo del Jardín de Infantes n. 901, che appartenne alla Società Italiana di Mutuo Soccorso ed è attribuito agli emigrati Arduino Zoppelletto e Carlos Racchi. Erano presenti il sindaco Francisco Recoulat e la presidente della Società Italiana, Carla Ricciardi. La scuola ha presentato una mostra sull'emigrazione italiana."
+    "es": "La Asociación Dante Alighieri de Saladillo celebró el 11 de diciembre su acto de fin de curso, con entrega de diplomas, un desfile por épocas de la historia italiana y canciones del taller «Giocando con le Parole». La entidad, con unos 30 alumnos, cumplirá 40 años en marzo de 2027. Las inscripciones para el próximo ciclo abren entre fines de febrero y comienzos de marzo.",
+    "it": "L'Associazione Dante Alighieri di Saladillo ha celebrato l'11 dicembre la chiusura dei corsi, con consegna dei diplomi, una sfilata attraverso le epoche della storia italiana e canzoni del laboratorio «Giocando con le Parole». L'ente, con circa 30 studenti, compirà 40 anni a marzo 2027. Le iscrizioni al nuovo anno si aprono tra fine febbraio e inizio marzo."
    }
   },
   {
-   "id": "consulado-mendoza-pasaportes-fiestas",
-   "topic": "cittadinanza",
-   "source": "Consulado General de Italia en Mendoza",
-   "place": "Mendoza",
+   "id": "san-jose-de-la-esquina-sociedad-italiana-fondos-senado-santa-fe",
+   "topic": "comunita",
+   "source": "Región 360",
+   "place": "San José de la Esquina",
    "country": "AR",
-   "area": "cuyo",
-   "kind": "istituzionale",
-   "date": "2026-12-15",
-   "url": "https://consmendoza.esteri.it/es/news/dal_consolato/2026/12/fiestas-navidenas-modificaciones-en-la-entrega-de-pasaportes/",
+   "area": "centro",
+   "kind": "comunita",
+   "date": "2026-12-17",
+   "url": "https://region360.com.ar/2026/12/17/rosconi-fortalece-el-trabajo-de-las-instituciones-de-san-jose-de-la-esquina/",
    "title": {
-    "es": "Mendoza: cambios en la entrega de pasaportes por las fiestas",
-    "it": "Mendoza: cambia la consegna dei passaporti durante le feste"
+    "es": "San José de la Esquina: la Sociedad Italiana Unión y Benevolenza recibe aportes del Senado santafesino",
+    "it": "San José de la Esquina: contributi del Senato di Santa Fe alla Società Italiana Unión y Benevolenza"
    },
    "summary": {
-    "es": "El Consulado General de Italia en Mendoza informó que, por las fiestas, no habrá entrega de pasaportes los días 18, 24 y 31 de diciembre. El resto de los días de diciembre la entrega se realizará con normalidad a las 14.30.",
-    "it": "Il Consolato Generale d'Italia a Mendoza ha comunicato che, per le feste, non ci sarà consegna di passaporti il 18, il 24 e il 31 dicembre. Negli altri giorni di dicembre la consegna avverrà regolarmente alle 14.30."
+    "es": "El senador provincial Eduardo Rosconi entregó fondos del Programa de Fortalecimiento Institucional de la Cámara de Senadores de Santa Fe a unas veinte entidades de San José de la Esquina, en un encuentro realizado en el Centro Tradicionalista Virgen de la Merced. Entre las instituciones beneficiadas figura la Sociedad Italiana Unión y Benevolenza, junto a bomberos, clubes y mutuales de la localidad.",
+    "it": "Il senatore provinciale Eduardo Rosconi ha consegnato fondi del Programma di Rafforzamento Istituzionale del Senato di Santa Fe a una ventina di enti di San José de la Esquina, in un incontro al Centro Tradicionalista Virgen de la Merced. Tra i beneficiari c'è la Società Italiana Unión y Benevolenza, insieme a vigili del fuoco volontari, club e mutue della località."
    }
   },
   {
-   "id": "muestra-raffaella-carra-roma-buenos-aires-2027",
-   "topic": "cultura",
-   "source": "ANSA Latina",
-   "place": "Roma",
+   "id": "encuesta-quale-puglia-porti-con-te-diaspora-pugliese",
+   "topic": "societa",
+   "source": "Il Globo",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "nacional",
+   "kind": "comunita",
+   "date": "2026-12-16",
+   "url": "https://ilglobo.com/news/quale-puglia-porti-con-te-un-sondaggio-per-conoscere-la-diaspora-regionale-oggi-156474/",
+   "title": {
+    "es": "«Quale Puglia porti con te?»: una encuesta para conocer a la diáspora de Apulia",
+    "it": "«Quale Puglia porti con te?»: un sondaggio per conoscere la diaspora pugliese"
+   },
+   "summary": {
+    "es": "La asociación Raíz Italiana, de Guagnano (Lecce), lanzó una encuesta anónima dirigida a pugliesi en el exterior y a sus descendientes, sin importar residencia ni ciudadanía. Se responde en unos cinco minutos, está disponible también en español y cierra el 31 de diciembre de 2026. El proyecto, financiado por la Región Apulia, busca trazar un mapa participativo de la diáspora.",
+    "it": "L'associazione Raíz Italiana di Guagnano (Lecce) ha lanciato un sondaggio anonimo rivolto ai pugliesi all'estero e ai loro discendenti, indipendentemente da residenza e cittadinanza. Richiede circa cinque minuti, è disponibile anche in spagnolo e si chiude il 31 dicembre 2026. Il progetto, finanziato dalla Regione Puglia, punta a una mappa partecipata della diaspora."
+   }
+  },
+  {
+   "id": "ciudadania-caso-picuso-suspendido-tribunal-ue-servaso",
+   "topic": "cittadinanza",
+   "source": "La Voce di Genova",
+   "place": "Luxemburgo",
    "country": "IT",
    "area": "italia",
    "kind": "agenzia",
-   "date": "2026-12-15",
-   "url": "https://www.ansalatina.com/americalatina/noticia/cultura_y_moda/2026/12/15/el-legado-de-raffaella-carra-en-roma-buenos-aires-y-madrid_db8f7623-9b5d-44ed-992d-a6b26cbd7643.html",
+   "date": "2026-12-17",
+   "url": "https://www.lavocedigenova.it/2026/12/17/leggi-notizia/argomenti/economia-2/articolo/cittadinanza-italiana-la-corte-ue-sospende-il-caso-picuso-cosa-cambia-per-gli-italo-discendenti.html",
    "title": {
-    "es": "Una muestra sobre Raffaella Carrà llegará a Buenos Aires en 2027",
-    "it": "Una mostra su Raffaella Carrà arriverà a Buenos Aires nel 2027"
+    "es": "Ciudadanía: el Tribunal de la UE suspende el caso Picuso a la espera del caso Servaso",
+    "it": "Cittadinanza: la Corte UE sospende il caso Picuso in attesa del caso Servaso"
    },
    "summary": {
-    "es": "La exposición «Raffaella Carrà. Coraje. Estilo de vida. Libertad» abrirá el 26 de enero en el Museo de las Civilizaciones de Roma y llegará a mediados de 2027 al Palacio Libertad de Buenos Aires, antes de pasar a Madrid. La impulsa el Ministerio de Cultura italiano junto a la Fundación Raffaella Carrà, con curaduría de Alfonsina Russo.",
-    "it": "La mostra «Raffaella Carrà. Coraggio. Stile di vita. Libertà» aprirà il 26 gennaio al Museo delle Civiltà di Roma e arriverà a metà 2027 al Palacio Libertad di Buenos Aires, prima di passare a Madrid. È promossa dal Ministero della Cultura insieme alla Fondazione Raffaella Carrà, con la curatela di Alfonsina Russo."
+    "es": "El Tribunal de Justicia de la UE suspendió el caso Picuso (C-816/26), remitido por la Corte Constitucional italiana sobre la reforma de la ciudadanía por descendencia, hasta que concluya la fase escrita del caso Servaso (C-1083/26). Según el abogado Salvatore Aprigliano, citado en la nota, el Gobierno italiano podría modificar la ley antes de un fallo; por ahora no anunció un nuevo decreto.",
+    "it": "La Corte di giustizia UE ha sospeso il caso Picuso (C-816/26), rinviato dalla Corte costituzionale sulla riforma della cittadinanza per discendenza, fino alla chiusura della fase scritta del caso Servaso (C-1083/26). Secondo l'avvocato Salvatore Aprigliano, citato nell'articolo, il Governo potrebbe modificare la legge prima di una sentenza; per ora non ha annunciato un nuovo decreto."
+   }
+  },
+  {
+   "id": "porta-universidades-telematicas-examenes-presenciales-aire",
+   "topic": "italia",
+   "source": "Gente d'Italia",
+   "place": "Roma",
+   "country": "IT",
+   "area": "italia",
+   "kind": "comunita",
+   "date": "2026-12-17",
+   "url": "https://www.genteditalia.org/2026/12/17/universita-telematiche-porta-esami-in-presenza-serve-una-soluzione-per-gli-italiani-allestero/",
+   "title": {
+    "es": "Universidades a distancia: Porta pide una solución para los estudiantes inscriptos en el AIRE",
+    "it": "Università telematiche: Porta chiede una soluzione per gli studenti iscritti all'AIRE"
+   },
+   "summary": {
+    "es": "El diputado Fabio Porta presentó una interpelación al Ministerio de Universidad por la obligación de rendir exámenes presenciales en Italia para los estudiantes AIRE de universidades telemáticas. La prórroga para 2026/2027 solo alcanza a países del Plan Mattei o zonas de guerra. Porta pide extenderla a todos y permitir exámenes en embajadas, consulados, Institutos de Cultura y escuelas italianas.",
+    "it": "Il deputato Fabio Porta ha presentato un'interrogazione al Ministero dell'Università sull'obbligo di esami in presenza in Italia per gli studenti AIRE delle università telematiche. La proroga per il 2026/2027 vale solo per i Paesi del Piano Mattei o le zone di guerra. Porta chiede di estenderla a tutti e di consentire esami in ambasciate, consolati, Istituti di Cultura e scuole italiane."
    }
   }
  ]
