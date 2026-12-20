@@ -1,140 +1,121 @@
 {
- "edition": "2026-12-18",
- "updated": "2026-12-18T07:00:00-03:00",
+ "edition": "2026-12-20",
+ "updated": "2026-12-20T07:00:00-03:00",
  "sources_monitored": 126,
  "items": [
   {
-   "id": "comites-mar-del-plata-biasone-ejes-lengua-deporte-emprendedurismo",
+   "id": "comites-bahia-blanca-paglialunga-presidente",
    "topic": "politica",
    "lead": true,
-   "source": "Infobrisas",
-   "place": "Mar del Plata",
+   "source": "Consulado General de Italia en Bahía Blanca",
+   "place": "Bahía Blanca",
    "country": "AR",
    "area": "bonaerense",
-   "kind": "comunita",
-   "date": "2026-12-17",
-   "url": "https://www.infobrisas.com/noticias/2026/12/17/118438-lengua-deporte-y-emprendedurismo-los-ejes-de-la-nueva-conduccion-del-comites-mar-del-plata",
+   "kind": "istituzionale",
+   "date": "2026-12-18",
+   "url": "https://consbahiablanca.esteri.it/es/news/dal_consolato/2026/12/nuevos-consejeros-del-comite-de-los-italianos-en-el-exterior-com-it-es-de-bahia-blanca/",
    "title": {
-    "es": "Comites de Mar del Plata: lengua, deporte y emprendedurismo, los ejes de la nueva conducción",
-    "it": "Comites di Mar del Plata: lingua, sport e imprenditorialità al centro della nuova gestione"
+    "es": "Juan Carlos Paglialunga, nuevo presidente del Comites de Bahía Blanca",
+    "it": "Juan Carlos Paglialunga nuovo presidente del Comites di Bahía Blanca"
    },
    "summary": {
-    "es": "Ana Biasone, primera mujer al frente del Comites de Mar del Plata, presentó sus prioridades para los próximos cinco años: idioma, comunidad y deporte. Entre los proyectos figuran la enseñanza universitaria del italiano en la UNMdP, un programa de emprendedurismo juvenil y la vinculación del Museo del Hombre del Puerto con una red de museos de la emigración con sede en Génova. La circunscripción abarca 16 municipios.",
-    "it": "Ana Biasone, prima donna alla guida del Comites di Mar del Plata, ha presentato le priorità per i prossimi cinque anni: lingua, comunità e sport. Tra i progetti, l'insegnamento universitario dell'italiano all'UNMdP, un programma di imprenditorialità giovanile e il collegamento del Museo del Hombre del Puerto con una rete di musei dell'emigrazione con sede a Genova. La circoscrizione comprende 16 municipi."
+    "es": "En su primera reunión, el 18 de diciembre, los 12 consejeros del nuevo Comites de Bahía Blanca eligieron presidente a Juan Carlos Paglialunga, vicepresidenta a Marisa Pignatelli y secretario a Martin Ardohain. Leonardo Javier Conditi Viñes completa el Comité Ejecutivo. El cónsul general Nicola Bazzani felicitó a los nuevos integrantes del organismo.",
+    "it": "Nella prima riunione, il 18 dicembre, i 12 consiglieri del nuovo Comites di Bahía Blanca hanno eletto presidente Juan Carlos Paglialunga, vicepresidente Marisa Pignatelli e segretario Martin Ardohain. Leonardo Javier Conditi Viñes completa il Comitato esecutivo. Il console generale Nicola Bazzani si è congratulato con i nuovi componenti dell'organismo."
    }
   },
   {
-   "id": "mar-del-plata-cooperacion-espacial-italo-argentina-jornada-espacio",
+   "id": "rosario-familia-piamontesa-recorridos-inversos-migracion",
    "topic": "cultura",
-   "source": "Inform",
-   "place": "Mar del Plata",
-   "country": "AR",
-   "area": "bonaerense",
-   "kind": "agenzia",
-   "date": "2026-12-16",
-   "url": "https://comunicazioneinform.it/ambasciata-ditalia-a-buenos-aires-italia-e-argentina-unite-dallesplorazione-dello-spazio/",
-   "title": {
-    "es": "Mar del Plata: el Consulado repasó tres décadas de cooperación espacial entre Italia y Argentina",
-    "it": "Mar del Plata: il Consolato ripercorre trent'anni di cooperazione spaziale tra Italia e Argentina"
-   },
-   "summary": {
-    "es": "Por la VI Jornada Nacional del Espacio, el Consulado en Mar del Plata y la Embajada organizaron un encuentro sobre la cooperación ítalo-argentina en el espacio, con Conrado Varotto y Josefina Pérès, de la CONAE. Se habló del sistema satelital SIASGE y del proyecto de instalar el telescopio italiano Flyeye en El Leoncito, San Juan. Se presentó además la publicación del INAF «Napoli. Seconda stella a destra».",
-    "it": "Per la VI Giornata Nazionale dello Spazio, il Consolato di Mar del Plata e l'Ambasciata hanno organizzato un incontro sulla cooperazione italo-argentina nello spazio, con Conrado Varotto e Josefina Pérès della CONAE. Si è parlato del sistema satellitare SIASGE e del progetto di installare il telescopio italiano Flyeye a El Leoncito, San Juan. Presentata anche la pubblicazione INAF «Napoli. Seconda stella a destra»."
-   }
-  },
-  {
-   "id": "saladillo-dante-alighieri-fin-de-curso-40-anos",
-   "topic": "cultura",
-   "source": "Ahora Saladillo",
-   "place": "Saladillo",
-   "country": "AR",
-   "area": "bonaerense",
-   "kind": "comunita",
-   "date": "2026-12-17",
-   "url": "https://ahorasaladillo-diariodigital.com.ar/italia-del-mio-cuore-la-dante-alighieri-celebro-acto-de-fin-de-curso-y-ya-se-prepara-para-vivir-sus-40-anos-en-saladillo/",
-   "title": {
-    "es": "Saladillo: la Dante Alighieri cerró el año y se prepara para sus 40 años",
-    "it": "Saladillo: la Dante Alighieri chiude l'anno e si prepara ai 40 anni"
-   },
-   "summary": {
-    "es": "La Asociación Dante Alighieri de Saladillo celebró el 11 de diciembre su acto de fin de curso, con entrega de diplomas, un desfile por épocas de la historia italiana y canciones del taller «Giocando con le Parole». La entidad, con unos 30 alumnos, cumplirá 40 años en marzo de 2027. Las inscripciones para el próximo ciclo abren entre fines de febrero y comienzos de marzo.",
-    "it": "L'Associazione Dante Alighieri di Saladillo ha celebrato l'11 dicembre la chiusura dei corsi, con consegna dei diplomi, una sfilata attraverso le epoche della storia italiana e canzoni del laboratorio «Giocando con le Parole». L'ente, con circa 30 studenti, compirà 40 anni a marzo 2027. Le iscrizioni al nuovo anno si aprono tra fine febbraio e inizio marzo."
-   }
-  },
-  {
-   "id": "san-jose-de-la-esquina-sociedad-italiana-fondos-senado-santa-fe",
-   "topic": "comunita",
-   "source": "Región 360",
-   "place": "San José de la Esquina",
+   "source": "Consulado General de Italia en Rosario",
+   "place": "Rosario",
    "country": "AR",
    "area": "centro",
-   "kind": "comunita",
+   "kind": "istituzionale",
    "date": "2026-12-17",
-   "url": "https://region360.com.ar/2026/12/17/rosconi-fortalece-el-trabajo-de-las-instituciones-de-san-jose-de-la-esquina/",
+   "url": "https://consrosario.esteri.it/es/news/dal_consolato/2026/12/percorsi-inversi-migrazione-identita-e-appartenenza/",
    "title": {
-    "es": "San José de la Esquina: la Sociedad Italiana Unión y Benevolenza recibe aportes del Senado santafesino",
-    "it": "San José de la Esquina: contributi del Senato di Santa Fe alla Società Italiana Unión y Benevolenza"
+    "es": "Rosario: la Familia Piamontesa propuso una charla sobre migración, identidad y pertenencia",
+    "it": "Rosario: la Famiglia Piemontese propone un incontro su migrazione, identità e appartenenza"
    },
    "summary": {
-    "es": "El senador provincial Eduardo Rosconi entregó fondos del Programa de Fortalecimiento Institucional de la Cámara de Senadores de Santa Fe a unas veinte entidades de San José de la Esquina, en un encuentro realizado en el Centro Tradicionalista Virgen de la Merced. Entre las instituciones beneficiadas figura la Sociedad Italiana Unión y Benevolenza, junto a bomberos, clubes y mutuales de la localidad.",
-    "it": "Il senatore provinciale Eduardo Rosconi ha consegnato fondi del Programma di Rafforzamento Istituzionale del Senato di Santa Fe a una ventina di enti di San José de la Esquina, in un incontro al Centro Tradicionalista Virgen de la Merced. Tra i beneficiari c'è la Società Italiana Unión y Benevolenza, insieme a vigili del fuoco volontari, club e mutue della località."
+    "es": "El Consulado en Rosario difundió «Recorridos inversos», un conversatorio organizado por la Asociación Familia Piamontesa de Rosario sobre los caminos entre Italia y Argentina, convocado para el jueves 17 en Laprida 1350, con entrada libre. Participaban Leonardo Arigone, Analía Lardone y Gastón Cuffia, con moderación de Julián D'Girolamo.",
+    "it": "Il Consolato di Rosario ha diffuso «Percorsi inversi», un incontro organizzato dall'Associazione Famiglia Piemontese di Rosario sui percorsi tra Italia e Argentina, in programma giovedì 17 in Laprida 1350, a ingresso libero. Intervenivano Leonardo Arigone, Analía Lardone e Gastón Cuffia, con la moderazione di Julián D'Girolamo."
    }
   },
   {
-   "id": "encuesta-quale-puglia-porti-con-te-diaspora-pugliese",
-   "topic": "societa",
+   "id": "centro-umbro-buenos-aires-balance-2026",
+   "topic": "comunita",
    "source": "Il Globo",
    "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "comunita",
+   "date": "2026-12-18",
+   "url": "https://ilglobo.com/news/centro-umbro-di-buenos-aires-e-un-2026-tra-cultura-formazione-e-turismo-156675/",
+   "title": {
+    "es": "El Centro Umbro de Buenos Aires hizo el balance de su año",
+    "it": "Il Centro Umbro di Buenos Aires traccia il bilancio dell'anno"
+   },
+   "summary": {
+    "es": "El secretario Marcelo Lucarini repasó el 2026 del Centro Umbro: cursos de italiano, que tendrán edición de verano en línea desde enero, y el programa «L'Ombelico del Mondo» en Radio Belgrano. La décima edición del viaje Binario Due llevó a 22 participantes a Sicilia y Umbría, donde se reunieron con la presidenta regional Stefania Proietti. La fiesta de fin de año reunió a más de cien personas.",
+    "it": "Il segretario Marcelo Lucarini ha ripercorso il 2026 del Centro Umbro: corsi di italiano, con un'edizione estiva online da gennaio, e il programma «L'Ombelico del Mondo» su Radio Belgrano. La decima edizione del viaggio Binario Due ha portato 22 partecipanti in Sicilia e in Umbria, dove hanno incontrato la presidente regionale Stefania Proietti. La festa di fine anno ha riunito oltre cento persone."
+   }
+  },
+  {
+   "id": "circolo-trentino-puerto-tirol-balance-2026",
+   "topic": "comunita",
+   "source": "Il Globo",
+   "place": "Puerto Tirol",
+   "country": "AR",
+   "area": "nea",
+   "kind": "comunita",
+   "date": "2026-12-17",
+   "url": "https://ilglobo.com/news/chaco-un-anno-di-attivita-per-il-circolo-trentino-de-puerto-tirol-156575/",
+   "title": {
+    "es": "Chaco: un año de actividad para el Circolo Trentino de Puerto Tirol",
+    "it": "Chaco, un anno di attività per il Circolo Trentino di Puerto Tirol"
+   },
+   "summary": {
+    "es": "El Circolo Trentino de Puerto Tirol, presidido por Darío Farías, dictó cursos de italiano y participó en los actos por los 138 años del nombre de la localidad. También estuvo en el VIII Encuentro de Trentinos en Corzuela y en los festejos de noviembre por los 150 años de la inmigración trentina en Argentina. Con la asociación Mauni organizó una velada solidaria.",
+    "it": "Il Circolo Trentino di Puerto Tirol, presieduto da Darío Farías, ha tenuto corsi di italiano e ha partecipato alle celebrazioni per i 138 anni del nome della località. Era presente anche all'VIII Incontro dei Trentini a Corzuela e ai festeggiamenti di novembre per i 150 anni dell'emigrazione trentina in Argentina. Con l'associazione Mauni ha organizzato una serata solidale."
+   }
+  },
+  {
+   "id": "ampra-mujeres-piemontesas-balance-2026",
+   "topic": "comunita",
+   "source": "Il Globo",
+   "place": "Santa Fe",
    "country": "AR",
    "area": "nacional",
    "kind": "comunita",
    "date": "2026-12-16",
-   "url": "https://ilglobo.com/news/quale-puglia-porti-con-te-un-sondaggio-per-conoscere-la-diaspora-regionale-oggi-156474/",
+   "url": "https://ilglobo.com/news/le-donne-piemontesi-di-ampra-unite-per-custodire-e-trasmettere-le-proprie-radici-156491/",
    "title": {
-    "es": "«Quale Puglia porti con te?»: una encuesta para conocer a la diáspora de Apulia",
-    "it": "«Quale Puglia porti con te?»: un sondaggio per conoscere la diaspora pugliese"
+    "es": "Ampra, las mujeres piamontesas que cuidan y transmiten sus raíces",
+    "it": "Ampra, le donne piemontesi che custodiscono e trasmettono le radici"
    },
    "summary": {
-    "es": "La asociación Raíz Italiana, de Guagnano (Lecce), lanzó una encuesta anónima dirigida a pugliesi en el exterior y a sus descendientes, sin importar residencia ni ciudadanía. Se responde en unos cinco minutos, está disponible también en español y cierra el 31 de diciembre de 2026. El proyecto, financiado por la Región Apulia, busca trazar un mapa participativo de la diáspora.",
-    "it": "L'associazione Raíz Italiana di Guagnano (Lecce) ha lanciato un sondaggio anonimo rivolto ai pugliesi all'estero e ai loro discendenti, indipendentemente da residenza e cittadinanza. Richiede circa cinque minuti, è disponibile anche in spagnolo e si chiude il 31 dicembre 2026. Il progetto, finanziato dalla Regione Puglia, punta a una mappa partecipata della diaspora."
+    "es": "La presidenta María Esther Giacosa repasó el año de Ampra, la asociación de mujeres piamontesas de la República Argentina, con sede en Santa Fe. En junio realizó en Brinkmann su 3.º Encuentro de Mujeres Piamontesas y en agosto participó en la fiesta del inmigrante piamontés de San Carlos Centro. La Región Piamonte aprobó un proyecto para reeditar sus revistas.",
+    "it": "La presidente María Esther Giacosa ha ripercorso l'anno di Ampra, l'associazione delle donne piemontesi della Repubblica Argentina, con sede a Santa Fe. A giugno ha tenuto a Brinkmann il 3° Incontro delle Donne Piemontesi e ad agosto ha partecipato alla festa dell'emigrante piemontese di San Carlos Centro. La Regione Piemonte ha approvato un progetto per ristampare le sue riviste."
    }
   },
   {
-   "id": "ciudadania-caso-picuso-suspendido-tribunal-ue-servaso",
-   "topic": "cittadinanza",
-   "source": "La Voce di Genova",
-   "place": "Luxemburgo",
+   "id": "boca-juniors-raices-muro-lucano-civico-delle-radici",
+   "topic": "cultura",
+   "source": "ANSA Latina",
+   "place": "Muro Lucano",
    "country": "IT",
    "area": "italia",
    "kind": "agenzia",
-   "date": "2026-12-17",
-   "url": "https://www.lavocedigenova.it/2026/12/17/leggi-notizia/argomenti/economia-2/articolo/cittadinanza-italiana-la-corte-ue-sospende-il-caso-picuso-cosa-cambia-per-gli-italo-discendenti.html",
+   "date": "2026-12-19",
+   "url": "https://www.ansalatina.com/americalatina/noticia/politica/2026/12/19/de-muro-lucano-a-buenos-aires-las-raices-italianas-de-boca-juniors_bcf3a8cc-4941-4cca-9144-9a57f1ea7274.html",
    "title": {
-    "es": "Ciudadanía: el Tribunal de la UE suspende el caso Picuso a la espera del caso Servaso",
-    "it": "Cittadinanza: la Corte UE sospende il caso Picuso in attesa del caso Servaso"
+    "es": "Muro Lucano recuerda las raíces italianas de Boca Juniors",
+    "it": "Muro Lucano ricorda le radici italiane del Boca Juniors"
    },
    "summary": {
-    "es": "El Tribunal de Justicia de la UE suspendió el caso Picuso (C-816/26), remitido por la Corte Constitucional italiana sobre la reforma de la ciudadanía por descendencia, hasta que concluya la fase escrita del caso Servaso (C-1083/26). Según el abogado Salvatore Aprigliano, citado en la nota, el Gobierno italiano podría modificar la ley antes de un fallo; por ahora no anunció un nuevo decreto.",
-    "it": "La Corte di giustizia UE ha sospeso il caso Picuso (C-816/26), rinviato dalla Corte costituzionale sulla riforma della cittadinanza per discendenza, fino alla chiusura della fase scritta del caso Servaso (C-1083/26). Secondo l'avvocato Salvatore Aprigliano, citato nell'articolo, il Governo potrebbe modificare la legge prima di una sentenza; per ora non ha annunciato un nuovo decreto."
-   }
-  },
-  {
-   "id": "porta-universidades-telematicas-examenes-presenciales-aire",
-   "topic": "italia",
-   "source": "Gente d'Italia",
-   "place": "Roma",
-   "country": "IT",
-   "area": "italia",
-   "kind": "comunita",
-   "date": "2026-12-17",
-   "url": "https://www.genteditalia.org/2026/12/17/universita-telematiche-porta-esami-in-presenza-serve-una-soluzione-per-gli-italiani-allestero/",
-   "title": {
-    "es": "Universidades a distancia: Porta pide una solución para los estudiantes inscriptos en el AIRE",
-    "it": "Università telematiche: Porta chiede una soluzione per gli studenti iscritti all'AIRE"
-   },
-   "summary": {
-    "es": "El diputado Fabio Porta presentó una interpelación al Ministerio de Universidad por la obligación de rendir exámenes presenciales en Italia para los estudiantes AIRE de universidades telemáticas. La prórroga para 2026/2027 solo alcanza a países del Plan Mattei o zonas de guerra. Porta pide extenderla a todos y permitir exámenes en embajadas, consulados, Institutos de Cultura y escuelas italianas.",
-    "it": "Il deputato Fabio Porta ha presentato un'interrogazione al Ministero dell'Università sull'obbligo di esami in presenza in Italia per gli studenti AIRE delle università telematiche. La proroga per il 2026/2027 vale solo per i Paesi del Piano Mattei o le zone di guerra. Porta chiede di estenderla a tutti e di consentire esami in ambasciate, consolati, Istituti di Cultura e scuole italiane."
+    "es": "El Museo Nacional de la Emigración Italiana (MEI) inauguró el 19 de diciembre en Muro Lucano, provincia de Potenza, el quinto y último «Civico delle Radici». Está dedicado a Francesco Paolo Farenga, emigrado a la Argentina y padre de Juan Antonio y Teodoro Esteban Farenga, dos de los cinco fundadores de Boca Juniors. Una versión en español del minidocumental se mostrará en el club.",
+    "it": "Il Museo Nazionale dell'Emigrazione Italiana (MEI) ha inaugurato il 19 dicembre a Muro Lucano, in provincia di Potenza, il quinto e ultimo «Civico delle Radici». È dedicato a Francesco Paolo Farenga, emigrato in Argentina e padre di Juan Antonio e Teodoro Esteban Farenga, due dei cinque fondatori del Boca Juniors. Una versione in spagnolo del minidocumentario sarà proiettata al club."
    }
   }
  ]
