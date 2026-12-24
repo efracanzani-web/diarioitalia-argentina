@@ -1,121 +1,140 @@
 {
- "edition": "2026-12-20",
- "updated": "2026-12-20T07:00:00-03:00",
+ "edition": "2026-12-24",
+ "updated": "2026-12-24T07:00:00-03:00",
  "sources_monitored": 126,
  "items": [
   {
-   "id": "comites-bahia-blanca-paglialunga-presidente",
+   "id": "comites-rosario-valli-presidenta",
    "topic": "politica",
    "lead": true,
-   "source": "Consulado General de Italia en Bahía Blanca",
-   "place": "Bahía Blanca",
-   "country": "AR",
-   "area": "bonaerense",
-   "kind": "istituzionale",
-   "date": "2026-12-18",
-   "url": "https://consbahiablanca.esteri.it/es/news/dal_consolato/2026/12/nuevos-consejeros-del-comite-de-los-italianos-en-el-exterior-com-it-es-de-bahia-blanca/",
-   "title": {
-    "es": "Juan Carlos Paglialunga, nuevo presidente del Comites de Bahía Blanca",
-    "it": "Juan Carlos Paglialunga nuovo presidente del Comites di Bahía Blanca"
-   },
-   "summary": {
-    "es": "En su primera reunión, el 18 de diciembre, los 12 consejeros del nuevo Comites de Bahía Blanca eligieron presidente a Juan Carlos Paglialunga, vicepresidenta a Marisa Pignatelli y secretario a Martin Ardohain. Leonardo Javier Conditi Viñes completa el Comité Ejecutivo. El cónsul general Nicola Bazzani felicitó a los nuevos integrantes del organismo.",
-    "it": "Nella prima riunione, il 18 dicembre, i 12 consiglieri del nuovo Comites di Bahía Blanca hanno eletto presidente Juan Carlos Paglialunga, vicepresidente Marisa Pignatelli e segretario Martin Ardohain. Leonardo Javier Conditi Viñes completa il Comitato esecutivo. Il console generale Nicola Bazzani si è congratulato con i nuovi componenti dell'organismo."
-   }
-  },
-  {
-   "id": "rosario-familia-piamontesa-recorridos-inversos-migracion",
-   "topic": "cultura",
-   "source": "Consulado General de Italia en Rosario",
+   "source": "Italia Chiama Italia",
    "place": "Rosario",
    "country": "AR",
    "area": "centro",
-   "kind": "istituzionale",
-   "date": "2026-12-17",
-   "url": "https://consrosario.esteri.it/es/news/dal_consolato/2026/12/percorsi-inversi-migrazione-identita-e-appartenenza/",
+   "kind": "agenzia",
+   "date": "2026-12-22",
+   "url": "https://www.italiachiamaitalia.it/argentina-rosario-insediato-il-nuovo-comites-maria-ester-valli-presidente-foto/",
    "title": {
-    "es": "Rosario: la Familia Piamontesa propuso una charla sobre migración, identidad y pertenencia",
-    "it": "Rosario: la Famiglia Piemontese propone un incontro su migrazione, identità e appartenenza"
+    "es": "María Ester Valli, nueva presidenta del Comites de Rosario",
+    "it": "María Ester Valli nuova presidente del Comites di Rosario"
    },
    "summary": {
-    "es": "El Consulado en Rosario difundió «Recorridos inversos», un conversatorio organizado por la Asociación Familia Piamontesa de Rosario sobre los caminos entre Italia y Argentina, convocado para el jueves 17 en Laprida 1350, con entrada libre. Participaban Leonardo Arigone, Analía Lardone y Gastón Cuffia, con moderación de Julián D'Girolamo.",
-    "it": "Il Consolato di Rosario ha diffuso «Percorsi inversi», un incontro organizzato dall'Associazione Famiglia Piemontese di Rosario sui percorsi tra Italia e Argentina, in programma giovedì 17 in Laprida 1350, a ingresso libero. Intervenivano Leonardo Arigone, Analía Lardone e Gastón Cuffia, con la moderazione di Julián D'Girolamo."
+    "es": "El nuevo Comites de Rosario se constituyó el viernes 18 de diciembre en el Consulado General, con el cónsul Filippo Romano y 17 de sus 18 consejeros. María Ester Valli fue elegida presidenta por unanimidad; Mariano Gazzola será secretario, Rosana C. Spera y José Antonio Palumbo vicepresidentes, y Gonzalo C. Sanfilippo tesorero. El consejo tiene 10 mujeres y 16 integrantes que debutan en el organismo.",
+    "it": "Il nuovo Comites di Rosario si è insediato venerdì 18 dicembre al Consolato generale, alla presenza del console Filippo Romano e di 17 dei 18 consiglieri. María Ester Valli è stata eletta presidente all'unanimità; Mariano Gazzola sarà segretario, Rosana C. Spera e José Antonio Palumbo vicepresidenti, Gonzalo C. Sanfilippo tesoriere. Il consiglio conta 10 donne e 16 componenti alla prima esperienza."
    }
   },
   {
-   "id": "centro-umbro-buenos-aires-balance-2026",
+   "id": "comites-lomas-de-zamora-orlando-presidenta",
+   "topic": "politica",
+   "source": "Agencia Consular de Italia en Lomas de Zamora",
+   "place": "Lomas de Zamora",
+   "country": "AR",
+   "area": "amba",
+   "kind": "istituzionale",
+   "date": "2026-12-18",
+   "url": "https://conslomasdezamora.esteri.it/es/news/dal_consolato/2026/12/insediato-il-nuovo-com-it-es-di-lomas-de-zamora/",
+   "title": {
+    "es": "Marcela Orlando preside el nuevo Comites de Lomas de Zamora",
+    "it": "Marcela Orlando alla guida del nuovo Comites di Lomas de Zamora"
+   },
+   "summary": {
+    "es": "El nuevo Comites de Lomas de Zamora quedó constituido el 17 de diciembre en la sede de la Agencia Consular, en Temperley. En la primera reunión, los 12 consejeros eligieron presidenta a Marcela Fabiana Orlando; Claudio Alberto Albani y Marcelo Elio Faccone serán vicepresidentes, Carina Mariela D'Amico secretaria y Antonio De Maio tesorero.",
+    "it": "Il nuovo Comites di Lomas de Zamora si è costituito il 17 dicembre nella sede dell'Agenzia consolare, a Temperley. Nella prima riunione i 12 consiglieri hanno eletto presidente Marcela Fabiana Orlando; Claudio Alberto Albani e Marcelo Elio Faccone saranno vicepresidenti, Carina Mariela D'Amico segretaria e Antonio De Maio tesoriere."
+   }
+  },
+  {
+   "id": "comites-la-plata-cunsolo-presidenta",
+   "topic": "politica",
+   "source": "AISE – Agenzia Internazionale Stampa Estero",
+   "place": "La Plata",
+   "country": "AR",
+   "area": "bonaerense",
+   "kind": "agenzia",
+   "date": "2026-12-22",
+   "url": "https://www.aise.it/comitescgie/la-plata-clara-antonieta-cunsolo-nuova-presidente-del-comites/241028/176",
+   "title": {
+    "es": "Clara Antonieta Cunsolo, nueva presidenta del Comites de La Plata",
+    "it": "Clara Antonieta Cunsolo nuova presidente del Comites di La Plata"
+   },
+   "summary": {
+    "es": "La agencia AISE informó que Clara Antonieta Cunsolo fue elegida presidenta del nuevo Comites de La Plata, renovado en las elecciones del 4 de diciembre. Con La Plata, Lomas de Zamora y Rosario avanza la constitución de los nuevos comités en las circunscripciones consulares del país.",
+    "it": "L'agenzia AISE ha reso noto che Clara Antonieta Cunsolo è stata eletta presidente del nuovo Comites di La Plata, rinnovato con le elezioni del 4 dicembre. Con La Plata, Lomas de Zamora e Rosario prosegue l'insediamento dei nuovi comitati nelle circoscrizioni consolari del paese."
+   }
+  },
+  {
+   "id": "lega-donne-italiane-buenos-aires-balance-2026",
    "topic": "comunita",
    "source": "Il Globo",
    "place": "Buenos Aires",
    "country": "AR",
    "area": "amba",
    "kind": "comunita",
-   "date": "2026-12-18",
-   "url": "https://ilglobo.com/news/centro-umbro-di-buenos-aires-e-un-2026-tra-cultura-formazione-e-turismo-156675/",
+   "date": "2026-12-23",
+   "url": "https://ilglobo.com/news/la-lega-delle-donne-italiane-di-buenos-aires-festeggia-un-2026-allinsegna-della-cultura-156786/",
    "title": {
-    "es": "El Centro Umbro de Buenos Aires hizo el balance de su año",
-    "it": "Il Centro Umbro di Buenos Aires traccia il bilancio dell'anno"
+    "es": "La Liga de Mujeres Italianas de Buenos Aires cerró un año dedicado a la cultura",
+    "it": "La Lega delle Donne Italiane di Buenos Aires chiude un anno dedicato alla cultura"
    },
    "summary": {
-    "es": "El secretario Marcelo Lucarini repasó el 2026 del Centro Umbro: cursos de italiano, que tendrán edición de verano en línea desde enero, y el programa «L'Ombelico del Mondo» en Radio Belgrano. La décima edición del viaje Binario Due llevó a 22 participantes a Sicilia y Umbría, donde se reunieron con la presidenta regional Stefania Proietti. La fiesta de fin de año reunió a más de cien personas.",
-    "it": "Il segretario Marcelo Lucarini ha ripercorso il 2026 del Centro Umbro: corsi di italiano, con un'edizione estiva online da gennaio, e il programma «L'Ombelico del Mondo» su Radio Belgrano. La decima edizione del viaggio Binario Due ha portato 22 partecipanti in Sicilia e in Umbria, dove hanno incontrato la presidente regionale Stefania Proietti. La festa di fine anno ha riunito oltre cento persone."
+    "es": "El grupo, coordinado por Irma Rizzuti, despidió el año en la Asociación Corigliano Calabro. En 2026 llevó a Mar del Plata sus charlas teatrales «Caffè Macchiato» sobre historia italiana, homenajeó a mujeres italianas de la historia argentina y gestionó una placa en el Instituto Roffo. Para 2027 prepara «Tango Tano», sobre las raíces italianas del tango.",
+    "it": "Il gruppo, coordinato da Irma Rizzuti, ha salutato l'anno nell'Associazione Corigliano Calabro. Nel 2026 ha portato a Mar del Plata i suoi incontri teatrali «Caffè Macchiato» sulla storia italiana, ha reso omaggio a donne italiane della storia argentina e ha promosso una targa all'Istituto Roffo. Per il 2027 prepara «Tango Tano», sulle radici italiane del tango."
    }
   },
   {
-   "id": "circolo-trentino-puerto-tirol-balance-2026",
-   "topic": "comunita",
-   "source": "Il Globo",
-   "place": "Puerto Tirol",
-   "country": "AR",
-   "area": "nea",
-   "kind": "comunita",
-   "date": "2026-12-17",
-   "url": "https://ilglobo.com/news/chaco-un-anno-di-attivita-per-il-circolo-trentino-de-puerto-tirol-156575/",
-   "title": {
-    "es": "Chaco: un año de actividad para el Circolo Trentino de Puerto Tirol",
-    "it": "Chaco, un anno di attività per il Circolo Trentino di Puerto Tirol"
-   },
-   "summary": {
-    "es": "El Circolo Trentino de Puerto Tirol, presidido por Darío Farías, dictó cursos de italiano y participó en los actos por los 138 años del nombre de la localidad. También estuvo en el VIII Encuentro de Trentinos en Corzuela y en los festejos de noviembre por los 150 años de la inmigración trentina en Argentina. Con la asociación Mauni organizó una velada solidaria.",
-    "it": "Il Circolo Trentino di Puerto Tirol, presieduto da Darío Farías, ha tenuto corsi di italiano e ha partecipato alle celebrazioni per i 138 anni del nome della località. Era presente anche all'VIII Incontro dei Trentini a Corzuela e ai festeggiamenti di novembre per i 150 anni dell'emigrazione trentina in Argentina. Con l'associazione Mauni ha organizzato una serata solidale."
-   }
-  },
-  {
-   "id": "ampra-mujeres-piemontesas-balance-2026",
-   "topic": "comunita",
-   "source": "Il Globo",
-   "place": "Santa Fe",
+   "id": "premio-campiello-giovani-2027-convocatoria",
+   "topic": "cultura",
+   "source": "Istituto Italiano di Cultura de Buenos Aires",
+   "place": "Buenos Aires",
    "country": "AR",
    "area": "nacional",
-   "kind": "comunita",
-   "date": "2026-12-16",
-   "url": "https://ilglobo.com/news/le-donne-piemontesi-di-ampra-unite-per-custodire-e-trasmettere-le-proprie-radici-156491/",
+   "kind": "istituzionale",
+   "date": "2026-12-21",
+   "url": "https://iicbuenosaires.esteri.it/es/news/dall_istituto/2026/12/premio-campiello-giovani-32-a-edicion-fecha-limite-15-de-enero-de-2027/",
    "title": {
-    "es": "Ampra, las mujeres piamontesas que cuidan y transmiten sus raíces",
-    "it": "Ampra, le donne piemontesi che custodiscono e trasmettono le radici"
+    "es": "Premio Campiello Giovani: jóvenes de 15 a 21 años pueden participar hasta el 15 de enero",
+    "it": "Premio Campiello Giovani: i giovani dai 15 ai 21 anni possono partecipare fino al 15 gennaio"
    },
    "summary": {
-    "es": "La presidenta María Esther Giacosa repasó el año de Ampra, la asociación de mujeres piamontesas de la República Argentina, con sede en Santa Fe. En junio realizó en Brinkmann su 3.º Encuentro de Mujeres Piamontesas y en agosto participó en la fiesta del inmigrante piamontés de San Carlos Centro. La Región Piamonte aprobó un proyecto para reeditar sus revistas.",
-    "it": "La presidente María Esther Giacosa ha ripercorso l'anno di Ampra, l'associazione delle donne piemontesi della Repubblica Argentina, con sede a Santa Fe. A giugno ha tenuto a Brinkmann il 3° Incontro delle Donne Piemontesi e ad agosto ha partecipato alla festa dell'emigrante piemontese di San Carlos Centro. La Regione Piemonte ha approvato un progetto per ristampare le sue riviste."
+    "es": "Está abierta la 32.ª edición del concurso de cuentos en italiano, de tema libre, impulsado por la Cancillería italiana y la Fundación Il Campiello y abierto también a residentes en el exterior. Los textos, de 22.000 a 44.000 caracteres, se envían en línea en premiocampiello.org hasta el 15 de enero de 2027. El ganador obtiene una estadía de estudio de dos semanas en Europa.",
+    "it": "È aperta la 32ª edizione del concorso di racconti in italiano a tema libero, promosso dalla Farnesina e dalla Fondazione Il Campiello e aperto anche ai residenti all'estero. I testi, da 22.000 a 44.000 caratteri, si inviano online su premiocampiello.org entro il 15 gennaio 2027. Il vincitore riceve un soggiorno di studio di due settimane in Europa."
    }
   },
   {
-   "id": "boca-juniors-raices-muro-lucano-civico-delle-radici",
+   "id": "iic-buenos-aires-horario-verano",
    "topic": "cultura",
-   "source": "ANSA Latina",
-   "place": "Muro Lucano",
-   "country": "IT",
-   "area": "italia",
-   "kind": "agenzia",
-   "date": "2026-12-19",
-   "url": "https://www.ansalatina.com/americalatina/noticia/politica/2026/12/19/de-muro-lucano-a-buenos-aires-las-raices-italianas-de-boca-juniors_bcf3a8cc-4941-4cca-9144-9a57f1ea7274.html",
+   "source": "Istituto Italiano di Cultura de Buenos Aires",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "istituzionale",
+   "date": "2026-12-22",
+   "url": "https://iicbuenosaires.esteri.it/es/news/dall_istituto/2026/12/horario-de-verano-de-la-biblioteca-benedetto-croce/",
    "title": {
-    "es": "Muro Lucano recuerda las raíces italianas de Boca Juniors",
-    "it": "Muro Lucano ricorda le radici italiane del Boca Juniors"
+    "es": "Istituto Italiano di Cultura: horarios de verano de la biblioteca y los cursos",
+    "it": "Istituto Italiano di Cultura: orari estivi di biblioteca e corsi"
    },
    "summary": {
-    "es": "El Museo Nacional de la Emigración Italiana (MEI) inauguró el 19 de diciembre en Muro Lucano, provincia de Potenza, el quinto y último «Civico delle Radici». Está dedicado a Francesco Paolo Farenga, emigrado a la Argentina y padre de Juan Antonio y Teodoro Esteban Farenga, dos de los cinco fundadores de Boca Juniors. Una versión en español del minidocumental se mostrará en el club.",
-    "it": "Il Museo Nazionale dell'Emigrazione Italiana (MEI) ha inaugurato il 19 dicembre a Muro Lucano, in provincia di Potenza, il quinto e ultimo «Civico delle Radici». È dedicato a Francesco Paolo Farenga, emigrato in Argentina e padre di Juan Antonio e Teodoro Esteban Farenga, due dei cinque fondatori del Boca Juniors. Una versione in spagnolo del minidocumentario sarà proiettata al club."
+    "es": "La biblioteca «Benedetto Croce» del Instituto Italiano de Cultura de Buenos Aires atiende del 22 al 30 de diciembre, de lunes a jueves de 14 a 16.30, solo para préstamos y devoluciones; del 4 al 22 de enero abrirá de lunes a jueves de 10 a 13.30. La secretaría de los cursos de italiano permanece cerrada del 23 de diciembre al 13 de enero inclusive.",
+    "it": "La biblioteca «Benedetto Croce» dell'Istituto Italiano di Cultura di Buenos Aires è aperta dal 22 al 30 dicembre, dal lunedì al giovedì dalle 14 alle 16.30, solo per prestiti e restituzioni; dal 4 al 22 gennaio aprirà dal lunedì al giovedì dalle 10 alle 13.30. La segreteria dei corsi di italiano resta chiusa dal 23 dicembre al 13 gennaio compreso."
+   }
+  },
+  {
+   "id": "inps-contact-center-multicanal",
+   "topic": "cittadinanza",
+   "source": "Agencia Consular de Italia en Lomas de Zamora",
+   "place": "Lomas de Zamora",
+   "country": "AR",
+   "area": "nacional",
+   "kind": "istituzionale",
+   "date": "2026-12-21",
+   "url": "https://conslomasdezamora.esteri.it/es/news/dal_consolato/2026/12/portale-inps-contact-center-multicanale-inps/",
+   "title": {
+    "es": "Jubilaciones italianas: el INPS habilita un centro de atención multicanal",
+    "it": "Pensioni italiane: l'INPS attiva un Contact Center multicanale"
+   },
+   "summary": {
+    "es": "El INPS, el instituto de previsión social italiano, creó un centro de atención multicanal para informar y asistir sobre jubilaciones y prestaciones, con información y servicios en línea en ocho idiomas, entre ellos el español. La Agencia Consular de Lomas de Zamora advierte que el fax 800 803 164 ya no funciona y no debe usarse para enviar documentos al INPS.",
+    "it": "L'INPS ha creato un Contact Center multicanale per informazioni e assistenza su pensioni e prestazioni, con informazioni e servizi online in otto lingue, tra cui lo spagnolo. L'Agenzia consolare di Lomas de Zamora avverte che il fax 800 803 164 non è più attivo e non va usato per inviare documenti all'INPS."
    }
   }
  ]
