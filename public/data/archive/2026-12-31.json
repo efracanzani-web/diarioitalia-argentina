@@ -1,0 +1,141 @@
+{
+ "edition": "2026-12-31",
+ "updated": "2026-12-31T07:00:00-03:00",
+ "sources_monitored": 126,
+ "items": [
+  {
+   "id": "acli-neuquen-asistencia-enero",
+   "topic": "cittadinanza",
+   "lead": true,
+   "source": "Gente d'Italia",
+   "place": "Neuquén",
+   "country": "AR",
+   "area": "patagonia",
+   "kind": "comunita",
+   "date": "2026-12-30",
+   "url": "https://www.genteditalia.org/2026/12/30/patagonia-il-patronato-acli-argentina-avvia-un-servizio-di-assistenza-a-neuquen/",
+   "title": {
+    "es": "El Patronato ACLI abre en enero un servicio de asistencia en Neuquén",
+    "it": "Il Patronato ACLI apre a gennaio un servizio di assistenza a Neuquén"
+   },
+   "summary": {
+    "es": "Desde enero de 2027 el Patronato ACLI Argentina atenderá en la ciudad de Neuquén a italianos y descendientes, por iniciativa del Circolo Sardo Domus Sardinia y con un convenio con el gobierno provincial. Las primeras jornadas serán el 7 y 8 de enero, de 9 a 16, en Valdivia 737, solo con turno previo. Ofrecerá orientación sobre jubilaciones italianas y argentinas, INPS, AIRE, ciudadanía, apostillas y traducciones.",
+    "it": "Da gennaio 2027 il Patronato ACLI Argentina riceverà a Neuquén italiani e discendenti, su iniziativa del Circolo Sardo Domus Sardinia e con un accordo con il governo provinciale. Le prime giornate saranno il 7 e l'8 gennaio, dalle 9 alle 16, in Valdivia 737, solo su appuntamento. Offrirà assistenza su pensioni italiane e argentine, INPS, AIRE, cittadinanza, apostille e traduzioni."
+   }
+  },
+  {
+   "id": "necochea-emilia-romagna-2027",
+   "topic": "comunita",
+   "source": "Il Globo",
+   "place": "Necochea",
+   "country": "AR",
+   "area": "bonaerense",
+   "kind": "agenzia",
+   "date": "2026-12-30",
+   "url": "https://ilglobo.com/news/necochea-emiliano-romagnoli-verso-il-2027-tra-tradizioni-consolidate-e-nuovi-progetti-156988/",
+   "title": {
+    "es": "Necochea: el Centro Emilia-Romagna retoma sus actividades el 7 de enero con la Fiesta del Tricolor",
+    "it": "Necochea: il Centro Emilia-Romagna riparte il 7 gennaio con la Festa del Tricolore"
+   },
+   "summary": {
+    "es": "Olga Cavalca, presidenta del Centro regional Emilia-Romagna de Necochea, hizo el balance de 2026: la asociación cumplió su programa y cerró el año con una cena el 4 de diciembre y una donación de alimentos a Cáritas. Las actividades vuelven el 7 de enero con la Fiesta del Tricolor, y el 11 de febrero el centro cumplirá 27 años. El plan 2027-28 se presentará en marzo a la Consulta regional.",
+    "it": "Olga Cavalca, presidente del Centro regionale Emilia-Romagna di Necochea, ha tracciato il bilancio del 2026: l'associazione ha rispettato il programma e ha chiuso l'anno con una cena il 4 dicembre e una donazione di alimenti alla Caritas. Le attività riprendono il 7 gennaio con la Festa del Tricolore e l'11 febbraio il centro compirà 27 anni. Il piano 2027-28 sarà presentato a marzo alla Consulta regionale."
+   }
+  },
+  {
+   "id": "la-plata-circulo-calabres-2027",
+   "topic": "comunita",
+   "source": "Il Globo",
+   "place": "La Plata",
+   "country": "AR",
+   "area": "bonaerense",
+   "kind": "agenzia",
+   "date": "2026-12-30",
+   "url": "https://ilglobo.com/news/la-plata-il-circulo-calabres-tra-i-sapori-della-memoria-e-limpegno-dei-giovani-156948/",
+   "title": {
+    "es": "La Plata: el Círculo Calabrés suma jóvenes y prepara nuevas propuestas para 2027",
+    "it": "La Plata: il Círculo Calabrés coinvolge i giovani e prepara nuove proposte per il 2027"
+   },
+   "summary": {
+    "es": "Los almuerzos mensuales del Círculo Calabrés de La Plata reúnen a más de cien personas y sostienen el mantenimiento de la sede, contó su secretaria Giuliana Burlando. En 2027 la asociación prevé encuentros informales de conversación en italiano y en dialecto y ampliar su biblioteca con libros y discos donados. Un grupo de jóvenes maneja sus redes y participa del grupo juvenil de Failap.",
+    "it": "I pranzi mensili del Círculo Calabrés di La Plata riuniscono più di cento persone e sostengono la manutenzione della sede, ha raccontato la segretaria Giuliana Burlando. Nel 2027 l'associazione prevede incontri informali di conversazione in italiano e in dialetto e l'ampliamento della biblioteca con libri e dischi donati. Un gruppo di giovani gestisce i social e partecipa al gruppo giovani della Failap."
+   }
+  },
+  {
+   "id": "santegidio-almuerzos-navidad-2026",
+   "topic": "comunita",
+   "source": "Il Globo",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "agenzia",
+   "date": "2026-12-30",
+   "url": "https://ilglobo.com/news/aggiungi-un-posto-a-tavola-santegidio-accoglie-2000-persone-nei-pranzi-natalizi-156968/",
+   "title": {
+    "es": "Sant'Egidio sirvió almuerzos de Navidad a unas 2.000 personas con cocineros italianos",
+    "it": "Sant'Egidio ha offerto il pranzo di Natale a circa 2.000 persone con cuochi italiani"
+   },
+   "summary": {
+    "es": "La Comunidad de Sant'Egidio, presente en Argentina desde 1987, organizó seis almuerzos navideños para personas vulnerables en la ciudad de Buenos Aires y el conurbano, con unas 2.000 personas. Los cocineros de Baci (Buenos Aires Cocineros Italianos) ayudaron a preparar un menú de pastas, con lasañas y pasticcio. Hubo mesas en San Telmo, Barracas, La Boca, San Isidro, Villa Martelli y Moreno, entre otros lugares.",
+    "it": "La Comunità di Sant'Egidio, presente in Argentina dal 1987, ha organizzato sei pranzi di Natale per persone fragili a Buenos Aires e nell'area metropolitana, con circa 2.000 ospiti. I cuochi di Baci (Buenos Aires Cocineros Italianos) hanno aiutato a preparare un menù a base di pasta, con lasagne e pasticcio. Le tavole sono state allestite a San Telmo, Barracas, La Boca, San Isidro, Villa Martelli e Moreno, tra gli altri."
+   }
+  },
+  {
+   "id": "ossolana-congreso-piamontes-2027",
+   "topic": "comunita",
+   "source": "Il Globo",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "agenzia",
+   "date": "2026-12-24",
+   "url": "https://ilglobo.com/news/ossolana-il-piemonte-fa-comunita-e-prepara-il-congresso-latinoamericano-156864/",
+   "title": {
+    "es": "La Asociación Ossolana organizará en abril el Congreso Latinoamericano de los Piamonteses",
+    "it": "L'Associazione Ossolana organizzerà ad aprile il Congresso latinoamericano dei piemontesi"
+   },
+   "summary": {
+    "es": "La Asociación Ossolana de Buenos Aires, con sede en Villa Crespo, cerró un 2026 con siete bagna cauda, una banda juvenil y su primera velada de canto. Su presidente, Aldo Caretti, contó que en el congreso de FAPA en Mar del Plata la entidad fue elegida para organizar el próximo Congreso Latinoamericano de los Piamonteses, previsto en Buenos Aires del 2 al 4 de abril de 2027.",
+    "it": "L'Associazione Ossolana di Buenos Aires, con sede a Villa Crespo, ha chiuso un 2026 con sette bagna cauda, una banda giovanile e la prima serata di canto. Il presidente Aldo Caretti ha raccontato che al congresso FAPA di Mar del Plata l'ente è stato scelto per organizzare il prossimo Congresso latinoamericano dei piemontesi, previsto a Buenos Aires dal 2 al 4 aprile 2027."
+   }
+  },
+  {
+   "id": "costo-de-vida-buenos-aires-italianos",
+   "topic": "societa",
+   "source": "Gaucho News",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "agenzia",
+   "date": "2026-12-28",
+   "url": "https://www.gauchonews.it/societa-argentina/argentina-e-ancora-conveniente-per-gli-italiani-prezzi-vivere-mangiare/",
+   "title": {
+    "es": "¿Sigue siendo barata la Argentina para los italianos? Los precios de Buenos Aires en euros",
+    "it": "L'Argentina è ancora conveniente per gli italiani? I prezzi di Buenos Aires in euro"
+   },
+   "summary": {
+    "es": "Gaucho News comparó el costo de vida en Buenos Aires con el de Italia a fines de 2026 y concluye que la diferencia se achicó. Con el euro a 1.705 pesos en el Banco Nación, un monoambiente de 40 m² se alquila por unos 466 euros al mes, el kilo de asado cuesta cerca de 10,8 euros y el pasaje de subte, 1,15 euros.",
+    "it": "Gaucho News ha confrontato il costo della vita a Buenos Aires con quello italiano a fine 2026, concludendo che il divario si è ridotto. Con l'euro a 1.705 pesos al Banco Nación, un monolocale di 40 m² si affitta per circa 466 euro al mese, un chilo di carne per l'asado costa circa 10,8 euro e il biglietto della metropolitana 1,15 euro."
+   }
+  },
+  {
+   "id": "malatto-juicio-roma-abril-2027",
+   "topic": "italia",
+   "source": "Il Globo",
+   "place": "Roma",
+   "country": "IT",
+   "area": "italia",
+   "kind": "agenzia",
+   "date": "2026-12-29",
+   "url": "https://ilglobo.com/news/desaparecidos-carlos-malatto-rinviato-a-giudizio-la-lunga-battaglia-contro-limpunita-156935/",
+   "title": {
+    "es": "Desaparecidos: Carlos Malatto irá a juicio en Roma en abril de 2027",
+    "it": "Desaparecidos: Carlos Malatto a processo a Roma ad aprile 2027"
+   },
+   "summary": {
+    "es": "Un juez de Roma envió a juicio a Carlos Luis Malatto, ex teniente coronel del Ejército argentino con ciudadanía italiana que vive en Sicilia, por ocho homicidios agravados cometidos en San Juan en 1976 y 1977. El juicio comenzará el 15 de abril de 2027 ante la Corte de Assise. El Estado italiano es parte civil; el caso fue impulsado por la asociación 24marzo y por familiares de las víctimas.",
+    "it": "Un giudice di Roma ha rinviato a giudizio Carlos Luis Malatto, ex tenente colonnello dell'Esercito argentino con cittadinanza italiana che vive in Sicilia, per otto omicidi aggravati commessi a San Juan nel 1976 e 1977. Il processo inizierà il 15 aprile 2027 davanti alla Corte d'Assise. Lo Stato italiano è parte civile; il caso è stato promosso dall'associazione 24marzo e dai familiari delle vittime."
+   }
+  }
+ ]
+}

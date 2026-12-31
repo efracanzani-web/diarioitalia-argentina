@@ -1,140 +1,140 @@
 {
- "edition": "2026-12-24",
- "updated": "2026-12-24T07:00:00-03:00",
+ "edition": "2026-12-31",
+ "updated": "2026-12-31T07:00:00-03:00",
  "sources_monitored": 126,
  "items": [
   {
-   "id": "comites-rosario-valli-presidenta",
-   "topic": "politica",
+   "id": "acli-neuquen-asistencia-enero",
+   "topic": "cittadinanza",
    "lead": true,
-   "source": "Italia Chiama Italia",
-   "place": "Rosario",
+   "source": "Gente d'Italia",
+   "place": "Neuquén",
    "country": "AR",
-   "area": "centro",
+   "area": "patagonia",
+   "kind": "comunita",
+   "date": "2026-12-30",
+   "url": "https://www.genteditalia.org/2026/12/30/patagonia-il-patronato-acli-argentina-avvia-un-servizio-di-assistenza-a-neuquen/",
+   "title": {
+    "es": "El Patronato ACLI abre en enero un servicio de asistencia en Neuquén",
+    "it": "Il Patronato ACLI apre a gennaio un servizio di assistenza a Neuquén"
+   },
+   "summary": {
+    "es": "Desde enero de 2027 el Patronato ACLI Argentina atenderá en la ciudad de Neuquén a italianos y descendientes, por iniciativa del Circolo Sardo Domus Sardinia y con un convenio con el gobierno provincial. Las primeras jornadas serán el 7 y 8 de enero, de 9 a 16, en Valdivia 737, solo con turno previo. Ofrecerá orientación sobre jubilaciones italianas y argentinas, INPS, AIRE, ciudadanía, apostillas y traducciones.",
+    "it": "Da gennaio 2027 il Patronato ACLI Argentina riceverà a Neuquén italiani e discendenti, su iniziativa del Circolo Sardo Domus Sardinia e con un accordo con il governo provinciale. Le prime giornate saranno il 7 e l'8 gennaio, dalle 9 alle 16, in Valdivia 737, solo su appuntamento. Offrirà assistenza su pensioni italiane e argentine, INPS, AIRE, cittadinanza, apostille e traduzioni."
+   }
+  },
+  {
+   "id": "necochea-emilia-romagna-2027",
+   "topic": "comunita",
+   "source": "Il Globo",
+   "place": "Necochea",
+   "country": "AR",
+   "area": "bonaerense",
    "kind": "agenzia",
-   "date": "2026-12-22",
-   "url": "https://www.italiachiamaitalia.it/argentina-rosario-insediato-il-nuovo-comites-maria-ester-valli-presidente-foto/",
+   "date": "2026-12-30",
+   "url": "https://ilglobo.com/news/necochea-emiliano-romagnoli-verso-il-2027-tra-tradizioni-consolidate-e-nuovi-progetti-156988/",
    "title": {
-    "es": "María Ester Valli, nueva presidenta del Comites de Rosario",
-    "it": "María Ester Valli nuova presidente del Comites di Rosario"
+    "es": "Necochea: el Centro Emilia-Romagna retoma sus actividades el 7 de enero con la Fiesta del Tricolor",
+    "it": "Necochea: il Centro Emilia-Romagna riparte il 7 gennaio con la Festa del Tricolore"
    },
    "summary": {
-    "es": "El nuevo Comites de Rosario se constituyó el viernes 18 de diciembre en el Consulado General, con el cónsul Filippo Romano y 17 de sus 18 consejeros. María Ester Valli fue elegida presidenta por unanimidad; Mariano Gazzola será secretario, Rosana C. Spera y José Antonio Palumbo vicepresidentes, y Gonzalo C. Sanfilippo tesorero. El consejo tiene 10 mujeres y 16 integrantes que debutan en el organismo.",
-    "it": "Il nuovo Comites di Rosario si è insediato venerdì 18 dicembre al Consolato generale, alla presenza del console Filippo Romano e di 17 dei 18 consiglieri. María Ester Valli è stata eletta presidente all'unanimità; Mariano Gazzola sarà segretario, Rosana C. Spera e José Antonio Palumbo vicepresidenti, Gonzalo C. Sanfilippo tesoriere. Il consiglio conta 10 donne e 16 componenti alla prima esperienza."
+    "es": "Olga Cavalca, presidenta del Centro regional Emilia-Romagna de Necochea, hizo el balance de 2026: la asociación cumplió su programa y cerró el año con una cena el 4 de diciembre y una donación de alimentos a Cáritas. Las actividades vuelven el 7 de enero con la Fiesta del Tricolor, y el 11 de febrero el centro cumplirá 27 años. El plan 2027-28 se presentará en marzo a la Consulta regional.",
+    "it": "Olga Cavalca, presidente del Centro regionale Emilia-Romagna di Necochea, ha tracciato il bilancio del 2026: l'associazione ha rispettato il programma e ha chiuso l'anno con una cena il 4 dicembre e una donazione di alimenti alla Caritas. Le attività riprendono il 7 gennaio con la Festa del Tricolore e l'11 febbraio il centro compirà 27 anni. Il piano 2027-28 sarà presentato a marzo alla Consulta regionale."
    }
   },
   {
-   "id": "comites-lomas-de-zamora-orlando-presidenta",
-   "topic": "politica",
-   "source": "Agencia Consular de Italia en Lomas de Zamora",
-   "place": "Lomas de Zamora",
-   "country": "AR",
-   "area": "amba",
-   "kind": "istituzionale",
-   "date": "2026-12-18",
-   "url": "https://conslomasdezamora.esteri.it/es/news/dal_consolato/2026/12/insediato-il-nuovo-com-it-es-di-lomas-de-zamora/",
-   "title": {
-    "es": "Marcela Orlando preside el nuevo Comites de Lomas de Zamora",
-    "it": "Marcela Orlando alla guida del nuovo Comites di Lomas de Zamora"
-   },
-   "summary": {
-    "es": "El nuevo Comites de Lomas de Zamora quedó constituido el 17 de diciembre en la sede de la Agencia Consular, en Temperley. En la primera reunión, los 12 consejeros eligieron presidenta a Marcela Fabiana Orlando; Claudio Alberto Albani y Marcelo Elio Faccone serán vicepresidentes, Carina Mariela D'Amico secretaria y Antonio De Maio tesorero.",
-    "it": "Il nuovo Comites di Lomas de Zamora si è costituito il 17 dicembre nella sede dell'Agenzia consolare, a Temperley. Nella prima riunione i 12 consiglieri hanno eletto presidente Marcela Fabiana Orlando; Claudio Alberto Albani e Marcelo Elio Faccone saranno vicepresidenti, Carina Mariela D'Amico segretaria e Antonio De Maio tesoriere."
-   }
-  },
-  {
-   "id": "comites-la-plata-cunsolo-presidenta",
-   "topic": "politica",
-   "source": "AISE – Agenzia Internazionale Stampa Estero",
+   "id": "la-plata-circulo-calabres-2027",
+   "topic": "comunita",
+   "source": "Il Globo",
    "place": "La Plata",
    "country": "AR",
    "area": "bonaerense",
    "kind": "agenzia",
-   "date": "2026-12-22",
-   "url": "https://www.aise.it/comitescgie/la-plata-clara-antonieta-cunsolo-nuova-presidente-del-comites/241028/176",
+   "date": "2026-12-30",
+   "url": "https://ilglobo.com/news/la-plata-il-circulo-calabres-tra-i-sapori-della-memoria-e-limpegno-dei-giovani-156948/",
    "title": {
-    "es": "Clara Antonieta Cunsolo, nueva presidenta del Comites de La Plata",
-    "it": "Clara Antonieta Cunsolo nuova presidente del Comites di La Plata"
+    "es": "La Plata: el Círculo Calabrés suma jóvenes y prepara nuevas propuestas para 2027",
+    "it": "La Plata: il Círculo Calabrés coinvolge i giovani e prepara nuove proposte per il 2027"
    },
    "summary": {
-    "es": "La agencia AISE informó que Clara Antonieta Cunsolo fue elegida presidenta del nuevo Comites de La Plata, renovado en las elecciones del 4 de diciembre. Con La Plata, Lomas de Zamora y Rosario avanza la constitución de los nuevos comités en las circunscripciones consulares del país.",
-    "it": "L'agenzia AISE ha reso noto che Clara Antonieta Cunsolo è stata eletta presidente del nuovo Comites di La Plata, rinnovato con le elezioni del 4 dicembre. Con La Plata, Lomas de Zamora e Rosario prosegue l'insediamento dei nuovi comitati nelle circoscrizioni consolari del paese."
+    "es": "Los almuerzos mensuales del Círculo Calabrés de La Plata reúnen a más de cien personas y sostienen el mantenimiento de la sede, contó su secretaria Giuliana Burlando. En 2027 la asociación prevé encuentros informales de conversación en italiano y en dialecto y ampliar su biblioteca con libros y discos donados. Un grupo de jóvenes maneja sus redes y participa del grupo juvenil de Failap.",
+    "it": "I pranzi mensili del Círculo Calabrés di La Plata riuniscono più di cento persone e sostengono la manutenzione della sede, ha raccontato la segretaria Giuliana Burlando. Nel 2027 l'associazione prevede incontri informali di conversazione in italiano e in dialetto e l'ampliamento della biblioteca con libri e dischi donati. Un gruppo di giovani gestisce i social e partecipa al gruppo giovani della Failap."
    }
   },
   {
-   "id": "lega-donne-italiane-buenos-aires-balance-2026",
+   "id": "santegidio-almuerzos-navidad-2026",
    "topic": "comunita",
    "source": "Il Globo",
    "place": "Buenos Aires",
    "country": "AR",
    "area": "amba",
-   "kind": "comunita",
-   "date": "2026-12-23",
-   "url": "https://ilglobo.com/news/la-lega-delle-donne-italiane-di-buenos-aires-festeggia-un-2026-allinsegna-della-cultura-156786/",
+   "kind": "agenzia",
+   "date": "2026-12-30",
+   "url": "https://ilglobo.com/news/aggiungi-un-posto-a-tavola-santegidio-accoglie-2000-persone-nei-pranzi-natalizi-156968/",
    "title": {
-    "es": "La Liga de Mujeres Italianas de Buenos Aires cerró un año dedicado a la cultura",
-    "it": "La Lega delle Donne Italiane di Buenos Aires chiude un anno dedicato alla cultura"
+    "es": "Sant'Egidio sirvió almuerzos de Navidad a unas 2.000 personas con cocineros italianos",
+    "it": "Sant'Egidio ha offerto il pranzo di Natale a circa 2.000 persone con cuochi italiani"
    },
    "summary": {
-    "es": "El grupo, coordinado por Irma Rizzuti, despidió el año en la Asociación Corigliano Calabro. En 2026 llevó a Mar del Plata sus charlas teatrales «Caffè Macchiato» sobre historia italiana, homenajeó a mujeres italianas de la historia argentina y gestionó una placa en el Instituto Roffo. Para 2027 prepara «Tango Tano», sobre las raíces italianas del tango.",
-    "it": "Il gruppo, coordinato da Irma Rizzuti, ha salutato l'anno nell'Associazione Corigliano Calabro. Nel 2026 ha portato a Mar del Plata i suoi incontri teatrali «Caffè Macchiato» sulla storia italiana, ha reso omaggio a donne italiane della storia argentina e ha promosso una targa all'Istituto Roffo. Per il 2027 prepara «Tango Tano», sulle radici italiane del tango."
+    "es": "La Comunidad de Sant'Egidio, presente en Argentina desde 1987, organizó seis almuerzos navideños para personas vulnerables en la ciudad de Buenos Aires y el conurbano, con unas 2.000 personas. Los cocineros de Baci (Buenos Aires Cocineros Italianos) ayudaron a preparar un menú de pastas, con lasañas y pasticcio. Hubo mesas en San Telmo, Barracas, La Boca, San Isidro, Villa Martelli y Moreno, entre otros lugares.",
+    "it": "La Comunità di Sant'Egidio, presente in Argentina dal 1987, ha organizzato sei pranzi di Natale per persone fragili a Buenos Aires e nell'area metropolitana, con circa 2.000 ospiti. I cuochi di Baci (Buenos Aires Cocineros Italianos) hanno aiutato a preparare un menù a base di pasta, con lasagne e pasticcio. Le tavole sono state allestite a San Telmo, Barracas, La Boca, San Isidro, Villa Martelli e Moreno, tra gli altri."
    }
   },
   {
-   "id": "premio-campiello-giovani-2027-convocatoria",
-   "topic": "cultura",
-   "source": "Istituto Italiano di Cultura de Buenos Aires",
-   "place": "Buenos Aires",
-   "country": "AR",
-   "area": "nacional",
-   "kind": "istituzionale",
-   "date": "2026-12-21",
-   "url": "https://iicbuenosaires.esteri.it/es/news/dall_istituto/2026/12/premio-campiello-giovani-32-a-edicion-fecha-limite-15-de-enero-de-2027/",
-   "title": {
-    "es": "Premio Campiello Giovani: jóvenes de 15 a 21 años pueden participar hasta el 15 de enero",
-    "it": "Premio Campiello Giovani: i giovani dai 15 ai 21 anni possono partecipare fino al 15 gennaio"
-   },
-   "summary": {
-    "es": "Está abierta la 32.ª edición del concurso de cuentos en italiano, de tema libre, impulsado por la Cancillería italiana y la Fundación Il Campiello y abierto también a residentes en el exterior. Los textos, de 22.000 a 44.000 caracteres, se envían en línea en premiocampiello.org hasta el 15 de enero de 2027. El ganador obtiene una estadía de estudio de dos semanas en Europa.",
-    "it": "È aperta la 32ª edizione del concorso di racconti in italiano a tema libero, promosso dalla Farnesina e dalla Fondazione Il Campiello e aperto anche ai residenti all'estero. I testi, da 22.000 a 44.000 caratteri, si inviano online su premiocampiello.org entro il 15 gennaio 2027. Il vincitore riceve un soggiorno di studio di due settimane in Europa."
-   }
-  },
-  {
-   "id": "iic-buenos-aires-horario-verano",
-   "topic": "cultura",
-   "source": "Istituto Italiano di Cultura de Buenos Aires",
+   "id": "ossolana-congreso-piamontes-2027",
+   "topic": "comunita",
+   "source": "Il Globo",
    "place": "Buenos Aires",
    "country": "AR",
    "area": "amba",
-   "kind": "istituzionale",
-   "date": "2026-12-22",
-   "url": "https://iicbuenosaires.esteri.it/es/news/dall_istituto/2026/12/horario-de-verano-de-la-biblioteca-benedetto-croce/",
+   "kind": "agenzia",
+   "date": "2026-12-24",
+   "url": "https://ilglobo.com/news/ossolana-il-piemonte-fa-comunita-e-prepara-il-congresso-latinoamericano-156864/",
    "title": {
-    "es": "Istituto Italiano di Cultura: horarios de verano de la biblioteca y los cursos",
-    "it": "Istituto Italiano di Cultura: orari estivi di biblioteca e corsi"
+    "es": "La Asociación Ossolana organizará en abril el Congreso Latinoamericano de los Piamonteses",
+    "it": "L'Associazione Ossolana organizzerà ad aprile il Congresso latinoamericano dei piemontesi"
    },
    "summary": {
-    "es": "La biblioteca «Benedetto Croce» del Instituto Italiano de Cultura de Buenos Aires atiende del 22 al 30 de diciembre, de lunes a jueves de 14 a 16.30, solo para préstamos y devoluciones; del 4 al 22 de enero abrirá de lunes a jueves de 10 a 13.30. La secretaría de los cursos de italiano permanece cerrada del 23 de diciembre al 13 de enero inclusive.",
-    "it": "La biblioteca «Benedetto Croce» dell'Istituto Italiano di Cultura di Buenos Aires è aperta dal 22 al 30 dicembre, dal lunedì al giovedì dalle 14 alle 16.30, solo per prestiti e restituzioni; dal 4 al 22 gennaio aprirà dal lunedì al giovedì dalle 10 alle 13.30. La segreteria dei corsi di italiano resta chiusa dal 23 dicembre al 13 gennaio compreso."
+    "es": "La Asociación Ossolana de Buenos Aires, con sede en Villa Crespo, cerró un 2026 con siete bagna cauda, una banda juvenil y su primera velada de canto. Su presidente, Aldo Caretti, contó que en el congreso de FAPA en Mar del Plata la entidad fue elegida para organizar el próximo Congreso Latinoamericano de los Piamonteses, previsto en Buenos Aires del 2 al 4 de abril de 2027.",
+    "it": "L'Associazione Ossolana di Buenos Aires, con sede a Villa Crespo, ha chiuso un 2026 con sette bagna cauda, una banda giovanile e la prima serata di canto. Il presidente Aldo Caretti ha raccontato che al congresso FAPA di Mar del Plata l'ente è stato scelto per organizzare il prossimo Congresso latinoamericano dei piemontesi, previsto a Buenos Aires dal 2 al 4 aprile 2027."
    }
   },
   {
-   "id": "inps-contact-center-multicanal",
-   "topic": "cittadinanza",
-   "source": "Agencia Consular de Italia en Lomas de Zamora",
-   "place": "Lomas de Zamora",
+   "id": "costo-de-vida-buenos-aires-italianos",
+   "topic": "societa",
+   "source": "Gaucho News",
+   "place": "Buenos Aires",
    "country": "AR",
-   "area": "nacional",
-   "kind": "istituzionale",
-   "date": "2026-12-21",
-   "url": "https://conslomasdezamora.esteri.it/es/news/dal_consolato/2026/12/portale-inps-contact-center-multicanale-inps/",
+   "area": "amba",
+   "kind": "agenzia",
+   "date": "2026-12-28",
+   "url": "https://www.gauchonews.it/societa-argentina/argentina-e-ancora-conveniente-per-gli-italiani-prezzi-vivere-mangiare/",
    "title": {
-    "es": "Jubilaciones italianas: el INPS habilita un centro de atención multicanal",
-    "it": "Pensioni italiane: l'INPS attiva un Contact Center multicanale"
+    "es": "¿Sigue siendo barata la Argentina para los italianos? Los precios de Buenos Aires en euros",
+    "it": "L'Argentina è ancora conveniente per gli italiani? I prezzi di Buenos Aires in euro"
    },
    "summary": {
-    "es": "El INPS, el instituto de previsión social italiano, creó un centro de atención multicanal para informar y asistir sobre jubilaciones y prestaciones, con información y servicios en línea en ocho idiomas, entre ellos el español. La Agencia Consular de Lomas de Zamora advierte que el fax 800 803 164 ya no funciona y no debe usarse para enviar documentos al INPS.",
-    "it": "L'INPS ha creato un Contact Center multicanale per informazioni e assistenza su pensioni e prestazioni, con informazioni e servizi online in otto lingue, tra cui lo spagnolo. L'Agenzia consolare di Lomas de Zamora avverte che il fax 800 803 164 non è più attivo e non va usato per inviare documenti all'INPS."
+    "es": "Gaucho News comparó el costo de vida en Buenos Aires con el de Italia a fines de 2026 y concluye que la diferencia se achicó. Con el euro a 1.705 pesos en el Banco Nación, un monoambiente de 40 m² se alquila por unos 466 euros al mes, el kilo de asado cuesta cerca de 10,8 euros y el pasaje de subte, 1,15 euros.",
+    "it": "Gaucho News ha confrontato il costo della vita a Buenos Aires con quello italiano a fine 2026, concludendo che il divario si è ridotto. Con l'euro a 1.705 pesos al Banco Nación, un monolocale di 40 m² si affitta per circa 466 euro al mese, un chilo di carne per l'asado costa circa 10,8 euro e il biglietto della metropolitana 1,15 euro."
+   }
+  },
+  {
+   "id": "malatto-juicio-roma-abril-2027",
+   "topic": "italia",
+   "source": "Il Globo",
+   "place": "Roma",
+   "country": "IT",
+   "area": "italia",
+   "kind": "agenzia",
+   "date": "2026-12-29",
+   "url": "https://ilglobo.com/news/desaparecidos-carlos-malatto-rinviato-a-giudizio-la-lunga-battaglia-contro-limpunita-156935/",
+   "title": {
+    "es": "Desaparecidos: Carlos Malatto irá a juicio en Roma en abril de 2027",
+    "it": "Desaparecidos: Carlos Malatto a processo a Roma ad aprile 2027"
+   },
+   "summary": {
+    "es": "Un juez de Roma envió a juicio a Carlos Luis Malatto, ex teniente coronel del Ejército argentino con ciudadanía italiana que vive en Sicilia, por ocho homicidios agravados cometidos en San Juan en 1976 y 1977. El juicio comenzará el 15 de abril de 2027 ante la Corte de Assise. El Estado italiano es parte civil; el caso fue impulsado por la asociación 24marzo y por familiares de las víctimas.",
+    "it": "Un giudice di Roma ha rinviato a giudizio Carlos Luis Malatto, ex tenente colonnello dell'Esercito argentino con cittadinanza italiana che vive in Sicilia, per otto omicidi aggravati commessi a San Juan nel 1976 e 1977. Il processo inizierà il 15 aprile 2027 davanti alla Corte d'Assise. Lo Stato italiano è parte civile; il caso è stato promosso dall'associazione 24marzo e dai familiari delle vittime."
    }
   }
  ]
