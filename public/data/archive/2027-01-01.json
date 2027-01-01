@@ -1,0 +1,122 @@
+{
+ "edition": "2027-01-01",
+ "updated": "2027-01-01T07:00:00-03:00",
+ "sources_monitored": 126,
+ "items": [
+  {
+   "id": "la-pampa-pasaportes-turnos-enero-2027",
+   "topic": "cittadinanza",
+   "lead": true,
+   "source": "InfoCivitano",
+   "place": "Santa Rosa",
+   "country": "AR",
+   "area": "patagonia",
+   "kind": "comunita",
+   "date": "2026-12-31",
+   "url": "https://infocivitano.com/2026/12/31/pasaporte-italiano-en-la-pampa/",
+   "title": {
+    "es": "La Pampa: el lunes 4 de enero se abren turnos para el pasaporte italiano en Santa Rosa",
+    "it": "La Pampa: lunedì 4 gennaio si aprono i turni per il passaporto italiano a Santa Rosa"
+   },
+   "summary": {
+    "es": "El Consulado General de Italia en Bahía Blanca habilitará turnos de pasaporte para residentes de La Pampa, con atención en el Viceconsulado Honorario de Santa Rosa (Pellegrini 444) entre enero y abril. La reserva abre el lunes 4 de enero a las 15 en Prenot@mi. Se requiere ciudadanía ya reconocida y domicilio del DNI coincidente con el registrado en el consulado; hasta el 31 de marzo el costo es de 200.700 pesos.",
+    "it": "Il Consolato Generale d'Italia a Bahía Blanca aprirà i turni per il passaporto ai residenti della provincia di La Pampa, con appuntamenti presso il Viceconsolato Onorario di Santa Rosa (Pellegrini 444) da gennaio ad aprile. Le prenotazioni si aprono lunedì 4 gennaio alle 15 su Prenot@mi. Servono cittadinanza già riconosciuta e indirizzo del DNI coincidente con quello registrato al consolato; fino al 31 marzo il costo è di 200.700 pesos."
+   }
+  },
+  {
+   "id": "el-trebol-sociedad-italiana-balance-2026",
+   "topic": "comunita",
+   "source": "El Trébol Digital",
+   "place": "El Trébol",
+   "country": "AR",
+   "area": "centro",
+   "kind": "comunita",
+   "date": "2026-12-31",
+   "url": "https://www.eltreboldigital.com.ar/2026/12/31/sociedad-italiana-un-ano-de-grandes-cambios-crecimiento-institucional-y-nuevos-proyectos-culturales/",
+   "title": {
+    "es": "El Trébol: la Sociedad Italiana cierra un año de cambios y prepara un área cultural para 2027",
+    "it": "El Trébol: la Sociedad Italiana chiude un anno di cambiamenti e prepara un'area culturale per il 2027"
+   },
+   "summary": {
+    "es": "El presidente de la Sociedad Italiana de El Trébol, Jorge Caldo, destacó en su balance de 2026 la residencia para adultos mayores Casa Mayor y el traslado de las oficinas y del programa de ayuda económica. Eugenia Sbrascini contó que el archivo y la biblioteca pasaron al sector histórico de la sede y que en 2027 se concretará una nueva área cultural.",
+    "it": "Il presidente della Sociedad Italiana di El Trébol, Jorge Caldo, ha ricordato nel bilancio del 2026 la residenza per anziani Casa Mayor e il trasferimento degli uffici e del programma di aiuto economico. Eugenia Sbrascini ha spiegato che archivio e biblioteca sono stati spostati nel settore storico della sede e che nel 2027 prenderà forma una nuova area culturale."
+   }
+  },
+  {
+   "id": "trento-intercambio-descendientes-2027",
+   "topic": "societa",
+   "source": "InfoCivitano",
+   "place": "Trento",
+   "country": "IT",
+   "area": "nacional",
+   "kind": "comunita",
+   "date": "2026-12-31",
+   "url": "https://infocivitano.com/2026/12/31/intercambio-en-trento-para-descendientes/",
+   "title": {
+    "es": "Trento abre su intercambio 2027 para jóvenes descendientes de trentinos",
+    "it": "Trento apre lo scambio 2027 per giovani discendenti di trentini"
+   },
+   "summary": {
+    "es": "La Provincia Autónoma de Trento ofrece 15 plazas para descendientes de emigrantes trentinos de 18 a 35 años nacidos y residentes en el exterior: dos semanas con una familia en Trentino, del 17 de julio al 1 de agosto de 2027, y luego hospedar al joven trentino. No se exige ciudadanía. La provincia cubre viaje y seguro; las solicitudes vencen el 28 de febrero. En 2025 hubo tres seleccionados argentinos.",
+    "it": "La Provincia Autonoma di Trento offre 15 posti a discendenti di emigrati trentini tra i 18 e i 35 anni, nati e residenti all'estero: due settimane in famiglia in Trentino, dal 17 luglio al 1° agosto 2027, e poi l'ospitalità del partner trentino. Non serve la cittadinanza. La provincia copre viaggio e assicurazione; le domande scadono il 28 febbraio. Nel 2025 tre selezionati erano argentini."
+   }
+  },
+  {
+   "id": "retegui-river-plate-rumores",
+   "topic": "sport",
+   "source": "ANSA Latina",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "area": "amba",
+   "kind": "agenzia",
+   "date": "2026-12-31",
+   "url": "https://www.ansalatina.com/americalatina/noticia/deportes/2026/12/31/river-plate-suena-con-retegui_61b19c1b-882f-4345-bcc7-b0fad1494f78.html",
+   "title": {
+    "es": "River Plate sueña con el regreso del ítalo-argentino Mateo Retegui",
+    "it": "Il River Plate sogna il ritorno dell'italo-argentino Mateo Retegui"
+   },
+   "summary": {
+    "es": "Un mensaje de Mateo Retegui, delantero de la selección italiana con 11 goles en 28 partidos, alimentó los rumores de una vuelta a River Plate. Según ANSA, el club pidió un préstamo por un año, pero la operación es compleja: el jugador de 27 años tiene contrato con el Al-Qadsiah de Arabia Saudita hasta mediados de 2028.",
+    "it": "Un messaggio di Mateo Retegui, attaccante della Nazionale italiana con 11 gol in 28 partite, ha alimentato le voci di un ritorno al River Plate. Secondo l'ANSA il club ha chiesto un prestito di un anno, ma l'operazione è complessa: il giocatore, 27 anni, è sotto contratto con l'Al-Qadsiah, in Arabia Saudita, fino a metà 2028."
+   }
+  },
+  {
+   "id": "presupuesto-italia-2027-consulados",
+   "topic": "italia",
+   "source": "InfoCivitano",
+   "place": "Roma",
+   "country": "IT",
+   "area": "italia",
+   "kind": "comunita",
+   "date": "2026-12-29",
+   "url": "https://infocivitano.com/2026/12/29/consulados-italianos-en-2027/",
+   "title": {
+    "es": "Presupuesto italiano 2027: qué fondos prevé para la red consular y los italianos en el exterior",
+    "it": "Legge di bilancio 2027: quali fondi per la rete consolare e gli italiani all'estero"
+   },
+   "summary": {
+    "es": "El Senado italiano aprobó de forma definitiva el presupuesto 2027, vigente desde el 1 de enero. Incluye fondos para sueldos del personal contratado de las sedes en el exterior, 24,1 millones de euros en 2027 para sistemas informáticos de la Cancillería, 800.000 euros anuales para los patronatos y 4 millones para las cámaras de comercio italianas en el exterior. Según InfoCivitano, no trae medidas sobre turnos, ciudadanía ni tarifas consulares.",
+    "it": "Il Senato ha approvato in via definitiva la legge di bilancio 2027, in vigore dal 1° gennaio. Prevede fondi per gli stipendi del personale a contratto delle sedi estere, 24,1 milioni di euro nel 2027 per i sistemi informatici della Farnesina, 800.000 euro l'anno per i patronati e 4 milioni per le camere di commercio italiane all'estero. Secondo InfoCivitano non contiene misure su turni, cittadinanza o tariffe consolari."
+   }
+  },
+  {
+   "id": "87-millones-maie-porta-debate",
+   "topic": "politica",
+   "source": "Gente d'Italia",
+   "place": "Roma",
+   "country": "IT",
+   "area": "italia",
+   "kind": "comunita",
+   "date": "2026-12-29",
+   "url": "https://www.genteditalia.org/2026/12/29/porta-pd-le-bugie-del-maie-gli-87-milioni-per-i-servizi-consolari-non-esistono/",
+   "title": {
+    "es": "Debate entre el MAIE y Fabio Porta sobre los 87 millones para la Cancillería",
+    "it": "Botta e risposta tra MAIE e Fabio Porta sugli 87 milioni per la Farnesina"
+   },
+   "summary": {
+    "es": "El MAIE presentó como un logro propio una partida de unos 87 millones de euros que, según el movimiento, se destina a los servicios consulares. El diputado Fabio Porta (PD) respondió que los fondos existen pero son para digitalización y ciberseguridad de toda la Cancillería, no específicamente para los consulados, y que la enmienda fue presentada por legisladores de varios partidos.",
+    "it": "Il MAIE ha presentato come un proprio risultato uno stanziamento di circa 87 milioni di euro che, secondo il movimento, è destinato ai servizi consolari. Il deputato Fabio Porta (PD) ha replicato che i fondi esistono ma riguardano digitalizzazione e cybersicurezza di tutta la Farnesina, non specificamente i consolati, e che l'emendamento era stato presentato da parlamentari di più partiti."
+   }
+  }
+ ]
+}
